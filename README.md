@@ -36,8 +36,8 @@ Official personal portfolio, career monograph, gallery, blog publishing platform
    ```bash
    npm run dev
    ```
-   - Public Website: `http://localhost:3000`
-   - Admin Dashboard: `http://localhost:3000/admin/login`
+   - Public Website: `http://localhost:4007`
+   - Admin Dashboard: `http://localhost:4007/admin/login`
 
 ---
 
