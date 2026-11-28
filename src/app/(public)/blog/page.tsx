@@ -1,0 +1,78 @@
+import type { Metadata } from "next";
+import { getPublishedBlogPosts, getSiteSettings } from "@/lib/data";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import {
+  CursorGlowContainer,
+  JsonLdScript,
+  MaskedLine,
+} from "@/components/motion/MotionPrimitives";
+import { BlogExplorer } from "@/components/blog/BlogExplorer";
+
+export const dynamic = "force-dynamic";
+
+export async function generateMetadata(): Promise<Metadata> {
+  const settings = await getSiteSettings();
+  return buildPageMetadata({
+    title: "Blog — Engineering Articles & Founder Insights",
+    description:
+      "Technical essays, tutorials, and architectural notes by Salman Nizam covering full-stack development, NestJS, Next.js, MongoDB, Cloud & DevOps, and technology entrepreneurship.",
+    path: "/blog",
+    settings,
+  });
+}
+
+export default async function BlogPage() {
+  const [settings, posts] = await Promise.all([getSiteSettings(), getPublishedBlogPosts()]);
+
+  const breadcrumbSchema = buildBreadcrumbSchema(
+    [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blog" },
+    ],
+    settings.canonicalUrl
+  );
+
+  return (
+    <main>
+      <JsonLdScript data={breadcrumbSchema} />
+
+      <section className="bg-obsidian text-ink-light surface-grain border-b border-border-dark">
+        <CursorGlowContainer className="bg-arch-grid-dark">
+          <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-12 pb-20 md:pt-16 md:pb-24">
+            <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Blog" }]} theme="dark" />
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+              <div className="lg:col-span-8 space-y-5">
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-copper">
+                  Engineering Journal
+                </p>
+                <h1 className="font-display text-4xl sm:text-6xl lg:text-[4.5rem] font-semibold tracking-[-0.04em] leading-[0.98]">
+                  <MaskedLine immediate>
+                    <span>Articles &amp;</span>
+                  </MaskedLine>
+                  <MaskedLine immediate delay={0.1}>
+                    <span className="font-editorial italic font-normal text-copper-light">
+                      Insights
+                    </span>
+                  </MaskedLine>
+                </h1>
+              </div>
+              <div className="lg:col-span-4">
+                <p className="text-sm sm:text-base text-ink-light-muted leading-relaxed">
+                  Architectural deep dives, backend reliability notes, cloud infrastructure lessons,
+                  and product-building reflections from Gurugram, India.
+                </p>
+              </div>
+            </div>
+          </div>
+        </CursorGlowContainer>
+      </section>
+
+      <section className="bg-charcoal text-ink-light">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28">
+          <BlogExplorer posts={posts} />
+        </div>
+      </section>
+    </main>
+  );
+}
