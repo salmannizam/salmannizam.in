@@ -36,9 +36,9 @@ export function PublicFooter({
   return (
     <footer className="relative bg-obsidian text-ink-light border-t border-border-dark overflow-hidden surface-grain">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-20 pb-10 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-border-dark">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-16 border-b border-border-dark">
           {/* Brand Identity */}
-          <div className="md:col-span-5 space-y-5">
+          <div className="md:col-span-4 space-y-5">
             <div className="flex items-center gap-3.5">
               <span className="w-11 h-11 rounded-full border border-copper/55 bg-surface flex items-center justify-center font-editorial italic text-xl text-copper">
                 SN
@@ -78,6 +78,7 @@ export function PublicFooter({
                 { label: "About", href: "/about" },
                 { label: "Experience", href: "/experience" },
                 { label: "Projects", href: "/projects" },
+                { label: "Free Tools", href: "/tools" },
                 { label: "Gallery", href: "/gallery" },
                 { label: "Blog", href: "/blog" },
                 { label: "Contact", href: "/contact" },
@@ -94,8 +95,36 @@ export function PublicFooter({
             </ul>
           </div>
 
+          {/* Tools Hub & Top Categories */}
+          <div className="md:col-span-2 space-y-4">
+            <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-ink-light-muted">
+              Tools Platform
+            </h2>
+            <ul className="space-y-2.5 text-sm">
+              {[
+                { label: "All Free Tools", href: "/tools" },
+                { label: "Developer Tools", href: "/tools/developer-tools" },
+                { label: "Database Tools", href: "/tools/database-tools" },
+                { label: "Finance & EMI", href: "/tools/finance-tools" },
+                { label: "Image & QR Tools", href: "/tools/image-tools" },
+                { label: "Web & SEO Tools", href: "/tools/web-tools" },
+                { label: "JSON Formatter", href: "/tools/json-formatter" },
+                { label: "Privacy Policy", href: "/privacy" },
+              ].map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-ink-light/80 hover:text-copper transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           {/* Verified Profiles */}
-          <div className="md:col-span-3 space-y-4">
+          <div className="md:col-span-2 space-y-4">
             <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-ink-light-muted">
               Verified Profiles
             </h2>
@@ -167,6 +196,12 @@ export function PublicFooter({
             <span className="text-ink-light/85">salmannizam.in</span>
           </p>
           <div className="flex items-center gap-5 font-mono">
+            <Link href="/tools" className="hover:text-copper transition-colors">
+              Tools
+            </Link>
+            <Link href="/privacy" className="hover:text-copper transition-colors">
+              Privacy
+            </Link>
             <Link href="/sitemap.xml" className="hover:text-copper transition-colors">
               Sitemap
             </Link>

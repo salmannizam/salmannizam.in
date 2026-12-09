@@ -16,6 +16,7 @@ const NAV_LINKS = [
   { label: "About", href: "/about" },
   { label: "Experience", href: "/experience" },
   { label: "Projects", href: "/projects" },
+  { label: "Tools", href: "/tools" },
   { label: "Gallery", href: "/gallery" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
@@ -107,7 +108,7 @@ export function PublicNavbar({
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "relative px-4 py-1.5 text-[13px] font-medium transition-colors rounded-full focus-visible:outline-2 focus-visible:outline-copper",
+                    "relative px-3.5 py-1.5 text-[13px] font-medium transition-colors rounded-full focus-visible:outline-2 focus-visible:outline-copper",
                     active ? "text-obsidian font-semibold" : "text-ink-light-muted hover:text-ink-light"
                   )}
                 >
