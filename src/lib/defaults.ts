@@ -22,6 +22,7 @@ export interface ProfileDTO {
   socialLinks: {
     linkedin: string;
     github: string;
+    medium: string;
     coderlala: string;
     coderlalaTeam: string;
     instagram: string;
@@ -206,6 +207,7 @@ export const DEFAULT_PROFILE: ProfileDTO = {
   socialLinks: {
     linkedin: "https://in.linkedin.com/in/salman-nizam-041537201",
     github: "https://github.com/salmannizam",
+    medium: "https://medium.com/@salmannizam",
     coderlala: "https://coderlala.com",
     coderlalaTeam: "https://coderlala.com/our-team/salman-nizam",
     instagram: "",

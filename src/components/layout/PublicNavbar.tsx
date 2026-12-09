@@ -24,12 +24,14 @@ export function PublicNavbar({
   email,
   linkedin,
   github,
+  medium,
 }: {
   fullName: string;
   locationShort: string;
   email: string;
   linkedin?: string;
   github?: string;
+  medium?: string;
 }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -205,6 +207,16 @@ export function PublicNavbar({
                   className="hover:text-copper transition-colors"
                 >
                   GitHub ↗
+                </a>
+              ) : null}
+              {medium ? (
+                <a
+                  href={medium}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="hover:text-copper transition-colors"
+                >
+                  Medium ↗
                 </a>
               ) : null}
               <a

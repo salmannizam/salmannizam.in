@@ -182,6 +182,30 @@ export default async function ContactPage() {
                     </a>
                   ) : null}
 
+                  {profile.socialLinks.medium ? (
+                    <a
+                      href={profile.socialLinks.medium}
+                      target="_blank"
+                      rel="me noopener noreferrer"
+                      className="group flex items-center justify-between p-3.5 rounded-xl border border-border-dark bg-charcoal hover:border-copper transition-colors"
+                    >
+                      <span className="inline-flex items-center gap-2.5">
+                        <svg
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          className="w-4 h-4 text-copper"
+                          aria-hidden="true"
+                        >
+                          <circle cx="6.5" cy="12" r="5.5" />
+                          <ellipse cx="15.8" cy="12" rx="2.75" ry="5.15" />
+                          <ellipse cx="21.05" cy="12" rx="1.15" ry="4.55" />
+                        </svg>
+                        <span>Medium (@salmannizam)</span>
+                      </span>
+                      <ArrowUpRight className="w-4 h-4 text-ink-light-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-copper" />
+                    </a>
+                  ) : null}
+
                   {profile.socialLinks.coderlala ? (
                     <a
                       href={profile.socialLinks.coderlala}

@@ -165,6 +165,28 @@ export function HeroSection({ profile }: { profile: ProfileDTO }) {
                     </a>
                   ) : null}
 
+                  {profile.socialLinks.medium ? (
+                    <a
+                      href={profile.socialLinks.medium}
+                      target="_blank"
+                      rel="me noopener noreferrer"
+                      aria-label="Salman Nizam on Medium"
+                      title="Medium"
+                      className="w-11 h-11 rounded-full border border-border-dark bg-surface flex items-center justify-center text-ink-light-muted hover:text-obsidian hover:bg-copper hover:border-copper hover:-translate-y-0.5 transition-all duration-200"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        className="w-4 h-4"
+                        aria-hidden="true"
+                      >
+                        <circle cx="6.5" cy="12" r="5.5" />
+                        <ellipse cx="15.8" cy="12" rx="2.75" ry="5.15" />
+                        <ellipse cx="21.05" cy="12" rx="1.15" ry="4.55" />
+                      </svg>
+                    </a>
+                  ) : null}
+
                   {profile.socialLinks.coderlala ? (
                     <a
                       href={profile.socialLinks.coderlala}

@@ -317,6 +317,21 @@ export function ProfileManager({ initialProfile }: { initialProfile: ProfileDTO 
             />
           </div>
           <div>
+            <label className="block text-xs font-medium text-slate-600 mb-1">Medium URL</label>
+            <input
+              type="url"
+              value={profile.socialLinks.medium || ""}
+              onChange={(e) =>
+                setProfile({
+                  ...profile,
+                  socialLinks: { ...profile.socialLinks, medium: e.target.value },
+                })
+              }
+              placeholder="https://medium.com/@salmannizam"
+              className="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm"
+            />
+          </div>
+          <div>
             <label className="block text-xs font-medium text-slate-600 mb-1">CoderLala Website</label>
             <input
               type="url"

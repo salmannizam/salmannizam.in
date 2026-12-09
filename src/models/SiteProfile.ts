@@ -58,6 +58,7 @@ export interface ISiteProfile extends Document {
   socialLinks: {
     linkedin: string;
     github: string;
+    medium: string;
     coderlala: string;
     coderlalaTeam: string;
     instagram: string;
@@ -143,6 +144,7 @@ const SiteProfileSchema = new Schema<ISiteProfile>(
     socialLinks: {
       linkedin: { type: String, default: "" },
       github: { type: String, default: "" },
+      medium: { type: String, default: "" },
       coderlala: { type: String, default: "" },
       coderlalaTeam: { type: String, default: "" },
       instagram: { type: String, default: "" },

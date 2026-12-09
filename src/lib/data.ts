@@ -72,6 +72,10 @@ export async function getSiteProfile(): Promise<ProfileDTO> {
     socialLinks: {
       linkedin: doc.socialLinks?.linkedin || "",
       github: doc.socialLinks?.github || "",
+      medium:
+        typeof doc.socialLinks?.medium === "string"
+          ? doc.socialLinks.medium
+          : DEFAULT_PROFILE.socialLinks.medium,
       coderlala: doc.socialLinks?.coderlala || "",
       coderlalaTeam: doc.socialLinks?.coderlalaTeam || "",
       instagram: doc.socialLinks?.instagram || "",

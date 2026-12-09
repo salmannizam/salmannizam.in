@@ -17,6 +17,9 @@ export async function GET(request: Request) {
       await SiteProfile.create({ key: "primary", ...DEFAULT_PROFILE });
       doc = await SiteProfile.findOne({ key: "primary" }).lean();
     }
+    if (doc && doc.socialLinks && typeof doc.socialLinks.medium !== "string") {
+      doc.socialLinks.medium = DEFAULT_PROFILE.socialLinks.medium;
+    }
     return NextResponse.json({ profile: doc });
   } catch (err) {
     console.error("Admin get profile error:", err);

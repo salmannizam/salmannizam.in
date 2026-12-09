@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { getPublishedBlogPosts, getSiteSettings } from "@/lib/data";
+import { ArrowUpRight } from "lucide-react";
+import { getPublishedBlogPosts, getSiteProfile, getSiteSettings } from "@/lib/data";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { JsonLdScript } from "@/components/seo/JsonLdScript";
@@ -23,7 +24,11 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function BlogPage() {
-  const [settings, posts] = await Promise.all([getSiteSettings(), getPublishedBlogPosts()]);
+  const [profile, settings, posts] = await Promise.all([
+    getSiteProfile(),
+    getSiteSettings(),
+    getPublishedBlogPosts(),
+  ]);
 
   const breadcrumbSchema = buildBreadcrumbSchema(
     [
@@ -57,11 +62,32 @@ export default async function BlogPage() {
                   </MaskedLine>
                 </h1>
               </div>
-              <div className="lg:col-span-4">
+              <div className="lg:col-span-4 space-y-4">
                 <p className="text-sm sm:text-base text-ink-light-muted leading-relaxed">
                   Architectural deep dives, backend reliability notes, cloud infrastructure lessons,
                   and product-building reflections from Gurugram, India.
                 </p>
+                {profile.socialLinks.medium ? (
+                  <a
+                    href={profile.socialLinks.medium}
+                    target="_blank"
+                    rel="me noopener noreferrer"
+                    className="group inline-flex items-center gap-2.5 px-4 py-2.5 rounded-full border border-border-dark bg-surface text-xs font-mono uppercase tracking-[0.12em] text-ink-light hover:border-copper hover:text-copper-light transition-colors theme-shadow-sm"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      className="w-3.5 h-3.5 text-copper"
+                      aria-hidden="true"
+                    >
+                      <circle cx="6.5" cy="12" r="5.5" />
+                      <ellipse cx="15.8" cy="12" rx="2.75" ry="5.15" />
+                      <ellipse cx="21.05" cy="12" rx="1.15" ry="4.55" />
+                    </svg>
+                    <span>Also on Medium</span>
+                    <ArrowUpRight className="w-3.5 h-3.5 text-copper transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                  </a>
+                ) : null}
               </div>
             </div>
           </div>

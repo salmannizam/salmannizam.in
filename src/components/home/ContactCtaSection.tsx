@@ -74,6 +74,18 @@ export function ContactCtaSection({
                   <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               ) : null}
+
+              {profile.socialLinks.medium ? (
+                <a
+                  href={profile.socialLinks.medium}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-3 text-sm font-medium text-ink-light-muted hover:text-copper-light transition-colors"
+                >
+                  <span>Medium</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                </a>
+              ) : null}
             </div>
           </div>
         </div>

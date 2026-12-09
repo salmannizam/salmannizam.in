@@ -61,6 +61,7 @@ export const profileSchema = z.object({
   socialLinks: z.object({
     linkedin: optionalUrl.default(""),
     github: optionalUrl.default(""),
+    medium: optionalUrl.default(""),
     coderlala: optionalUrl.default(""),
     coderlalaTeam: optionalUrl.default(""),
     instagram: optionalUrl.default(""),

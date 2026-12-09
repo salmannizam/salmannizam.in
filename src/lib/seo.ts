@@ -18,6 +18,7 @@ export function buildSameAsList(profile: ProfileDTO): string[] {
   const links: string[] = [];
   if (profile.socialLinks.linkedin) links.push(profile.socialLinks.linkedin);
   if (profile.socialLinks.github) links.push(profile.socialLinks.github);
+  if (profile.socialLinks.medium) links.push(profile.socialLinks.medium);
   if (profile.socialLinks.coderlalaTeam) links.push(profile.socialLinks.coderlalaTeam);
   if (profile.socialLinks.coderlala) links.push(profile.socialLinks.coderlala);
   if (profile.showInstagramPublicly && profile.socialLinks.instagram) {

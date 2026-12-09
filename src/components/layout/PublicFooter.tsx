@@ -19,6 +19,9 @@ export function PublicFooter({
     profile.socialLinks.github
       ? { label: "GitHub", href: profile.socialLinks.github }
       : null,
+    profile.socialLinks.medium
+      ? { label: "Medium", href: profile.socialLinks.medium }
+      : null,
     profile.socialLinks.coderlala
       ? { label: "CoderLala Technologies", href: profile.socialLinks.coderlala }
       : null,
