@@ -31,7 +31,7 @@ export function ToolCard({
           });
         }
       }}
-      className="group relative flex flex-col justify-between gap-4 rounded-2xl border border-border-dark bg-surface p-5 sm:p-6 hover:border-copper/60 hover:bg-surface-elevated/85 transition-all duration-200 focus-visible:outline-2 focus-visible:outline-copper"
+      className="group relative flex flex-col justify-between gap-4 rounded-2xl border border-border-dark bg-surface p-5 sm:p-6 theme-shadow-sm hover:border-copper/60 hover:-translate-y-0.5 hover:theme-shadow-lg transition-all duration-200 focus-visible:outline-2 focus-visible:outline-copper"
     >
       <div className="space-y-3.5">
         <div className="flex items-start justify-between gap-3">

@@ -14,6 +14,7 @@ import { CapabilitiesSection } from "@/components/home/CapabilitiesSection";
 import { FeaturedProjectsSection } from "@/components/home/FeaturedProjectsSection";
 import { ExperiencePreviewSection } from "@/components/home/ExperiencePreviewSection";
 import { TechMatrixSection } from "@/components/home/TechMatrixSection";
+import { ToolsShowcaseSection } from "@/components/home/ToolsShowcaseSection";
 import {
   GalleryPreviewSection,
   LatestArticlesSection,
@@ -49,9 +50,10 @@ export default async function HomePage() {
       <CapabilitiesSection />
       <ExperiencePreviewSection experiences={experiences} />
       <TechMatrixSection skills={profile.skills} />
+      <ToolsShowcaseSection />
       <GalleryPreviewSection images={galleryResult.items} totalCount={galleryResult.total} />
       <LatestArticlesSection posts={blogPosts} />
-      <ContactCtaSection profile={profile} />
+      <ContactCtaSection profile={profile} surface="charcoal" />
     </main>
   );
 }

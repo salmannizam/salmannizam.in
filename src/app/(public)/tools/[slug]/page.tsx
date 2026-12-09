@@ -48,6 +48,7 @@ export async function generateMetadata({
       description: category.seoDescription,
       path: `/tools/${category.slug}`,
       settings,
+      exactTitle: true,
     });
   }
 
@@ -62,6 +63,8 @@ export async function generateMetadata({
     path: `/tools/${tool.slug}`,
     settings,
     modifiedTime: tool.lastUpdated,
+    exactTitle: true,
+    keywords: tool.keywords,
   });
 }
 

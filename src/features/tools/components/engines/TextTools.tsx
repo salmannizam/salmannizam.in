@@ -244,7 +244,7 @@ function TextCleanerTool() {
           { label: "Strip HTML Tags", v: stripHtml, s: setStripHtml },
         ].map((o) => (
           <label key={o.label} className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={o.v} onChange={(e) => o.s(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={o.v} onChange={(e) => o.s(e.target.checked)} className="accent-copper" />
             <span>{o.label}</span>
           </label>
         ))}
@@ -310,11 +310,11 @@ function DuplicateLineRemoverTool() {
             <option value="len">Shortest → Longest</option>
           </select>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={ignoreCase} onChange={(e) => setIgnoreCase(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={ignoreCase} onChange={(e) => setIgnoreCase(e.target.checked)} className="accent-copper" />
             <span>Case-Insensitive</span>
           </label>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={trimEach} onChange={(e) => setTrimEach(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={trimEach} onChange={(e) => setTrimEach(e.target.checked)} className="accent-copper" />
             <span>Trim Lines</span>
           </label>
         </div>
@@ -370,11 +370,11 @@ function FindReplaceTool() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap gap-2.5">
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={matchCase} onChange={(e) => setMatchCase(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={matchCase} onChange={(e) => setMatchCase(e.target.checked)} className="accent-copper" />
             <span>Match Case</span>
           </label>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={useRegex} onChange={(e) => setUseRegex(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={useRegex} onChange={(e) => setUseRegex(e.target.checked)} className="accent-copper" />
             <span>Regex Mode</span>
           </label>
           <span className="px-3 py-2 rounded-xl bg-charcoal border border-border-dark font-mono text-xs text-teal-tech">
@@ -451,7 +451,7 @@ function SlugGeneratorTool() {
               <option value="_">Underscore (_)</option>
             </select>
             <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={removeStop} onChange={(e) => setRemoveStop(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={removeStop} onChange={(e) => setRemoveStop(e.target.checked)} className="accent-copper" />
               <span>Remove Stop Words</span>
             </label>
           </>
@@ -720,7 +720,7 @@ function LoremIpsumTool() {
         </div>
         {unit === "paragraphs" ? (
           <label className="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={asHtml} onChange={(e) => setAsHtml(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={asHtml} onChange={(e) => setAsHtml(e.target.checked)} className="accent-copper" />
             <span>Wrap in &lt;p&gt; Tags</span>
           </label>
         ) : null}

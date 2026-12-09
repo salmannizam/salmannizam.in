@@ -28,7 +28,7 @@ export function buildToolsHubSchema(
     mainEntity: {
       "@type": "ItemList",
       numberOfItems: tools.length,
-      itemListElement: tools.slice(0, 30).map((tool, index) => ({
+      itemListElement: tools.map((tool, index) => ({
         "@type": "ListItem",
         position: index + 1,
         name: tool.title,
@@ -115,6 +115,8 @@ export function buildToolWebAppSchema(
     dateModified: tool.lastUpdated,
     inLanguage: "en-IN",
     keywords: tool.keywords.join(", "),
+    ...(tool.features.length > 0 ? { featureList: tool.features } : {}),
+    ...(tool.synonyms.length > 0 ? { alternateName: tool.synonyms.slice(0, 3) } : {}),
     creator: {
       "@type": "Person",
       "@id": `${base}/#person`,

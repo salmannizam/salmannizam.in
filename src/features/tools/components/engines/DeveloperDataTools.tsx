@@ -330,7 +330,7 @@ function JsonFormatterTool() {
               type="checkbox"
               checked={sortKeys}
               onChange={(e) => setSortKeys(e.target.checked)}
-              className="accent-[#D99B58]"
+              className="accent-copper"
             />
             <span>Sort Keys</span>
           </label>
@@ -495,7 +495,7 @@ function JsonToCsvTool() {
             <option value={"\t"}>Tab (TSV)</option>
           </select>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={flatten} onChange={(e) => setFlatten(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={flatten} onChange={(e) => setFlatten(e.target.checked)} className="accent-copper" />
             <span>Flatten Nested Objects</span>
           </label>
         </div>
@@ -641,11 +641,11 @@ function CsvToJsonTool() {
             <option value={"\t"}>Tab (TSV)</option>
           </select>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={hasHeader} onChange={(e) => setHasHeader(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={hasHeader} onChange={(e) => setHasHeader(e.target.checked)} className="accent-copper" />
             <span>First Row is Header</span>
           </label>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={autoType} onChange={(e) => setAutoType(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={autoType} onChange={(e) => setAutoType(e.target.checked)} className="accent-copper" />
             <span>Auto-Type Numbers &amp; Booleans</span>
           </label>
         </div>
@@ -708,7 +708,7 @@ function JsonToYamlTool() {
             <option value={4}>4 Spaces</option>
           </select>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={sortKeys} onChange={(e) => setSortKeys(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={sortKeys} onChange={(e) => setSortKeys(e.target.checked)} className="accent-copper" />
             <span>Sort Keys</span>
           </label>
         </div>
@@ -855,7 +855,7 @@ function JsonToXmlTool() {
             />
           </div>
           <label className="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={includeDecl} onChange={(e) => setIncludeDecl(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={includeDecl} onChange={(e) => setIncludeDecl(e.target.checked)} className="accent-copper" />
             <span>Include XML Declaration</span>
           </label>
         </div>

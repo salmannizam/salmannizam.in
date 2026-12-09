@@ -200,8 +200,8 @@ export default async function AboutPage() {
                 <Reveal className="py-8 px-7 sm:px-10 rounded-2xl border border-copper/30 bg-surface text-ink-light space-y-3 relative overflow-hidden">
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute -top-16 -right-16 w-48 h-48 rounded-full opacity-16 blur-2xl"
-                    style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 70%)" }}
+                    className="pointer-events-none absolute -top-16 -right-16 w-48 h-48 rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-2xl"
+                    style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 70%)" }}
                   />
                   <span className="font-mono text-xs uppercase tracking-[0.18em] text-copper">
                     Engineering Philosophy

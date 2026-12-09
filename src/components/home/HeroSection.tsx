@@ -186,10 +186,10 @@ export function HeroSection({ profile }: { profile: ProfileDTO }) {
               <div className="relative max-w-[400px] mx-auto lg:ml-auto">
                 <div
                   aria-hidden="true"
-                  className="absolute -inset-4 rounded-3xl opacity-35 blur-2xl pointer-events-none"
+                  className="absolute -inset-4 rounded-3xl opacity-30 blur-2xl pointer-events-none"
                   style={{
                     background:
-                      "radial-gradient(circle at 60% 25%, rgba(217,155,88,0.45), rgba(86,178,181,0.12) 60%, transparent 80%)",
+                      "radial-gradient(circle at 60% 25%, color-mix(in srgb, var(--theme-copper) 45%, transparent), color-mix(in srgb, var(--theme-teal) 14%, transparent) 60%, transparent 80%)",
                   }}
                 />
 

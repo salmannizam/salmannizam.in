@@ -32,9 +32,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Word Counter, Character Counter, Reading Time & Keyword Density Tool",
+    seoTitle: "Word Counter & Character Counter Online — Free Tool",
     seoDescription:
-      "Count words, characters, sentences, paragraphs, reading time, speaking time, and keyword density live inside your browser. Zero tracking of your drafts.",
+      
+      "Count words, characters, sentences, paragraphs, reading time, and keyword density live online for free. 100% browser-side — drafts stay private.",
     introduction:
       "Whether tightening a LinkedIn post, hitting a meta description limit, or balancing keyword usage in a long-form article, get instant structural metrics and keyword frequency insights without uploading your writing.",
     howToUse: [
@@ -82,9 +83,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Text Case Converter Online — Uppercase, Title Case, camelCase & snake_case",
+    seoTitle: "Case Converter Online — Upper, Title, camelCase",
     seoDescription:
-      "Convert text instantaneously between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case, and CONSTANT_CASE.",
+      
+      "Convert text between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case, and kebab-case instantly online for free.",
     introduction:
       "Fix accidental CAPS LOCK copy, standardize blog headlines in Title Case, or convert database column names between `snake_case`, `camelCase`, and `kebab-case` in one click.",
     howToUse: [
@@ -127,9 +129,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["duplicate-line-remover", "find-and-replace", "word-counter", "case-converter"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Remove Extra Spaces & Empty Lines Online — Clean Pasted Text Instantly",
+    seoTitle: "Remove Extra Spaces & Empty Lines Online — Free",
     seoDescription:
-      "Clean messy text by collapsing multiple spaces, trimming lines, removing empty lines, stripping HTML tags, or removing line breaks locally in your browser.",
+      
+      "Clean pasted PDF or email text by removing extra spaces, blank lines, line breaks, and HTML tags online for free — instant browser cleanup.",
     introduction:
       "Copying paragraphs out of PDFs, Word docs, or terminal logs often leaves double spaces, trailing tabs, and jagged blank lines. Toggle the exact cleanup passes you need and watch characters saved live.",
     howToUse: [
@@ -174,9 +177,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Duplicate Line Remover & Alphabetical Line Sorter Online",
+    seoTitle: "Remove Duplicate Lines & Sort Text Online — Free",
     seoDescription:
-      "Remove duplicate lines from any list and sort lines A-Z, Z-A, naturally (numeric-aware), or by length directly in your browser. Shows exact duplicate counts removed.",
+      
+      "Deduplicate lists and sort lines alphabetically (A–Z, Z–A), naturally, or by length online for free. Shows exact duplicate count removed.",
     introduction:
       "Clean SEO keyword lists, deduplicate email exports, or alphabetize environment variables in milliseconds. Tracks original count, unique count, and exact duplicates removed.",
     howToUse: [
@@ -215,9 +219,9 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["regex-tester", "text-cleaner", "diff-checker", "case-converter"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Find and Replace Text Online — Plain Text & Regex Replacement",
+    seoTitle: "Find and Replace Text Online — Plain & Regex Free",
     seoDescription:
-      "Search and bulk replace text online with case-sensitive, whole-word, and regular expression capture group (`$1`) support locally in your browser.",
+      "Search and bulk replace text online for free with match case, whole word, and regex capture group ($1) support locally inside your browser.",
     introduction:
       "Perform quick bulk edits across CSV rows, Markdown drafts, or code blocks without opening a desktop IDE. Supports literal matching as well as JavaScript RegExp patterns with capture-group backreferences.",
     howToUse: [
@@ -261,9 +265,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "URL Slug Generator & Slug to Text Converter — SEO-Friendly Slugs",
+    seoTitle: "URL Slug Generator Online — SEO-Friendly Slugs Free",
     seoDescription:
-      "Turn titles into clean SEO-friendly URL slugs with Unicode transliteration and optional stop-word removal, or convert URL slugs back to readable titles.",
+      
+      "Convert titles into clean, lowercase SEO URL slugs with Unicode transliteration and stop-word removal, or convert slugs back to titles free.",
     introduction:
       "Clean, readable slugs (`/tools/json-formatter` instead of `/tools/JSON%20Formatter!!`) improve both Google crawl clarity and click-through trust. Generate single or bulk slugs line-by-line, or reverse slugs back to Title Case.",
     howToUse: [
@@ -304,7 +309,8 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     processingMode: "browser",
     seoTitle: "Reverse Text, Reverse Words & Text Repeater Online",
     seoDescription:
-      "Reverse text characters, flip word order, invert line order, or repeat strings up to 1,000 times with custom separators directly in your browser.",
+      
+      "Reverse text characters, flip word order, invert lines, or repeat any string up to 1,000 times with custom separators online for free.",
     introduction:
       "Handy for testing string algorithms, inverting log file order (newest-first to oldest-first), or generating repeated test payloads with custom separators.",
     howToUse: [
@@ -348,9 +354,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["number-system-converter", "base64-encoder-decoder", "url-encoder-decoder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Text to Binary, Hex & ASCII Converter Online (Bidirectional UTF-8)",
+    seoTitle: "Text to Binary, Hex & ASCII Converter Online Free",
     seoDescription:
-      "Convert between plain text, 8-bit Binary, Hexadecimal bytes, and Decimal ASCII/UTF-8 codes interactively with a byte-by-byte breakdown table.",
+      
+      "Convert UTF-8 text to 8-bit binary, hexadecimal bytes, and decimal ASCII codes — or decode binary/hex back to readable text online for free.",
     introduction:
       "Inspect exact UTF-8 byte encodings for debugging network protocols, binary buffers, or computer science assignments. Convert seamlessly between plain text, 8-bit binary, hexadecimal, and decimal ASCII codes.",
     howToUse: [
@@ -394,9 +401,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["duplicate-line-remover", "regex-tester", "html-seo-analyzer", "url-encoder-decoder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Email & URL Link Extractor Online — Pull Emails & Links from Raw Text",
+    seoTitle: "Email & URL Extractor Online — Pull Links From Text",
     seoDescription:
-      "Extract unique email addresses, HTTP/HTTPS URLs, and domain names from raw text, logs, or HTML source directly in your browser. Zero server uploads.",
+      
+      "Extract and deduplicate email addresses, HTTP/HTTPS URLs, and unique domains from raw text, logs, or HTML locally online for free.",
     introduction:
       "Pulling contact emails from messy threads or extracting every link from an HTML page takes seconds when done locally. Choose Emails, URLs, or Unique Domains, deduplicate automatically, and export to clipboard or CSV.",
     howToUse: [
@@ -440,9 +448,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["dummy-data-generator", "word-counter", "markdown-editor"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Lorem Ipsum Generator Online — Paragraphs, Sentences, Words & HTML",
+    seoTitle: "Lorem Ipsum Generator Online — Words & Paragraphs",
     seoDescription:
-      "Generate classic Lorem Ipsum placeholder text by paragraphs, sentences, or exact word counts with optional HTML `<p>` tag wrapping.",
+      
+      "Generate classic Lorem Ipsum placeholder paragraphs, sentences, words, or HTML <p> tags online for free for UI wireframes and mockups.",
     introduction:
       "Fill layout wireframes and typography specimens cleanly without distracting readers with real copy. Generate exact counts of paragraphs, sentences, or words and copy in one click.",
     howToUse: [
@@ -497,9 +506,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Unix Timestamp Converter Online — Epoch Seconds/ms ↔ UTC, IST & Local",
+    seoTitle: "Unix Timestamp Converter — Epoch to UTC, IST & Date",
     seoDescription:
-      "Convert Unix timestamps (seconds or milliseconds) to human-readable UTC, IST, ISO-8601, and local dates, or convert any date back to Unix epoch time.",
+      
+      "Convert Unix epoch seconds or milliseconds to UTC, IST, ISO-8601, and local dates online for free, with a live ticking current epoch clock.",
     introduction:
       "APIs, JWT claims (`exp`/`iat`), databases, and log files store timestamps as Unix epoch integers. Instantly decode seconds (10-digit) or milliseconds (13-digit) into UTC, Asia/Kolkata (IST), and your local timezone, or generate an epoch integer for any date.",
     howToUse: [
@@ -547,9 +557,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Date Difference, Working Business Days & Date Add/Subtract Calculator",
+    seoTitle: "Date Difference & Business Days Calculator Online",
     seoDescription:
-      "Calculate exact days, weeks, months, and working business days between two dates (excluding weekends and holidays), or add/subtract days, weeks, and months cleanly.",
+      
+      "Count days, weeks, months, and working business days between dates (excluding weekends & holidays) or add/subtract intervals online for free.",
     introduction:
       "Calculate sprint lengths, notice periods, SLA business-day deadlines, or invoice due dates (`Net 30` / `Net 45`) cleanly with weekend and custom holiday exclusion.",
     howToUse: [
@@ -595,9 +606,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "World Clock, DST-Aware Time Zone Converter & Global Meeting Planner",
+    seoTitle: "World Clock & Time Zone Converter — IST, EST, UTC",
     seoDescription:
-      "Convert times across IANA time zones (IST, UTC, EST/EDT, PST/PDT, GMT/BST, CET, SGT) with automatic Daylight Saving Time handling and a visual meeting overlap planner.",
+      
+      "Convert times across DST-aware IANA time zones (IST, UTC, EST, PST, GMT, CET) and find global meeting overlaps visually online for free.",
     introduction:
       "Distributed engineering teams across India, Europe, and North America constantly get tripped up by Daylight Saving Time shifts (`EST` vs `EDT`, `GMT` vs `BST`) while India stays fixed at `UTC+05:30`. Powered by the browser's native IANA timezone engine (`Intl.DateTimeFormat`), DST transitions are always exact for the chosen date.",
     howToUse: [
@@ -636,9 +648,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["stopwatch-timer", "date-difference-calculator", "age-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Countdown Calculator — Live Days, Hours, Minutes & Seconds",
+    seoTitle: "Online Countdown Timer — Days Until Any Date Free",
     seoDescription:
-      "Set a live ticking countdown to any future date and time (product launches, exams, deadlines, or holidays) in days, hours, minutes, and seconds.",
+      
+      "Create a live second-by-second countdown in days, hours, minutes, and seconds to any launch, exam, holiday, or milestone online for free.",
     introduction:
       "Keep launch dates and project milestones front and center with a crisp dark countdown board that updates every second.",
     howToUse: [
@@ -676,9 +689,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["countdown-calculator", "world-clock-timezone-converter", "date-difference-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Stopwatch with Laps & Focus Countdown Timer",
+    seoTitle: "Online Stopwatch with Laps & Pomodoro Timer Free",
     seoDescription:
-      "Accurate drift-free browser stopwatch with lap split times and CSV export, plus a customizable Pomodoro & countdown timer with gentle Web Audio chime.",
+      
+      "Accurate drift-free browser stopwatch with lap splits and CSV export, plus a focus/Pomodoro countdown timer with gentle Web Audio chime.",
     introduction:
       "Time benchmarks, workouts, or deep-work coding sprints right inside a clean, distraction-free browser tab with keyboard shortcuts (`Space` to start/pause).",
     howToUse: [
@@ -720,9 +734,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["date-difference-calculator", "age-calculator", "world-clock-timezone-converter"],
     published: true,
     processingMode: "browser",
-    seoTitle: "ISO Week Number Calculator, Leap Year Checker & Calendar Generator",
+    seoTitle: "Week Number Calculator, Leap Year & Calendar Online",
     seoDescription:
-      "Check ISO-8601 week numbers, day-of-year counts, leap years (with 4/100/400 rule breakdown), and generate clean monthly calendars for any year.",
+      
+      "Check ISO-8601 week numbers, day-of-year, leap years (with 4/100/400 rule breakdown), and generate clean monthly calendars online for free.",
     introduction:
       "Planning quarterly roadmaps (`2026-W49`), testing calendar edge cases (`2100` is NOT a leap year!), or inspecting month weekday layouts is fast and exact with ISO-8601 week arithmetic.",
     howToUse: [
@@ -777,9 +792,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Unit Converter Online — Length, Weight, Temperature, Speed, Area & Volume",
+    seoTitle: "Unit Converter Online — Length, Weight, Temp & Area",
     seoDescription:
-      "Convert Length, Weight/Mass, Temperature (°C/°F/K), Speed, Area, and Volume accurately across Metric and Imperial units with a live all-units comparison table.",
+      
+      "Convert Length, Weight, Temperature (°C/°F/K), Speed, Area, and Volume across Metric and Imperial units with an all-units comparison table.",
     introduction:
       "Switch smoothly between metric and imperial measurements without hunting across six separate pages. Enter a number once to see the exact conversion plus every equivalent unit in that measurement family simultaneously.",
     howToUse: [
@@ -826,9 +842,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Data Storage Converter — Bytes, KB, MB, GB, TB & Binary KiB/MiB/GiB",
+    seoTitle: "Data Storage Converter — Bytes, KB, MB, GB & MiB",
     seoDescription:
-      "Convert Bits, Bytes, KB, MB, GB, TB (SI base-1000) and KiB, MiB, GiB, TiB (IEC base-1024) simultaneously. Built for cloud, RAM, and disk sizing.",
+      
+      "Convert Bits, Bytes, Decimal SI (KB/MB/GB/TB) and Binary IEC (KiB/MiB/GiB/TiB) units side by side online for free — built for devs & cloud.",
     introduction:
       "Ever wondered why a 1 TB drive displays as ~931 GiB in your operating system? Disk makers use decimal SI (`1000³`), while memory and OS kernels often report binary IEC (`1024³`). Compare both standards side by side cleanly.",
     howToUse: [
@@ -876,9 +893,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Number System Converter — Binary, Octal, Decimal & Hex (BigInt Precision)",
+    seoTitle: "Binary, Octal, Decimal & Hex Converter Online Free",
     seoDescription:
-      "Convert Binary, Octal, Decimal, Hexadecimal, and custom Base 2–36 integers simultaneously with exact BigInt precision for 64-bit and 128-bit values.",
+      
+      "Convert arbitrarily large integers across Binary, Octal, Decimal, Hexadecimal, and Base 2–36 with exact BigInt precision online for free.",
     introduction:
       "Standard JavaScript `parseInt` loses precision above 53 bits (`2^53 − 1`). This converter uses native `BigInt` arithmetic so 64-bit hashes, memory addresses, IPv6 chunks, and bitwise flags convert without rounding error.",
     howToUse: [
@@ -924,9 +942,10 @@ export const TEXT_TIME_AND_CONVERTER_TOOLS: ToolDefinition[] = [
     relatedTools: ["unit-converter", "data-storage-converter", "percentage-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Pressure, Energy & Fuel Efficiency Converter Online (PSI, kWh, km/L, MPG)",
+    seoTitle: "Pressure, Energy & Fuel Economy Converter Online",
     seoDescription:
-      "Convert Pressure (Pa, kPa, bar, PSI, atm, mmHg), Energy (J, kJ, cal, kcal, Wh, kWh, BTU), and Fuel Efficiency (km/L, L/100km, MPG US & UK) accurately.",
+      
+      "Convert PSI to bar/Pa/atm, kWh to Joules/kcal/BTU, and vehicle fuel efficiency (km/L, L/100km, US & UK MPG) accurately online for free.",
     introduction:
       "Quickly convert vehicle mileage between Indian `km/L`, European `L/100km`, and US/UK `MPG`, compare tire pressure in `PSI` vs `bar`, or translate electrical `kWh` into Joules and BTUs.",
     howToUse: [

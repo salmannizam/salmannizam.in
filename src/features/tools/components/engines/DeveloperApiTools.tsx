@@ -683,7 +683,7 @@ function CssStudioTool() {
             {gType === "linear" ? (
               <div>
                 <div className="flex justify-between"><span className={LABEL_CLASS}>Angle</span><span className="font-mono text-xs text-copper-light">{angle}°</span></div>
-                <input type="range" min={0} max={360} value={angle} onChange={(e) => setAngle(Number(e.target.value))} className="w-full accent-[#D99B58]" />
+                <input type="range" min={0} max={360} value={angle} onChange={(e) => setAngle(Number(e.target.value))} className="w-full accent-copper" />
               </div>
             ) : null}
             <div className="grid grid-cols-2 gap-3">
@@ -703,7 +703,7 @@ function CssStudioTool() {
               </div>
             </div>
             <label className="inline-flex items-center gap-2 text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={useThird} onChange={(e) => setUseThird(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={useThird} onChange={(e) => setUseThird(e.target.checked)} className="accent-copper" />
               <span>Add 3rd Color Stop</span>
             </label>
             {useThird ? (
@@ -734,12 +734,12 @@ function CssStudioTool() {
             ].map((s) => (
               <div key={s.label}>
                 <div className="flex justify-between"><span className={LABEL_CLASS}>{s.label}</span><span className="font-mono text-xs text-copper-light">{s.val}{s.unit}</span></div>
-                <input type="range" min={s.min} max={s.max} value={s.val} onChange={(e) => s.set(Number(e.target.value))} className="w-full accent-[#D99B58]" />
+                <input type="range" min={s.min} max={s.max} value={s.val} onChange={(e) => s.set(Number(e.target.value))} className="w-full accent-copper" />
               </div>
             ))}
             <div>
               <div className="flex justify-between"><span className={LABEL_CLASS}>Opacity</span><span className="font-mono text-xs text-copper-light">{alpha}</span></div>
-              <input type="range" min={0.05} max={1} step={0.05} value={alpha} onChange={(e) => setAlpha(Number(e.target.value))} className="w-full accent-[#D99B58]" />
+              <input type="range" min={0.05} max={1} step={0.05} value={alpha} onChange={(e) => setAlpha(Number(e.target.value))} className="w-full accent-copper" />
             </div>
           </div>
           <div className="lg:col-span-7 space-y-4">

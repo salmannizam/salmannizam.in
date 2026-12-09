@@ -27,15 +27,26 @@ const ThemeContext = createContext<ThemeContextValue>({
   toggleTheme: () => {},
 });
 
-function applyDomTheme(next: SiteTheme) {
+function applyDomTheme(next: SiteTheme, instant = false) {
   const root = document.documentElement;
+  if (instant) {
+    root.classList.add("theme-switching");
+  }
   root.dataset.theme = next;
   root.classList.toggle("dark", next === "dark");
 
   // Keep browser mobile chrome theme-color aligned with active palette
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) {
-    meta.setAttribute("content", next === "dark" ? "#07080B" : "#F8FAFC");
+    meta.setAttribute("content", next === "dark" ? "#07080B" : "#FAFCFF");
+  }
+
+  if (instant) {
+    // Force single synchronous repaint before restoring hover transitions
+    void window.getComputedStyle(root).color;
+    requestAnimationFrame(() => {
+      root.classList.remove("theme-switching");
+    });
   }
 }
 
@@ -58,7 +69,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   const setTheme = useCallback((next: SiteTheme) => {
     setThemeState(next);
-    applyDomTheme(next);
+    applyDomTheme(next, true);
     try {
       window.localStorage.setItem(STORAGE_KEY, next);
     } catch {
@@ -69,7 +80,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const toggleTheme = useCallback(() => {
     setThemeState((prev) => {
       const next: SiteTheme = prev === "light" ? "dark" : "light";
-      applyDomTheme(next);
+      applyDomTheme(next, true);
       try {
         window.localStorage.setItem(STORAGE_KEY, next);
       } catch {

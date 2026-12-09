@@ -39,6 +39,8 @@ export function buildPageMetadata(params: {
   publishedTime?: string;
   modifiedTime?: string;
   noIndex?: boolean;
+  exactTitle?: boolean;
+  keywords?: string[];
 }): Metadata {
   const base = params.settings.canonicalUrl || "https://salmannizam.in";
   const url = absoluteUrl(params.path, base);
@@ -50,8 +52,9 @@ export function buildPageMetadata(params: {
   const hasBrandName = /salman nizam/i.test(params.title);
 
   return {
-    title: hasBrandName ? { absolute: params.title } : params.title,
+    title: params.exactTitle || hasBrandName ? { absolute: params.title } : params.title,
     description: params.description,
+    ...(params.keywords && params.keywords.length > 0 ? { keywords: params.keywords } : {}),
     alternates: {
       canonical: url,
     },

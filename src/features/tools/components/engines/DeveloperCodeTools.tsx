@@ -641,7 +641,7 @@ function HtmlEntityTool() {
           />
           {mode === "encode" ? (
             <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={nonAscii} onChange={(e) => setNonAscii(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={nonAscii} onChange={(e) => setNonAscii(e.target.checked)} className="accent-copper" />
               <span>Encode Non-ASCII (©, —, ₹)</span>
             </label>
           ) : null}
@@ -825,11 +825,11 @@ function DiffCheckerTool() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap gap-2.5">
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={ignoreWhitespace} onChange={(e) => setIgnoreWhitespace(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={ignoreWhitespace} onChange={(e) => setIgnoreWhitespace(e.target.checked)} className="accent-copper" />
             <span>Ignore Whitespace</span>
           </label>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={ignoreCase} onChange={(e) => setIgnoreCase(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={ignoreCase} onChange={(e) => setIgnoreCase(e.target.checked)} className="accent-copper" />
             <span>Ignore Case</span>
           </label>
         </div>

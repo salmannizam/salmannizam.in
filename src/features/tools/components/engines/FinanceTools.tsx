@@ -727,7 +727,7 @@ function ProjectCostTool() {
             <option value="€">EUR (€)</option>
           </select>
         </div>
-        <div><label className={LABEL_CLASS}>Contingency Buffer ({bufferPct}%)</label><input type="range" min={0} max={35} value={bufferPct} onChange={(e) => setBufferPct(Number(e.target.value))} className="w-full accent-[#D99B58] mt-2" /></div>
+        <div><label className={LABEL_CLASS}>Contingency Buffer ({bufferPct}%)</label><input type="range" min={0} max={35} value={bufferPct} onChange={(e) => setBufferPct(Number(e.target.value))} className="w-full accent-copper mt-2" /></div>
         <div><label className={LABEL_CLASS}>Cloud / Tooling Fixed Cost</label><input type="number" min={0} value={infraCost} onChange={(e) => setInfraCost(e.target.value)} className={`${INPUT_CLASS} font-mono`} /></div>
       </div>
 

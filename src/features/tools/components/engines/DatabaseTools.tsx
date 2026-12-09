@@ -330,7 +330,7 @@ function MongoObjectIdTool() {
             <input id="oid-date" type="datetime-local" value={targetDate} onChange={(e) => setTargetDate(e.target.value)} className={`${INPUT_CLASS} font-mono`} />
           </div>
           <label className="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={zeroPad} onChange={(e) => setZeroPad(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={zeroPad} onChange={(e) => setZeroPad(e.target.checked)} className="accent-copper" />
             <span>Zero-Pad Trailing Bytes (Minimum Range Boundary)</span>
           </label>
         </div>
@@ -401,7 +401,7 @@ function SqlFormatterTool() {
           />
           {mode === "format" ? (
             <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={upperCase} onChange={(e) => setUpperCase(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={upperCase} onChange={(e) => setUpperCase(e.target.checked)} className="accent-copper" />
               <span>UPPERCASE Keywords</span>
             </label>
           ) : null}
@@ -634,7 +634,7 @@ function CsvViewerTool() {
             className={`${INPUT_CLASS} w-48`}
           />
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={dedupe} onChange={(e) => setDedupe(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={dedupe} onChange={(e) => setDedupe(e.target.checked)} className="accent-copper" />
             <span>Remove Duplicate Rows</span>
           </label>
         </div>

@@ -91,7 +91,7 @@ function Base64Tool() {
           />
           {mode === "encode" ? (
             <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={urlSafe} onChange={(e) => setUrlSafe(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={urlSafe} onChange={(e) => setUrlSafe(e.target.checked)} className="accent-copper" />
               <span>URL-Safe (Base64URL)</span>
             </label>
           ) : null}
@@ -596,12 +596,12 @@ function UuidUlidTool() {
               />
             </div>
             <label className="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-              <input type="checkbox" checked={uppercase} onChange={(e) => setUppercase(e.target.checked)} className="accent-[#D99B58]" />
+              <input type="checkbox" checked={uppercase} onChange={(e) => setUppercase(e.target.checked)} className="accent-copper" />
               <span>Uppercase</span>
             </label>
             {kind !== "ulid" ? (
               <label className="inline-flex items-center gap-2 px-3 py-2.5 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-                <input type="checkbox" checked={noHyphens} onChange={(e) => setNoHyphens(e.target.checked)} className="accent-[#D99B58]" />
+                <input type="checkbox" checked={noHyphens} onChange={(e) => setNoHyphens(e.target.checked)} className="accent-copper" />
                 <span>Strip Hyphens</span>
               </label>
             ) : null}
@@ -745,7 +745,7 @@ function PasswordGeneratorTool() {
             max={128}
             value={length}
             onChange={(e) => setLength(Number(e.target.value))}
-            className="w-full accent-[#D99B58]"
+            className="w-full accent-copper"
           />
         </div>
 
@@ -779,7 +779,7 @@ function PasswordGeneratorTool() {
           { label: "Exclude Ambiguous (0, O, l, 1, I)", val: noAmbiguous, set: setNoAmbiguous },
         ].map((opt) => (
           <label key={opt.label} className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={opt.val} onChange={(e) => opt.set(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={opt.val} onChange={(e) => opt.set(e.target.checked)} className="accent-copper" />
             <span>{opt.label}</span>
           </label>
         ))}
@@ -891,7 +891,7 @@ function HashGeneratorTool() {
             <input type="file" onChange={(e) => void handleFile(e)} className="hidden" />
           </label>
           <label className="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-border-dark bg-charcoal text-xs text-ink-light cursor-pointer">
-            <input type="checkbox" checked={uppercase} onChange={(e) => setUppercase(e.target.checked)} className="accent-[#D99B58]" />
+            <input type="checkbox" checked={uppercase} onChange={(e) => setUppercase(e.target.checked)} className="accent-copper" />
             <span>Uppercase Hex</span>
           </label>
         </div>

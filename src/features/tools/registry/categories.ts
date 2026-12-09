@@ -10,9 +10,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Fast browser-side utilities for JSON, YAML, XML, Base64, JWT tokens, regex testing, cron scheduling, code formatting, cURL conversion, and cryptographic hashing.",
     intro:
       "Built for software engineers, API architects, and full-stack developers who need instant, ad-free payload inspection without pasting proprietary JSON, tokens, or scripts into opaque third-party servers. Every formatter, decoder, and converter here executes directly inside your browser.",
-    seoTitle: "Free Online Developer Tools — JSON, JWT, Regex, Base64, Cron & More",
+    seoTitle: "Free Online Developer Tools — JSON, JWT, Regex & Base64",
     seoDescription:
-      "Free browser-based developer tools by Salman Nizam: JSON formatter & validator, JWT decoder, Regex tester, Base64 encoder, Cron parser, cURL converter, and TypeScript schema generator.",
+      "24 free browser-side developer tools: JSON formatter & validator, JWT decoder, Regex tester, Base64, Cron parser, cURL converter & TS generator.",
     icon: "Code2",
     accent: "copper",
     useCases: [
@@ -31,9 +31,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Construct MongoDB filter queries, decode BSON ObjectId timestamps, format and build SQL queries, inspect CSV tables, validate JSON Schemas, and generate structured test data.",
     intro:
       "Purpose-built for backend engineers and data practitioners working daily with MongoDB, PostgreSQL, MySQL, and JSON/CSV pipelines. Build clean queries, inspect embedded ObjectId timestamps, and generate schema-valid fixtures locally without touching production databases.",
-    seoTitle: "Online Database & Data Tools — MongoDB Query Builder, SQL Formatter & CSV Viewer",
+    seoTitle: "Free Database & Data Tools — MongoDB, SQL & CSV Online",
     seoDescription:
-      "Free online database and data utilities: MongoDB Query Builder, ObjectId Inspector, SQL Formatter, SQL INSERT Generator, CSV Column Extractor, JSON Schema Validator, and Mock Data Generator.",
+      "Free browser database tools: MongoDB Query Builder, ObjectId Inspector, SQL Formatter, SQL INSERT Builder, CSV Viewer & JSON Schema Validator.",
     icon: "Database",
     accent: "teal",
     useCases: [
@@ -52,9 +52,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Calculate exact age in years, months, and days, percentages, BMI, statistical averages, fractions, aspect ratios, discounts, bill splits, Roman numerals, and Indian/International number words.",
     intro:
       "Clean, transparent calculators that show not just the answer, but the exact formula and intermediate breakdown behind every calculation — designed for students, analysts, and everyday decisions with zero popups or cluttered forms.",
-    seoTitle: "Free Online Calculators — Age, Percentage, BMI, Ratio, Fractions & More",
+    seoTitle: "Free Online Calculators — Age, Percentage, BMI & Ratio",
     seoDescription:
-      "Accurate free online calculators with transparent formulas: Age Calculator, Percentage Calculator, BMI Calculator, Ratio & Aspect Scaler, Statistics Average, Fraction Simplifier, and Number to Words.",
+      "10 accurate free calculators with live formulas: Age Calculator, Percentage, BMI, Aspect Ratio, Average, Fractions, Discount & Number to Words.",
     icon: "Calculator",
     accent: "copper",
     useCases: [
@@ -73,9 +73,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Plan loans with full amortization schedules, compute Indian GST (exclusive/inclusive + GSTIN check), compound interest, salary hikes, profit margins, invoices, freelance rates, and software project budgets.",
     intro:
       "Practical financial and business modeling calculators built for founders, freelancers, salaried professionals, and small teams. Every calculator runs locally so your salary, pricing, and invoice numbers stay private on your device.",
-    seoTitle: "Free Finance & Business Calculators — EMI, GST, Interest, Salary & Margin",
+    seoTitle: "Free Finance Calculators India — EMI, GST, Salary & Tax",
     seoDescription:
-      "Free private financial calculators: Loan EMI with amortization schedule, Indian GST & GSTIN validator, Compound Interest, Salary & Hike converter, Profit Margin, Invoice & Freelance Rate calculators.",
+      "Free private finance tools: Home/Car Loan EMI with amortization, India GST & GSTIN validator, Compound Interest, Salary Hike, Margin & Invoice.",
     icon: "Landmark",
     accent: "teal",
     useCases: [
@@ -94,9 +94,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Analyze word count, reading time, and keyword density, convert text case, remove duplicate lines and extra spaces, build SEO slugs, run regex find-and-replace, extract emails/URLs, and encode binary/hex.",
     intro:
       "High-speed browser text processors engineered for writers, editors, marketers, and developers cleaning logs, lists, or copy. Handles large multi-thousand-line text blocks smoothly without sending your drafts to any server.",
-    seoTitle: "Free Online Text Tools — Word Counter, Case Converter, Deduplicator & More",
+    seoTitle: "Free Online Text Tools — Word Counter, Case & Slug",
     seoDescription:
-      "Fast browser-based text tools: Word & Reading Time Counter, Case Converter, Duplicate Line Remover, Extra Space Cleaner, Regex Find & Replace, URL Slug Generator, and Email/URL Extractor.",
+      "10 fast browser text tools: Word & Reading Time Counter, Case Converter, Duplicate Line Remover, Space Cleaner, Regex Replace & URL Slug Maker.",
     icon: "Type",
     accent: "copper",
     useCases: [
@@ -115,9 +115,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Compress, resize, crop, and convert JPG, PNG, and WebP images locally using HTML5 Canvas — plus Base64 conversion, multi-size Favicon .ico generation, QR Code generator/reader, color contrast checker, and EXIF stripper.",
     intro:
       "Unlike upload-based sites that transmit your personal or proprietary images to remote servers, every image utility here runs locally inside your browser using the HTML5 Canvas and File APIs — delivering instant previews with complete privacy.",
-    seoTitle: "Free Private Image Tools — Compress, Resize, Crop, Convert, Favicon & QR",
+    seoTitle: "Free Image Tools Online — Compress, Resize, WebP & QR",
     seoDescription:
-      "100% browser-side image utilities: Image Compressor, Resizer, Cropper, JPG/PNG/WebP Converter, Favicon Generator, QR Code Generator & Reader, WCAG Color Picker, and EXIF Metadata Viewer.",
+      "100% browser-side image tools with zero upload: Image Compressor, Resizer, Cropper, JPG/PNG/WebP Converter, Favicon .ICO, QR Code & EXIF Viewer.",
     icon: "Image",
     accent: "teal",
     useCases: [
@@ -136,9 +136,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Convert Unix timestamps, calculate working days and date intervals, plan global meetings across DST-aware IANA time zones, run countdowns, lap stopwatches, Pomodoro timers, and check ISO week numbers & leap years.",
     intro:
       "Reliable date and timezone utilities powered by the native IANA timezone database (`Intl.DateTimeFormat`) so daylight-saving transitions, leap years, and ISO-8601 week boundaries are handled accurately across global teams.",
-    seoTitle: "Online Date & Time Tools — Unix Timestamp, World Clock, Business Days & Timer",
+    seoTitle: "Free Date & Time Tools — Unix Epoch, Time Zones & Timer",
     seoDescription:
-      "Accurate date and time utilities: Unix Epoch Converter, Date Difference & Business Days Calculator, DST-aware World Clock & Meeting Planner, Event Countdown, Stopwatch & Timer, and ISO Week Calendar.",
+      "Accurate DST-aware date & time tools: Unix Timestamp Converter, Business Days Calculator, World Clock & IST Meeting Planner, Countdown & Timer.",
     icon: "Clock",
     accent: "copper",
     useCases: [
@@ -157,9 +157,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Convert length, weight, temperature, speed, area, volume, SI & IEC data storage (KB/KiB/MB/MiB/GB/TB), arbitrary number bases (Binary, Octal, Decimal, Hex up to Base 36), pressure, energy, and fuel efficiency.",
     intro:
       "Precision unit and base converters engineered for both everyday reference and software/engineering accuracy — including explicit SI (base-1000) vs IEC (base-1024) storage conversions and arbitrary-precision `BigInt` radix arithmetic.",
-    seoTitle: "Free Online Converters — Units, Data Storage (MB/GB/MiB) & Binary/Hex",
+    seoTitle: "Free Unit & System Converters — Length, MB/GB & Binary",
     seoDescription:
-      "Precision online converters: Length, Weight, Temperature, Speed, Area & Volume Converter, Data Storage (Bytes/KB/MB/GB/TB & KiB/MiB), Binary/Decimal/Hex Number System, and Pressure/Energy/Fuel.",
+      "High-precision online converters: Length, Weight, Temperature, Speed, Area, Volume, SI/IEC Data Storage (MB/GB/MiB) & BigInt Binary/Hex bases.",
     icon: "ArrowLeftRight",
     accent: "teal",
     useCases: [
@@ -178,9 +178,9 @@ export const TOOL_CATEGORIES: ToolCategoryDefinition[] = [
       "Preview Google SERP snippets and Open Graph/Twitter cards, generate robots.txt, XML sitemaps, JSON-LD schema markup, and UTM campaign URLs, inspect HTML headings & canonicals, and trace HTTP headers & redirect chains.",
     intro:
       "Practical technical SEO and web engineering utilities built from real production experience optimizing Next.js sites. Every text/HTML checker runs locally in your browser, and the live HTTP header & redirect inspector uses strict SSRF protection and timeout controls.",
-    seoTitle: "Free Web & Technical SEO Tools — SERP Preview, JSON-LD, Robots.txt & Headers",
+    seoTitle: "Free Web & SEO Tools — SERP Preview, Schema & Redirects",
     seoDescription:
-      "Technical SEO & web tools: Google SERP Meta Preview, Open Graph & Twitter Card Tester, Robots.txt & Sitemap XML Generators, JSON-LD Schema Builder, UTM Builder, HTML SEO Inspector, and HTTP Redirect Checker.",
+      "Technical SEO utilities: Google SERP Preview, Open Graph & Twitter Card Tester, Robots.txt, Sitemap XML, JSON-LD Schema, UTM & Redirect Checker.",
     icon: "Globe",
     accent: "copper",
     useCases: [

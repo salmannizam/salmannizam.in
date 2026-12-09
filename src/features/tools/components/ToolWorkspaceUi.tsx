@@ -6,10 +6,10 @@ import { copyToClipboard, downloadTextFile } from "@/features/tools/utils/clipbo
 import { cn } from "@/lib/utils";
 
 export const INPUT_CLASS =
-  "w-full px-3.5 py-2.5 rounded-xl border border-border-dark bg-charcoal text-sm text-ink-light placeholder:text-ink-light-muted/55 focus:outline-none focus:border-copper focus:ring-1 focus:ring-copper/30 transition-colors";
+  "w-full px-3.5 py-2.5 rounded-xl border border-border-dark bg-charcoal text-sm text-ink-light placeholder:text-ink-light-muted/60 focus:outline-none focus:border-copper focus:ring-2 focus:ring-copper/20 transition-colors";
 
 export const MONO_TEXTAREA_CLASS =
-  "w-full px-4 py-3.5 rounded-xl border border-border-dark bg-obsidian text-[13px] font-mono text-ink-light placeholder:text-ink-light-muted/50 leading-relaxed focus:outline-none focus:border-copper focus:ring-1 focus:ring-copper/30 transition-colors resize-y";
+  "w-full px-4 py-3.5 rounded-xl border border-border-dark bg-charcoal dark:bg-obsidian text-[13px] font-mono text-ink-light placeholder:text-ink-light-muted/55 leading-relaxed focus:outline-none focus:border-copper focus:ring-2 focus:ring-copper/20 transition-colors resize-y";
 
 export const LABEL_CLASS =
   "block font-mono text-[11px] uppercase tracking-[0.14em] text-ink-light-muted mb-1.5";

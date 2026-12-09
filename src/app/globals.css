@@ -4,47 +4,48 @@
 
 /* ============================================================================
    Dual-Theme Architectural Design Tokens
-   Default (:root) = Architectural Daylight Porcelain-Slate & Burnished Copper
+   Default (:root) = Executive Architectural Daylight (Snow-White, Sapphire & Teal)
    Dark ([data-theme="dark"]) = Unified Layered Obsidian & Luminous Copper
    ============================================================================ */
 :root {
   color-scheme: light;
 
-  /* 3-Tier Light Architectural Surface Hierarchy (Crisp cool slate — zero yellow cast) */
-  --theme-bg-primary: #f8fafc;
-  --theme-bg-secondary: #eff3f8;
+  /* 3-Tier Light Architectural Surface Hierarchy (Crisp snow-white & cool mist slate) */
+  --theme-bg-primary: #fafcff;
+  --theme-bg-secondary: #f2f6fc;
   --theme-surface: #ffffff;
-  --theme-surface-elevated: #f1f5f9;
-  --theme-border: #dbe3ee;
+  --theme-surface-elevated: #ebf1f9;
+  --theme-border: #dfe7f2;
+  --theme-code-bg: #f2f6fc;
 
-  /* High-Contrast Daylight Editorial Ink */
-  --theme-ink: #0b1120;
+  /* High-Contrast Daylight Editorial Ink (WCAG AAA) */
+  --theme-ink: #0b1221;
   --theme-ink-muted: #475569;
 
-  /* Burnished Architectural Copper-Bronze & Deep Precision Teal (WCAG AA/AAA) */
-  --theme-copper: #a84b08;
-  --theme-copper-light: #8a3c06;
+  /* Executive Sapphire Blue & Deep Precision Teal (WCAG AA+/AAA) */
+  --theme-copper: #1d4ed8;
+  --theme-copper-light: #1e40af;
   --theme-teal: #0f766e;
 
   /* Editorial & Atmospheric Helpers */
   --theme-prose-body: #334155;
-  --theme-grid-line: rgba(15, 23, 42, 0.045);
-  --theme-grain-opacity: 0.014;
-  --theme-shadow-sm: rgba(15, 23, 42, 0.06);
-  --theme-shadow-lg: rgba(15, 23, 42, 0.11);
-  --theme-watermark: rgba(11, 17, 32, 0.05);
-  --theme-selection-bg: rgba(168, 75, 8, 0.16);
-  --theme-selection-ink: #0b1120;
+  --theme-grid-line: rgba(15, 23, 42, 0.036);
+  --theme-grain-opacity: 0.011;
+  --theme-shadow-sm: rgba(15, 23, 42, 0.055);
+  --theme-shadow-lg: rgba(15, 23, 42, 0.095);
+  --theme-watermark: rgba(11, 18, 33, 0.042);
+  --theme-selection-bg: rgba(29, 78, 216, 0.14);
+  --theme-selection-ink: #0b1221;
   --theme-svg-muted: #cbd5e1;
 
   /* Semantic Status Tokens (Light) */
   --theme-danger-text: #b91c1c;
-  --theme-danger-bg: rgba(220, 38, 38, 0.08);
-  --theme-danger-border: rgba(220, 38, 38, 0.28);
+  --theme-danger-bg: rgba(220, 38, 38, 0.07);
+  --theme-danger-border: rgba(220, 38, 38, 0.25);
   --theme-success-text: #047857;
-  --theme-success-bg: rgba(5, 150, 105, 0.09);
-  --theme-ambient-copper-opacity: 0.09;
-  --theme-ambient-teal-opacity: 0.08;
+  --theme-success-bg: rgba(5, 150, 105, 0.08);
+  --theme-ambient-copper-opacity: 0.075;
+  --theme-ambient-teal-opacity: 0.065;
 }
 
 html[data-theme="dark"] {
@@ -56,6 +57,7 @@ html[data-theme="dark"] {
   --theme-surface: #151a24;
   --theme-surface-elevated: #1c2331;
   --theme-border: #222938;
+  --theme-code-bg: #07080b;
 
   /* Luminous Dark Typography Contrast */
   --theme-ink: #f4f5f7;
@@ -117,6 +119,12 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -163,13 +171,15 @@ body {
 
 /* Theme-aware soft architectural card & workspace shadows */
 .theme-shadow-sm {
-  box-shadow: 0 10px 30px -12px var(--theme-shadow-sm);
+  box-shadow:
+    0 1px 2px 0 var(--theme-shadow-sm),
+    0 10px 26px -14px var(--theme-shadow-sm);
 }
 
 .theme-shadow-lg {
   box-shadow:
-    0 20px 50px -18px var(--theme-shadow-lg),
-    0 4px 14px -6px var(--theme-shadow-sm);
+    0 2px 6px -1px var(--theme-shadow-sm),
+    0 22px 48px -18px var(--theme-shadow-lg);
 }
 
 /* Smooth GPU-composited infinite marquee tracks */
@@ -341,7 +351,7 @@ body {
 }
 
 .article-prose pre {
-  background-color: var(--theme-bg-primary);
+  background-color: var(--theme-code-bg);
   color: var(--theme-ink);
   padding: 1.35rem 1.6rem;
   border-radius: 10px;

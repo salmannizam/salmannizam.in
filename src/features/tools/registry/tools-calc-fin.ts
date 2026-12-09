@@ -36,9 +36,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Age Calculator Online — Exact Age in Years, Months, Days & Next Birthday",
+    seoTitle: "Age Calculator Online — Exact Years, Months & Days",
     seoDescription:
-      "Calculate your exact age in years, months, days, weeks, and total days lived from your date of birth. Handles leap years accurately and shows your next birthday countdown.",
+      
+      "Calculate exact age from date of birth in years, months, days, total days lived, and next birthday countdown online for free with leap-year math.",
     introduction:
       "Whether filling out official application forms, verifying eligibility cutoffs, or checking how many days until a milestone birthday, calendar month lengths (28–31 days) and leap years make mental age math error-prone. This calculator computes exact calendar-aware age instantly.",
     howToUse: [
@@ -90,9 +91,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Percentage Calculator Online — % of Number, Increase, Decrease & Difference",
+    seoTitle: "Percentage Calculator Online — % Increase & Change",
     seoDescription:
-      "Calculate X% of Y, what percent X is of Y, percentage increase/decrease, and percentage difference instantly with clear formulas.",
+      
+      "Calculate X% of a number, percentage increase, percentage decrease, and percentage difference online for free with clear step-by-step formulas.",
     introduction:
       "From analyzing SaaS growth rates and exam scores to comparing price drops, percentage questions usually fall into four patterns. Every mode runs simultaneously on one clean screen with transparent step-by-step math.",
     howToUse: [
@@ -133,9 +135,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "BMI Calculator Online — Metric & Imperial Body Mass Index + Healthy Range",
+    seoTitle: "BMI Calculator Online — Metric & Imperial Weight",
     seoDescription:
-      "Calculate your Body Mass Index (BMI) in kg/cm or lbs/ft-in with a visual WHO scale and healthy weight range for your height. Private browser-side calculation.",
+      
+      "Calculate your Body Mass Index (BMI) in kg/cm or lbs/ft-in online for free. View WHO weight category and healthy weight range instantly.",
     introduction:
       "Body Mass Index (BMI) is a widely used screening ratio comparing weight to height squared. Enter Metric or Imperial units to compute your BMI alongside the standard WHO classification range and corresponding healthy weight band.",
     howToUse: [
@@ -176,9 +179,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["image-resizer", "fraction-calculator", "percentage-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Ratio & Aspect Ratio Calculator Online — Simplify & Scale Proportions",
+    seoTitle: "Ratio & Aspect Ratio Calculator Online — Free Tool",
     seoDescription:
-      "Simplify ratios using GCD, solve `A:B = C:X` proportions, and calculate exact pixel widths and heights for 16:9, 4:3, 21:9, and custom aspect ratios.",
+      
+      "Simplify ratios to lowest terms, solve missing proportions, and scale 16:9, 4:3, or custom screen aspect ratios accurately online for free.",
     introduction:
       "Useful for designers resizing banners without distortion, developers computing responsive container aspect ratios, and students solving proportional math problems.",
     howToUse: [
@@ -221,9 +225,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["percentage-calculator", "ratio-calculator", "fraction-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Average, Median, Mode & Standard Deviation Calculator Online",
+    seoTitle: "Average, Median, Mode & Std Dev Calculator Online",
     seoDescription:
-      "Paste any dataset to compute arithmetic mean, median, mode, sum, min, max, range, variance, and population/sample standard deviation instantaneously.",
+      
+      "Calculate arithmetic mean, median, mode, range, variance, and standard deviation from any list of numbers online for free with instant stats.",
     introduction:
       "Go beyond a simple average by seeing whether outliers skew your mean compared to the median, along with spread metrics like variance and standard deviation.",
     howToUse: [
@@ -263,9 +268,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["ratio-calculator", "percentage-calculator", "average-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Fraction Calculator Online — Add, Subtract, Multiply, Divide & Simplify",
+    seoTitle: "Fraction Calculator Online — Add, Multiply & Reduce",
     seoDescription:
-      "Add, subtract, multiply, and divide fractions with step-by-step GCD simplification, mixed-number form, and exact decimal equivalents.",
+      
+      "Add, subtract, multiply, divide, and simplify fractions online for free. View exact reduced fractions, mixed numbers, and decimal values.",
     introduction:
       "Solve exact rational math without rounding errors. Enter any two fractions and choose `+`, `−`, `×`, or `÷` to see the reduced fraction, mixed number, and decimal result.",
     howToUse: [
@@ -312,9 +318,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Number to Words Converter — Indian (Lakh/Crore) & International + Currency",
+    seoTitle: "Number to Words Converter — Indian Lakh/Crore & USD",
     seoDescription:
-      "Convert numbers to English words in both Indian (Lakh, Crore) and International (Million, Billion) systems, including Rupees/Paise and Dollars/Cents cheque format.",
+      
+      "Convert numbers into words in Indian Rupees (Lakh & Crore) or International (Million & Billion) format online for free — ideal for cheques.",
     introduction:
       "Writing cheque amounts, legal agreements, and GST invoices accurately in Indian (Lakh/Crore) or International (Million/Billion) phrasing is instant with side-by-side comparison and decimal/currency handling.",
     howToUse: [
@@ -353,9 +360,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["number-to-words", "number-system-converter", "fraction-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Roman Numeral Converter Online — Bidirectional Number ↔ Roman (1–3999)",
+    seoTitle: "Roman Numeral Converter Online — Number ↔ Roman",
     seoDescription:
-      "Convert numbers (1–3999) to Roman numerals and decode Roman numerals back to integers with strict canonical validation and breakdown.",
+      
+      "Convert numbers (1–3999) to Roman numerals or decode Roman numerals back to integers online for free with clear additive/subtractive validation.",
     introduction:
       "Quickly convert copyright years, outline headings, or historical dates between Arabic integers and canonical Roman numerals with automatic validation of malformed forms like `IIII` or `VX`.",
     howToUse: [
@@ -394,9 +402,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["discount-calculator", "percentage-calculator", "gst-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Tip & Split Bill Calculator Online — Per-Person Total & Tip Breakdown",
+    seoTitle: "Tip & Split Bill Calculator Online — Per-Person Cost",
     seoDescription:
-      "Calculate restaurant tips, tax, and exact per-person bill splits instantly. Supports custom tip percentages, group size, and clean copyable summaries.",
+      
+      "Calculate restaurant tip percentage, tax, and exact per-person bill split online for free. Supports custom tip rates and clean rounding.",
     introduction:
       "Take the friction out of splitting dinner or team outing bills. Enter the subtotal, pick a tip percentage and number of people, and immediately see each person's tip and final share.",
     howToUse: [
@@ -440,9 +449,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["percentage-calculator", "gst-calculator", "profit-margin-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Discount Calculator Online — Final Price, Stacked Coupons & Tax",
+    seoTitle: "Discount Calculator Online — Sale Price & % Saved",
     seoDescription:
-      "Calculate sale price, exact amount saved, stacked double discounts (e.g. 30% + extra 10%), and final taxed checkout totals instantly.",
+      
+      "Calculate final sale price, stacked coupon discounts, tax, and exact money saved online for free. Fast, accurate, and mobile-friendly.",
     introduction:
       "Stacked discounts like '30% off + extra 10% coupon' do not equal 40% off — the second discount applies to the already-reduced price (effectively 37% off). Compute the exact final price and total effective discount percentage instantly.",
     howToUse: [
@@ -494,9 +504,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "EMI Calculator Online — Monthly Loan Payment & Amortization Schedule",
+    seoTitle: "EMI Calculator Online — Home, Car & Loan Schedule",
     seoDescription:
-      "Calculate monthly loan EMI, total interest, total repayment, and view a complete year-by-year or month-by-month amortization schedule with CSV export.",
+      
+      "Calculate monthly loan EMI, total interest payable, and principal vs. interest split online for free. View yearly/monthly schedules & export CSV.",
     introduction:
       "Before committing to a home, auto, or business loan, understanding how much of every installment pays interest versus principal can save lakhs over the tenure. Adjust loan amount, interest rate, and tenure to inspect your full amortization table locally.",
     howToUse: [
@@ -552,9 +563,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "GST Calculator India — Exclusive/Inclusive, CGST/SGST Split & GSTIN Validator",
+    seoTitle: "GST Calculator India Online — Add/Remove GST & GSTIN",
     seoDescription:
-      "Calculate GST exclusive (add GST) and inclusive (remove GST) amounts for 5%, 12%, 18%, 28% or custom slabs with CGST/SGST/IGST breakdown and GSTIN checksum validator.",
+      
+      "Calculate Indian GST (5%, 12%, 18%, 28%) exclusive or inclusive with CGST/SGST & IGST split plus GSTIN format check online for free.",
     introduction:
       "Built for Indian founders, freelancers, agencies, and accountants issuing tax invoices. Instantly add GST to a base quote or reverse-calculate the pre-tax amount from a GST-inclusive payment, and validate client GSTIN syntax before raising invoices.",
     howToUse: [
@@ -603,9 +615,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Simple & Compound Interest Calculator Online — Year-by-Year Schedule",
+    seoTitle: "Compound & Simple Interest Calculator Online Free",
     seoDescription:
-      "Calculate Simple and Compound Interest side by side with daily, monthly, quarterly, or annual compounding, optional monthly contributions, and a yearly growth schedule.",
+      
+      "Calculate simple and compound interest with monthly, quarterly, or annual compounding and year-by-year growth schedule online for free.",
     introduction:
       "Visualize the compounding gap between Simple Interest and Compound Interest over time — with optional recurring monthly contributions so you can model both lump-sum deposits and SIP-style savings.",
     howToUse: [
@@ -652,9 +665,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Salary Calculator — Hourly/Monthly/Annual Converter & Appraisal Hike %",
+    seoTitle: "Salary & Hike Calculator — Hourly, Monthly & CTC",
     seoDescription:
-      "Convert hourly, daily, monthly, and annual salaries with configurable workweeks, or compute your new package and hike percentage during job offers and appraisals.",
+      
+      "Convert hourly, monthly, and annual salary packages and calculate appraisal hike percentage or new salary privately online for free.",
     introduction:
       "Evaluating a freelance hourly contract against a full-time annual offer, or checking what a 22% appraisal adds to your monthly pay? Convert across every pay cadence and compute offer hike percentages instantaneously.",
     howToUse: [
@@ -698,9 +712,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["gst-calculator", "discount-calculator", "invoice-calculator", "commission-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Profit Margin, Markup & Break-Even Calculator Online",
+    seoTitle: "Profit Margin, Markup & Break-Even Calculator Free",
     seoDescription:
-      "Calculate gross profit, profit margin %, markup %, and break-even sales volume & revenue from fixed and variable costs. Built for founders and e-commerce sellers.",
+      
+      "Calculate gross profit margin %, markup %, selling price, and business break-even units online for free. Essential for e-commerce & founders.",
     introduction:
       "Confusing markup with margin is one of the most common pricing mistakes in commerce and SaaS agencies: a 50% markup produces only a 33.3% gross margin. Compute both metrics simultaneously and find your exact break-even threshold.",
     howToUse: [
@@ -740,9 +755,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["gst-calculator", "number-to-words", "project-cost-calculator", "commission-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Invoice Calculator — Multi-Line Items, Discount, GST & Totals",
+    seoTitle: "Invoice Calculator Online — Line Items, Tax & Total",
     seoDescription:
-      "Calculate multi-line invoice subtotals, discounts, GST/tax, and grand totals directly in your browser with copyable summary and print support.",
+      
+      "Build multi-line invoice totals with quantity, rate, discount %, and GST/VAT tax online for free. Copy clean summary or export CSV locally.",
     introduction:
       "Verify multi-line client invoices before sending them out. Add or remove deliverable line items, apply percentage discounts and tax rates, and copy a clean text summary or print directly.",
     howToUse: [
@@ -785,9 +801,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     relatedTools: ["salary-calculator", "project-cost-calculator", "profit-margin-calculator", "invoice-calculator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Sales Commission & Freelance Hourly Rate Calculator Online",
+    seoTitle: "Commission & Freelance Hourly Rate Calculator Free",
     seoDescription:
-      "Calculate sales commission payouts or compute your sustainable freelance hourly and day rates factoring in billable utilization, vacations, and business expenses.",
+      
+      "Calculate tiered sales commissions and realistic freelance hourly or day rates from your target annual income, billable hours, and expenses.",
     introduction:
       "Many freelancers underprice themselves by dividing a desired annual salary by 2,080 hours — forgetting vacations, business overhead, and non-billable sales/admin time. Calculate sustainable hourly & day rates alongside a dedicated sales commission payout tab.",
     howToUse: [
@@ -833,9 +850,10 @@ export const CALCULATOR_AND_FINANCE_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Software Project Cost & Sprint Budget Estimator Online",
+    seoTitle: "Software Project Cost & Sprint Estimator Online",
     seoDescription:
-      "Estimate software development budgets across roles, sprint hours, fixed infrastructure costs, and contingency buffers. Built for technical founders and agencies.",
+      
+      "Estimate software development budgets across roles, sprint hours, contingency buffer, and GST/tax online for free — export CSV locally.",
     introduction:
       "Software budgets rarely fail on base coding hours — they fail when architecture, QA, DevOps deployment, and scope contingency are omitted. Model role-based hours and contingency buffers clearly before proposing a timeline or fixed-price quote.",
     howToUse: [

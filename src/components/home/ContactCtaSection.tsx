@@ -19,22 +19,22 @@ export function ContactCtaSection({
       }
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 md:py-28 relative z-10">
-        <div className="relative rounded-2xl border border-border-dark bg-surface bg-arch-grid-dark p-8 sm:p-14 lg:p-20 overflow-hidden">
-          {/* Restrained warm architectural rim light */}
+        <div className="relative rounded-2xl border border-border-dark bg-surface bg-arch-grid-dark p-8 sm:p-14 lg:p-20 overflow-hidden theme-shadow-lg">
+          {/* Restrained theme-aware architectural rim light */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-36 -right-24 w-[420px] h-[420px] rounded-full opacity-[0.12] blur-3xl"
-            style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 68%)" }}
+            className="pointer-events-none absolute -top-36 -right-24 w-[420px] h-[420px] rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+            style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 68%)" }}
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -bottom-32 -left-24 w-[360px] h-[360px] rounded-full opacity-[0.07] blur-3xl"
-            style={{ background: "radial-gradient(circle, #56B2B5 0%, transparent 70%)" }}
+            className="pointer-events-none absolute -bottom-32 -left-24 w-[360px] h-[360px] rounded-full opacity-[var(--theme-ambient-teal-opacity)] blur-3xl"
+            style={{ background: "radial-gradient(circle, var(--theme-teal) 0%, transparent 70%)" }}
           />
 
           <div className="relative max-w-4xl space-y-8">
             <div className="flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase text-copper">
-              <span>08</span>
+              <span>09</span>
               <span className="w-10 h-[1px] bg-copper/50" />
               <span>Start a Conversation</span>
             </div>

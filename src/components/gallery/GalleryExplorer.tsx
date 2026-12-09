@@ -199,8 +199,8 @@ export function GalleryExplorer({
           <div className="lg:col-span-5 rounded-2xl border border-border-dark bg-surface text-ink-light p-8 sm:p-10 space-y-5 relative overflow-hidden">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full opacity-16 blur-3xl"
-              style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 70%)" }}
+              className="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+              style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 70%)" }}
             />
             <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-copper">
               <span>Archive Status</span>

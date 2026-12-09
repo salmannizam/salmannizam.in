@@ -201,7 +201,7 @@ export function ParallaxFrame({
 export function CursorGlowContainer({
   children,
   className = "",
-  glowColor = "rgba(217, 155, 88, 0.13)",
+  glowColor = "color-mix(in srgb, var(--theme-copper) 13%, transparent)",
 }: {
   children: ReactNode;
   className?: string;

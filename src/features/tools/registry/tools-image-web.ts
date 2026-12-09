@@ -36,9 +36,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Free Private Image Compressor Online — Compress JPG, PNG & WebP Locally",
+    seoTitle: "Image Compressor Online Free — Shrink JPG/PNG/WebP",
     seoDescription:
-      "Compress JPG, PNG, and WebP images directly in your browser with live quality adjustment and exact KB/MB savings. 100% client-side — your private photos are never uploaded.",
+      
+      "Compress JPG, PNG, and WebP images online for free with live quality and KB savings. 100% browser-side — private photos are never uploaded.",
     introduction:
       "Oversized hero banners and blog thumbnails are the #1 cause of slow Largest Contentful Paint (LCP). Compress images to modern WebP or JPEG directly in your browser using HTML5 Canvas — instant previews, zero server uploads, and automatic EXIF metadata stripping.",
     howToUse: [
@@ -91,9 +92,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Image Resizer & Dimension Checker Online — Free Browser Pixel Scaler",
+    seoTitle: "Image Resizer Online Free — Resize Pixels & Presets",
     seoDescription:
-      "Inspect image dimensions and resize JPG, PNG, or WebP photos by exact pixels, percentage, or social presets (OG 1200×630, Instagram, 1080p) privately in your browser.",
+      
+      "Check image dimensions and resize JPG, PNG, or WebP by pixels, percentage, or social presets (1200×630, 1080p) locally in your browser.",
     introduction:
       "Prepare crisp Open Graph thumbnails, profile avatars, or product gallery images at exact pixel dimensions without opening Photoshop. Aspect-ratio locking prevents accidental stretching.",
     howToUse: [
@@ -133,9 +135,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     relatedTools: ["image-resizer", "image-compressor", "favicon-generator", "image-format-converter"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Image Cropper — Free 1:1, 16:9, 4:3 & Custom Browser Crop Tool",
+    seoTitle: "Image Cropper Online Free — 1:1, 16:9 & Custom Crop",
     seoDescription:
-      "Crop JPG, PNG, and WebP images cleanly using preset aspect ratios (1:1, 16:9, 4:3, 4:5) or custom bounds entirely inside your browser with instant download.",
+      
+      "Crop JPG, PNG, and WebP photos visually using 1:1, 16:9, 4:3, 4:5, or custom frames directly inside your browser — zero server uploads.",
     introduction:
       "Frame portraits, trim screenshots, or cut widescreen banners cleanly using exact visual bounds and ratio presets — with zero server upload and crisp lossless Canvas extraction.",
     howToUse: [
@@ -184,9 +187,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Image Format Converter — JPG, PNG & WebP Online (100% Browser-Side)",
+    seoTitle: "Image Converter Online — JPG, PNG & WebP Free Local",
     seoDescription:
-      "Convert between JPG, PNG, and WebP online for free directly inside your browser. Choose quality, set transparent-to-JPG background color, and download instantly.",
+      
+      "Convert JPG to PNG, PNG to JPG, and PNG/JPG to or from WebP online for free in your browser. Tune quality and JPEG matte color instantly.",
     introduction:
       "Need to turn downloaded `.webp` assets into `.png` for a slide deck, or convert heavy `.png` screenshots into fast `.webp` for Next.js? Convert effortlessly between JPG, PNG, and WebP with zero server round-trips.",
     howToUse: [
@@ -231,9 +235,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     relatedTools: ["base64-encoder-decoder", "image-format-converter", "image-compressor"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Image to Base64 & Base64 to Image Converter Online (Data URI)",
+    seoTitle: "Image to Base64 & Base64 to Image Converter Online",
     seoDescription:
-      "Convert images to Base64 Data URIs, CSS background snippets, or HTML img tags — and decode Base64 strings back into previewable downloadable images locally.",
+      
+      "Convert images to Base64 Data URIs, CSS url(), or HTML <img> tags — and decode Base64 strings back into downloadable image files locally.",
     introduction:
       "Inlining tiny icons into HTML emails, debugging API responses that return Base64 avatars, or embedding SVG/PNG data URLs in CSS takes one drop or paste — completely client-side.",
     howToUse: [
@@ -277,9 +282,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Favicon Generator Online — Multi-Size .ICO, Apple Touch & PWA Icons",
+    seoTitle: "Favicon Generator Online — Multi-Size .ICO & PNG",
     seoDescription:
-      "Create real multi-size `favicon.ico` (16px + 32px), Apple Touch Icon (180×180), and Android/PWA PNG icons from any logo or monogram directly in your browser.",
+      
+      "Generate genuine multi-size favicon.ico (16/32/48px), Apple Touch Icon (180px), and PWA PNGs from a logo or monogram locally in-browser.",
     introduction:
       "Every professional web app needs crisp favicons across desktop browser tabs, iOS Home Screen bookmarks, and PWA manifests. Upload your brand mark — or craft a clean text monogram — and export a genuine multi-resolution `.ico` binary plus PNG sizes and `<link>` HTML.",
     howToUse: [
@@ -326,9 +332,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Free QR Code Generator (PNG & SVG) & Online QR Code Reader",
+    seoTitle: "Free QR Code Generator (PNG & SVG) & QR Reader",
     seoDescription:
-      "Generate crisp customizable QR codes for URLs, text, Wi-Fi, and email with PNG and vector SVG downloads, plus decode QR code images locally in your browser.",
+      
+      "Create permanent static QR codes for URLs, Wi-Fi, email & text with custom colors and PNG/SVG download, plus decode QR code images locally.",
     introduction:
       "Unlike SaaS QR generators that wrap your link inside expiring tracking redirects, this tool encodes your exact URL, Wi-Fi config, or text directly into a permanent, static QR code with zero expiration — downloadable in crisp PNG or infinite-resolution SVG.",
     howToUse: [
@@ -382,9 +389,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Color Picker, HEX/RGB/HSL/CMYK Converter & WCAG 2.2 Contrast Checker",
+    seoTitle: "Color Picker, HEX/RGB/HSL & WCAG Contrast Checker",
     seoDescription:
-      "Convert HEX, RGB, HSL, and CMYK colors, sample hex colors directly from any uploaded image, generate tonal shades, and verify WCAG 2.2 AA/AAA contrast ratios.",
+      
+      "Convert HEX, RGB, HSL, and CMYK colors, sample pixels from any image, generate shade palettes, and check WCAG 2.2 AA/AAA text contrast.",
     introduction:
       "Consistent design systems require exact color conversions and accessible text contrast. Convert colors across web & print spaces, pick exact pixels off a reference screenshot, and validate WCAG 2.2 AA (4.5:1) and AAA (7:1) readability.",
     howToUse: [
@@ -431,9 +439,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Image Metadata & EXIF Viewer + Metadata Stripper Online (Private)",
+    seoTitle: "EXIF Metadata Viewer & Photo Metadata Stripper Free",
     seoDescription:
-      "Inspect JPEG EXIF camera, date, software, and GPS metadata locally in your browser without uploading photos, and download a clean metadata-stripped copy in one click.",
+      
+      "Inspect JPEG EXIF camera, date, and GPS tags privately in your browser without uploading photos, and download a clean metadata-stripped copy.",
     introduction:
       "Photos shot on smartphones often embed exact GPS coordinates, device model, and timestamps inside EXIF headers. Inspect what metadata is embedded in your image privately in-browser and export a clean stripped version before publishing online.",
     howToUse: [
@@ -491,9 +500,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Google SERP Preview Tool — Meta Title & Description Pixel Length Checker",
+    seoTitle: "Google SERP Preview Tool — Title & Meta Length",
     seoDescription:
-      "Preview your page title, URL, and meta description in Google Desktop and Mobile search results with pixel-width gauges and copyable HTML meta tags.",
+      
+      "Preview desktop and mobile Google snippets with Canvas pixel-width gauges for meta title and description, plus copyable HTML <head> tags.",
     introduction:
       "Google truncates titles based on rendered pixel width (~580–600px on desktop), not strictly character count (`W` is much wider than `i`). Measure approximate pixel width, preview Desktop & Mobile snippets live, and copy clean HTML tags.",
     howToUse: [
@@ -540,9 +550,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Open Graph & Twitter/X Card Preview + Meta Tag Generator Online",
+    seoTitle: "Open Graph & Twitter/X Card Preview + Tag Generator",
     seoDescription:
-      "Preview how your links look on LinkedIn, Facebook, and X/Twitter (`summary_large_image`) and generate clean Open Graph and Twitter Card HTML meta tags.",
+      
+      "Preview LinkedIn, Facebook, and X/Twitter share cards (summary_large_image) and generate clean Open Graph & Twitter HTML meta tags free.",
     introduction:
       "A sharp Open Graph card dramatically boosts click-through rates when sharing articles or portfolio links on LinkedIn and X. Preview your title, description, and 1200×630 image live and copy valid HTML tags.",
     howToUse: [
@@ -581,9 +592,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     relatedTools: ["sitemap-xml-generator", "serp-meta-preview", "http-header-status-checker"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Robots.txt Generator Online — Crawler Rules & Sitemap Builder",
+    seoTitle: "Robots.txt Generator Online — Crawler & Sitemap",
     seoDescription:
-      "Generate a clean, valid `robots.txt` file with Allow/Disallow paths, crawler-specific rules (Googlebot, Bingbot, GPTBot), and Sitemap directives.",
+      
+      "Create a valid robots.txt file with Allow/Disallow paths, Googlebot/AI-bot directives, and XML sitemap links online for free with safety checks.",
     introduction:
       "One accidental `Disallow: /` in `robots.txt` can de-index an entire website. Compose clear crawler rules visually with instant syntax preview and safety warnings before deploying.",
     howToUse: [
@@ -624,9 +636,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     relatedTools: ["robots-txt-generator", "serp-meta-preview", "schema-markup-generator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "XML Sitemap Generator Online — Build Valid sitemap.xml for Search Console",
+    seoTitle: "XML Sitemap Generator Online — Free sitemap.xml",
     seoDescription:
-      "Generate a valid sitemaps.org `sitemap.xml` from your URL list with automatic deduplication, XML escaping, `lastmod` dates, and instant file download.",
+      
+      "Generate a valid sitemaps.org sitemap.xml from your URL list with deduplication, XML escaping, and lastmod dates ready for Search Console.",
     introduction:
       "Need a quick static `sitemap.xml` for a landing page, documentation bundle, or migration test? Paste your canonical HTTPS URLs, set optional `<lastmod>` dates, validate syntax, and download immediately.",
     howToUse: [
@@ -674,9 +687,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON-LD Schema Markup Generator — Person, Article, FAQ & Organization",
+    seoTitle: "JSON-LD Schema Markup Generator — Person, FAQ & App",
     seoDescription:
-      "Generate valid Schema.org JSON-LD structured data for Person, Organization, Article, FAQPage, BreadcrumbList, and SoftwareApplication. Copy ready `<script>` tags.",
+      
+      "Build valid Schema.org JSON-LD structured data for Person, Organization, Article, FAQPage, BreadcrumbList & SoftwareApp online for free.",
     introduction:
       "Structured data helps Google connect your pages to verified real-world entities (authors, organizations, software apps, and breadcrumbs). Build clean JSON-LD markup without syntax typos and verify it directly in Google's Rich Results Test.",
     howToUse: [
@@ -722,9 +736,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     relatedTools: ["url-encoder-decoder", "qr-code-generator", "open-graph-twitter-preview"],
     published: true,
     processingMode: "browser",
-    seoTitle: "UTM Link Builder Online — Clean GA4 Campaign URL Generator",
+    seoTitle: "UTM Link Builder Online — Free GA4 Campaign URLs",
     seoDescription:
-      "Create consistent Google Analytics 4 UTM tracking URLs with `utm_source`, `utm_medium`, and `utm_campaign`, channel presets, lowercase normalization, and validation.",
+      
+      "Create clean Google Analytics 4 UTM tracking URLs with utm_source, utm_medium, and utm_campaign presets and lowercase normalization free.",
     introduction:
       "Inconsistent UTM tags (`LinkedIn` vs `linkedin`) fragment your Google Analytics 4 Acquisition reports. Build standardized, lowercase campaign URLs with channel presets aligned to GA4 Default Channel Grouping.",
     howToUse: [
@@ -774,9 +789,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     ],
     published: true,
     processingMode: "browser",
-    seoTitle: "HTML Heading Structure, Canonical & Meta Tag Inspector Online",
+    seoTitle: "HTML SEO Inspector — Headings, Canonical & Links",
     seoDescription:
-      "Paste HTML markup to inspect `<title>`, meta description, canonical link, robots directives, H1–H6 heading hierarchy, word count, and internal/external links locally.",
+      
+      "Paste HTML markup to inspect <title>, meta description, canonical tag, H1–H6 heading outline, image alt coverage, word count & links locally.",
     introduction:
       "Quickly audit rendered HTML markup from view-source or a local dev build before shipping. Spot missing or multiple `<h1>` tags, skipped heading levels (`H1 → H4`), missing canonical links, or images lacking `alt` attributes.",
     howToUse: [
@@ -829,9 +845,10 @@ export const IMAGE_AND_WEB_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "server-hardened",
-    seoTitle: "HTTP Header Viewer, Website Status & Redirect Chain Checker",
+    seoTitle: "HTTP Header, Status & Redirect Chain Checker Free",
     seoDescription:
-      "Check live HTTP status codes, trace 301/302/308 redirect chains hop by hop, measure response latency, and audit security & SEO headers (HSTS, CSP, X-Robots-Tag).",
+      
+      "Check live HTTP status codes, trace 301/302/308 redirect chains hop by hop, measure latency, and audit HSTS, CSP & X-Robots-Tag headers.",
     introduction:
       "Verify that `www` permanently redirects (`301`/`308`) to your canonical apex domain, confirm `X-Robots-Tag` or `Cache-Control` headers are live after deployment, and check core security headers (`Strict-Transport-Security`, `X-Content-Type-Options`, `X-Frame-Options`).",
     howToUse: [

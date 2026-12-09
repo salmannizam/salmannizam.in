@@ -46,9 +46,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON Formatter & Validator Online — Beautify, Minify & Lint JSON Free",
+    seoTitle: "JSON Formatter & Validator Online — Free Beautifier",
     seoDescription:
-      "Format, beautify, validate, sort keys, and minify JSON online for free. Inspect syntax errors with line and column feedback locally in your browser without uploading data.",
+      
+      "Format, beautify, validate, sort keys, and minify JSON online for free. Spot exact line/column syntax errors locally — no upload or sign-up.",
     introduction:
       "Raw API responses, database exports, and webhook logs frequently arrive as single-line minified JSON. This JSON Formatter & Validator parses your payload using the browser's native ECMAScript JSON parser, verifies RFC 8259 syntax compliance, and formats or compresses the document instantly without ever sending sensitive payloads across the network.",
     howToUse: [
@@ -116,9 +117,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON to CSV Converter Online — Flatten Nested JSON & Export Spreadsheet",
+    seoTitle: "JSON to CSV Converter Online — Free Table & Export",
     seoDescription:
-      "Convert JSON arrays and nested objects into RFC 4180 CSV files directly in your browser. Choose delimiters, preview tabular data, and download clean CSV spreadsheets.",
+      
+      "Convert JSON arrays and nested objects to clean CSV online for free. Preview spreadsheet tables, customize delimiters, and download locally.",
     introduction:
       "Converting API responses or MongoDB exports into spreadsheets for reporting, finance, or client review is a daily engineering task. This converter flattens nested JSON objects into dot-separated column headers (e.g. `address.city`), properly escapes commas and quotes, and renders a live preview table before you download.",
     howToUse: [
@@ -176,9 +178,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "CSV to JSON Converter Online — Quote-Safe RFC 4180 Parser",
+    seoTitle: "CSV to JSON Converter Online — Free RFC 4180 Parser",
     seoDescription:
-      "Convert CSV and TSV files into cleanly formatted JSON arrays online. Supports quoted multiline cells, automatic type casting, header toggles, and local file upload.",
+      
+      "Convert CSV files to clean typed JSON arrays online for free. Handles quoted fields, custom delimiters, and downloads — 100% browser-side.",
     introduction:
       "Naive string splitting on commas breaks the moment a CSV cell contains a comma, address, or quoted newline. This RFC 4180 state-machine CSV parser accurately extracts fields, supports automatic number and boolean typing, and outputs clean JSON directly in your browser.",
     howToUse: [
@@ -224,9 +227,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["yaml-to-json", "json-formatter", "json-to-xml", "json-schema-generator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON to YAML Converter Online — Clean YAML 1.2 for Docker & Kubernetes",
+    seoTitle: "JSON to YAML Converter Online — Free YAML Generator",
     seoDescription:
-      "Convert JSON to valid YAML 1.2 online for Docker Compose, Kubernetes manifests, GitHub Actions, and OpenAPI specs. Runs locally in your browser.",
+      
+      "Convert JSON to clean YAML 1.2 online for Docker Compose, Kubernetes, and GitHub Actions. Fast, accurate, and 100% client-side with zero uploads.",
     introduction:
       "Modern infrastructure tools — Kubernetes, Docker Compose, GitHub Actions, and OpenAPI — rely heavily on YAML for readability. Convert any JSON object or array into clean, properly quoted YAML 1.2 instantly.",
     howToUse: [
@@ -273,9 +277,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "YAML to JSON Converter & YAML Formatter — Validate YAML Indentation Free",
+    seoTitle: "YAML to JSON Converter & YAML Formatter Online Free",
     seoDescription:
-      "Validate YAML syntax, catch indentation errors with line numbers, format YAML cleanly, and convert YAML to formatted or minified JSON locally in your browser.",
+      
+      "Convert YAML to JSON and validate YAML indentation online for free. Catch syntax errors instantly in your browser with copy and file export.",
     introduction:
       "A single stray tab or misaligned space can break an entire CI/CD workflow or Kubernetes deployment. Paste your YAML here to validate indentation immediately, re-format it consistently, or convert it to strict JSON for programmatic consumption.",
     howToUse: [
@@ -315,9 +320,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["xml-formatter", "json-formatter", "json-to-yaml", "json-to-csv"],
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON to XML Converter Online — Clean Indented XML Generator",
+    seoTitle: "JSON to XML Converter Online — Free XML Generator",
     seoDescription:
-      "Convert JSON data into well-formed, entity-escaped XML documents online with custom root tags and readable indentation. Runs 100% locally in your browser.",
+      
+      "Convert JSON payloads into clean, properly escaped XML online for free. Customize root tag names and indentation directly inside your browser.",
     introduction:
       "Legacy enterprise APIs, SOAP integrations, invoicing feeds, and sitemaps often require well-formed XML while modern services produce JSON. This converter recursively maps JSON objects and arrays into valid XML tags with proper entity escaping.",
     howToUse: [
@@ -364,9 +370,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["json-to-xml", "json-formatter", "code-formatter", "sitemap-xml-generator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "XML Formatter, Validator & XML to JSON Converter Online",
+    seoTitle: "XML Formatter, Validator & XML to JSON Online Free",
     seoDescription:
-      "Validate, beautify, minify, and convert XML to JSON directly in your browser. Spot mismatched tags immediately with native XML DOM validation.",
+      
+      "Format, beautify, validate, minify XML, and convert XML to JSON online for free. Instant DOM syntax error diagnostics — 100% browser-side.",
     introduction:
       "Inspecting SOAP envelopes, RSS feeds, Android layouts, or XML sitemaps is painful when tags are collapsed onto one line. Validate tag closure with the browser's XML parser, pretty-print or minify the document, or convert the XML tree into JSON.",
     howToUse: [
@@ -418,9 +425,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Base64 Encoder & Decoder Online — UTF-8 & URL-Safe Base64",
+    seoTitle: "Base64 Encoder & Decoder Online — Free UTF-8 Tool",
     seoDescription:
-      "Encode and decode Base64 and Base64URL strings safely with full UTF-8 Unicode support directly in your browser. Zero server uploads.",
+      
+      "Encode text to Base64 or decode Base64 strings online for free. Supports full UTF-8, emojis, and URL-safe Base64 directly in your browser.",
     introduction:
       "Standard `btoa()` and `atob()` throw errors on non-Latin characters like Hindi, emojis, or accented symbols. This encoder/decoder converts text through UTF-8 `TextEncoder` byte streams and supports both RFC 4648 standard Base64 and URL-safe Base64URL (`-` and `_`).",
     howToUse: [
@@ -475,9 +483,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "URL Encoder, Decoder & Query String Parser Online",
+    seoTitle: "URL Encoder, Decoder & Query Parser Online — Free",
     seoDescription:
-      "Encode and decode URL percent-encoding (`encodeURIComponent` vs `encodeURI`) and parse full URLs into editable query string parameters locally in your browser.",
+      
+      "Percent-encode or decode URLs and inspect query string parameters in an editable table online for free. Instant, private, and browser-side.",
     introduction:
       "Debugging OAuth callback URLs, webhook query parameters, or double-encoded `%2520` strings is fast when you can both encode/decode components and inspect every query parameter in a clean table.",
     howToUse: [
@@ -525,9 +534,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "JWT Decoder Online — Inspect Header, Payload & Expiration Locally",
+    seoTitle: "JWT Decoder Online — Decode JWT Token Free Locally",
     seoDescription:
-      "Decode JSON Web Tokens (JWT) directly in your browser without sending tokens to any server. View header, payload claims, and human-readable expiration times.",
+      
+      "Decode JWT header, payload claims, and expiration timestamps online for free. Runs 100% locally in your browser — tokens never touch a server.",
     introduction:
       "JSON Web Tokens are Base64URL-encoded segments separated by dots. This inspector decodes the Header and Payload entirely inside your browser so you can debug OAuth, Auth0, Supabase, or custom bearer tokens safely without leaking session credentials to external servers.",
     howToUse: [
@@ -583,9 +593,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "UUID v4, UUID v7 & ULID Generator + Validator Online",
+    seoTitle: "UUID Generator (v4, v7) & ULID Generator Online",
     seoDescription:
-      "Generate bulk cryptographically secure UUID v4, time-sortable RFC 9562 UUID v7, and ULIDs using Web Crypto API. Includes instant UUID/ULID validator and timestamp decoder.",
+      
+      "Generate bulk cryptographically secure UUID v4, time-sorted UUID v7, and ULIDs online for free. Validate UUID format and copy in one click.",
     introduction:
       "Modern distributed databases often prefer time-sortable IDs like RFC 9562 UUID v7 or ULIDs over random UUID v4 to reduce B-tree index fragmentation. Generate 1 to 100 IDs at once using `crypto.getRandomValues()` or paste any existing UUID/ULID to validate its version and decode its creation time.",
     howToUse: [
@@ -635,9 +646,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Secure Password & Random String Generator — Web Crypto Entropy Meter",
+    seoTitle: "Strong Password Generator Online — Free & Secure",
     seoDescription:
-      "Generate unbiased cryptographically strong passwords, hex API keys, and random strings using Web Crypto API directly in your browser. Nothing is stored or transmitted.",
+      
+      "Generate unbreakable random passwords and API secrets locally using Web Crypto API. Check entropy strength and copy — zero server storage.",
     introduction:
       "Unlike weak `Math.random()` generators, this utility draws bytes strictly from your operating system's CSPRNG via `crypto.getRandomValues()` with modulo-bias rejection sampling, giving you true cryptographic entropy for passwords, session secrets, and API keys.",
     howToUse: [
@@ -688,9 +700,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Hash Generator Online — SHA-256, SHA-512, SHA-1 & MD5 Checksum Tool",
+    seoTitle: "Hash Generator Online — Free SHA-256, SHA-512 & MD5",
     seoDescription:
-      "Generate SHA-256, SHA-384, SHA-512, SHA-1, and MD5 hashes for text or local files directly in your browser using Web Crypto API. Includes checksum comparison.",
+      
+      "Generate SHA-256, SHA-512, SHA-1, and MD5 checksums online for free using Web Crypto API. Runs 100% in your browser — ideal for dev verification.",
     introduction:
       "Verify download integrity, build webhook signatures, or check cache keys by computing all major cryptographic hash digests side by side. SHA algorithms run on hardware-accelerated browser `SubtleCrypto`, and MD5 runs via a pure local RFC 1321 implementation.",
     howToUse: [
@@ -738,9 +751,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Cron Expression Generator & Parser — Human-Readable & Next 10 Runs",
+    seoTitle: "Cron Expression Generator & Parser — Free Online",
     seoDescription:
-      "Generate and parse 5-field Unix/Linux cron expressions with plain-English explanations, common presets, and an exact preview of the next 10 run times.",
+      
+      "Build and explain 5-field cron expressions online for free. Get plain-English schedule descriptions and preview the next 10 run timestamps.",
     introduction:
       "A misconfigured cron expression can accidentally run a billing script every minute instead of once a day. Build or paste any 5-field cron expression to read its plain-English meaning and verify its next 10 exact trigger dates before deploying to Linux crontab, GitHub Actions, Vercel Cron, or Kubernetes CronJobs.",
     howToUse: [
@@ -794,9 +808,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Regex Tester & Cheat Sheet Online — Live Match Highlighting & Groups",
+    seoTitle: "Regex Tester Online — Live Match & Capture Groups",
     seoDescription:
-      "Test JavaScript regular expressions online with live match highlighting, capture groups, replacement preview, ReDoS protection, and an interactive regex cheat sheet.",
+      
+      "Test JavaScript regular expressions online for free with live match highlighting, capture group inspection, flags, and a quick regex cheat sheet.",
     introduction:
       "Writing regular expressions blind leads to subtle edge-case bugs. Test patterns against multi-line sample text with instant match highlighting, inspect every numbered and named capture group, preview `.replace()` output, and reference common tokens without leaving the editor.",
     howToUse: [
@@ -844,9 +859,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["json-formatter", "xml-formatter", "sql-formatter", "html-entity-encoder-decoder", "css-generator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "HTML, CSS & JavaScript Formatter & Minifier Online — Free Code Beautifier",
+    seoTitle: "HTML, CSS & JS Formatter & Minifier Online — Free",
     seoDescription:
-      "Beautify and minify HTML, CSS, and JavaScript code directly in your browser. Inspect byte savings, adjust indentation, and copy clean formatted snippets.",
+      
+      "Beautify or minify HTML, CSS, and JavaScript code online for free. Clean indentation, byte savings readout, and instant copy in your browser.",
     introduction:
       "Quickly unminify pasted CSS rules, inspect raw HTML emails, or compress standalone snippets without setting up Prettier or a build pipeline. Select HTML, CSS, or JavaScript, pick Beautify or Minify, and see exact byte-size differences immediately.",
     howToUse: [
@@ -892,9 +908,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["url-encoder-decoder", "code-formatter", "markdown-editor", "base64-encoder-decoder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "HTML Entity Encoder & Decoder Online — Escape & Unescape HTML Safely",
+    seoTitle: "HTML Entity Encoder & Decoder Online — Free Tool",
     seoDescription:
-      "Encode HTML special characters into named or numeric entities and decode escaped HTML entities back to readable text directly in your browser.",
+      
+      "Escape special characters into HTML entities or decode HTML entities back to plain text online for free. Instant XSS-safe browser processing.",
     introduction:
       "Displaying HTML snippets inside articles, escaping user-provided attributes, or decoding scraped HTML strings (`&mdash;`, `&#8217;`) requires accurate entity handling. Encode or decode named and numeric HTML entities instantly without risking HTML execution.",
     howToUse: [
@@ -940,9 +957,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Markdown Editor, Live Preview & HTML ↔ Markdown Converter",
+    seoTitle: "Online Markdown Editor, Live Preview & HTML Tool",
     seoDescription:
-      "Write and preview GitHub-Flavored Markdown live with sanitized HTML export and a built-in HTML-to-Markdown converter. Free and 100% browser-side.",
+      
+      "Write GitHub-Flavored Markdown with live sanitized preview, export clean HTML, or convert HTML to Markdown online for free in your browser.",
     introduction:
       "Draft README files, technical documentation, and blog posts in a distraction-free split-pane Markdown workspace. Switch effortlessly between rendered preview, clean generated HTML, and an HTML-to-Markdown reverse converter.",
     howToUse: [
@@ -984,9 +1002,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Online Diff Checker & Text Compare Tool — Line-by-Line Code Diff",
+    seoTitle: "Diff Checker Online — Free Text & Code Compare Tool",
     seoDescription:
-      "Compare two texts, JSON payloads, or code files side-by-side online. Highlight added, removed, and unchanged lines locally in your browser.",
+      
+      "Compare two text or code blocks line by line online for free. Spot added and removed lines immediately with side-by-side privacy in-browser.",
     introduction:
       "Spot subtle config regressions, compare two API JSON responses, or review copy edits without opening a terminal. Powered by an in-browser Longest Common Subsequence (LCS) algorithm with ignore-whitespace and case-insensitive switches.",
     howToUse: [
@@ -1032,9 +1051,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["http-header-status-checker", "curl-converter", "url-encoder-decoder", "user-agent-parser"],
     published: true,
     processingMode: "browser",
-    seoTitle: "HTTP Status Code Lookup & MIME Type Reference for Developers",
+    seoTitle: "HTTP Status Code Lookup & MIME Type Reference",
     seoDescription:
-      "Searchable reference of HTTP status codes (1xx–5xx) with REST usage notes and common file extension MIME types (`Content-Type`). Instant filter, zero bloat.",
+      
+      "Search all HTTP status codes (200, 301, 401, 403, 404, 429, 502) and common MIME types online with practical API and SEO usage guidance.",
     introduction:
       "Stop digging through long RFC pages to verify whether an API should return `409 Conflict` vs `422 Unprocessable Content`, or what exact `Content-Type` header to set for `.webp`, `.woff2`, or `.mjs` assets.",
     howToUse: [
@@ -1078,9 +1098,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["http-status-code-lookup", "http-header-status-checker", "url-encoder-decoder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "User-Agent Parser Online — Inspect Browser, OS, Engine & Bot Strings",
+    seoTitle: "User-Agent Parser Online — Browser, OS & Bot Tool",
     seoDescription:
-      "Parse any HTTP User-Agent string (or inspect your own browser) to extract browser name, version, OS, rendering engine, device class, and crawler detection.",
+      
+      "Decode any User-Agent string online to detect browser, engine, operating system, device type, and crawler bots instantly inside your browser.",
     introduction:
       "Analyzing server access logs, debugging mobile Safari layout bugs, or identifying search engine bots starts with understanding cryptic `User-Agent` headers. Auto-inspect your own device or paste any UA string from Nginx/Cloudflare logs.",
     howToUse: [
@@ -1128,9 +1149,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON to TypeScript Interface & Zod Schema Generator Online",
+    seoTitle: "JSON to TypeScript Interface & Zod Schema Online",
     seoDescription:
-      "Convert any JSON API response into clean nested TypeScript interfaces and Zod validation schemas instantly inside your browser. Zero uploads.",
+      
+      "Convert JSON API responses into clean TypeScript interfaces and Zod validation schemas online for free. Handles nested objects and arrays.",
     introduction:
       "Hand-writing TypeScript interfaces and Zod runtime validators for complex nested REST API responses is slow and error-prone. Paste a sample JSON payload to infer clean, modular TypeScript interfaces or an equivalent `z.object({...})` Zod schema in one click.",
     howToUse: [
@@ -1178,9 +1200,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "cURL to Fetch, Axios & Python Requests Converter Online",
+    seoTitle: "cURL to Fetch, Axios & Python Converter Online Free",
     seoDescription:
-      "Convert cURL commands into idiomatic JavaScript Fetch, Axios, and Python Requests code locally in your browser. Supports headers, JSON bodies, auth, and methods.",
+      
+      "Convert cURL commands into JavaScript Fetch, Axios, or Python Requests code online for free. Preserves HTTP methods, headers, and JSON body.",
     introduction:
       "API documentation and Chrome DevTools almost always give examples in `curl`. Paste your `curl` snippet here to translate `-X`, `-H`, `-d`, `--data-raw`, and `-u` flags into clean async JavaScript `fetch`, `axios`, or Python `requests` code without exposing Bearer tokens to any external converter.",
     howToUse: [
@@ -1227,9 +1250,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     isNew: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "CSS Gradient Generator, Box Shadow Builder & PX to REM Converter",
+    seoTitle: "CSS Gradient, Box Shadow & PX to REM Generator Free",
     seoDescription:
-      "Build CSS linear and radial gradients, smooth layered box-shadows, and convert PX to REM/EM with custom root font-size scales. Instant copyable CSS.",
+      
+      "Design CSS linear/radial gradients, layered box shadows, border-radius, and convert PX to REM units online for free with instant CSS copy.",
     introduction:
       "Dial in polished UI surfaces visually instead of guessing hex stops and shadow offsets. Craft gradients, box shadows, and responsive `rem` typography scales side by side with copyable standard CSS and Tailwind arbitrary utility snippets.",
     howToUse: [
@@ -1285,9 +1309,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     featured: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "MongoDB Query Builder Online — Filter JSON, Operators & Mongoose Code",
+    seoTitle: "MongoDB Query Builder Online — Filter & Mongoose",
     seoDescription:
-      "Visually build MongoDB filter queries with `$and`/`$or`, comparison operators, `$in`, `$regex`, nested fields, projection, and copyable Mongo Shell or Mongoose code.",
+      
+      "Build MongoDB find queries with $eq, $in, $gte, $regex, $and/$or operators online for free. Export raw JSON, mongosh, or Mongoose code locally.",
     introduction:
       "Remembering exact `$elemMatch`, `$in`, or nested `$or` syntax while debugging production collections slows down backend workflows. Assemble structured filter conditions visually, type values cleanly (String, Number, Boolean, Array, ObjectId), and export ready-to-paste Mongo Shell JSON or Mongoose `.find()` code.",
     howToUse: [
@@ -1345,9 +1370,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "MongoDB ObjectId Inspector & Timestamp Converter Online",
+    seoTitle: "MongoDB ObjectId Inspector & Timestamp Converter",
     seoDescription:
-      "Decode exact UTC and IST creation timestamps from any MongoDB 24-hex ObjectId, inspect its 12-byte BSON structure, or generate ObjectIds from any date for range queries.",
+      
+      "Decode any 24-hex MongoDB ObjectId to exact UTC/IST creation date, or generate ObjectIds from timestamps online for free — 100% client-side.",
     introduction:
       "Every MongoDB `_id` (BSON ObjectId) embeds a 4-byte Unix creation timestamp in its first 8 hexadecimal characters. Inspect any document's exact creation second without a `createdAt` field, or synthesize minimum/maximum ObjectIds for a specific date to run index-backed `_id` range queries.",
     howToUse: [
@@ -1388,9 +1414,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "SQL Formatter & Minifier Online — Beautify PostgreSQL, MySQL & SQLite",
+    seoTitle: "SQL Formatter & Beautifier Online — Free Minifier",
     seoDescription:
-      "Format and beautify SQL queries with uppercase/lowercase keyword styling and clean clause indentation, or minify SQL into single lines locally in your browser.",
+      
+      "Format, beautify, and minify PostgreSQL, MySQL, and SQLite queries online for free. Clean keyword casing and indentation locally in-browser.",
     introduction:
       "Reading single-line ORM logs or slow-query traces is tedious. Paste raw SQL here to break major clauses onto structured lines, normalize keyword casing, and inspect joins and filters cleanly without transmitting proprietary database schemas to third parties.",
     howToUse: [
@@ -1435,9 +1462,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["sql-formatter", "dummy-data-generator", "csv-to-json", "mongodb-query-builder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "SQL Query Builder & JSON to SQL INSERT / UPDATE Generator",
+    seoTitle: "SQL Query Builder & JSON to SQL INSERT Generator",
     seoDescription:
-      "Convert JSON arrays into dialect-safe bulk SQL INSERT statements or visually compose SELECT and UPDATE SQL queries for PostgreSQL, MySQL, and SQLite.",
+      
+      "Build SELECT queries visually or convert JSON arrays into safe SQL INSERT and UPDATE scripts online for free — zero database connection needed.",
     introduction:
       "Seeding test tables or crafting safe multi-column `UPDATE` queries manually is repetitive and prone to missing quotes. Switch between JSON-to-INSERT bulk script generation and visual SELECT/UPDATE builders with proper single-quote SQL escaping.",
     howToUse: [
@@ -1483,9 +1511,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["csv-to-json", "json-to-csv", "duplicate-line-remover", "dummy-data-generator"],
     published: true,
     processingMode: "browser",
-    seoTitle: "Online CSV Viewer, Column Extractor & Duplicate Row Remover",
+    seoTitle: "CSV Viewer Online — Filter, Extract & Deduplicate",
     seoDescription:
-      "Inspect, search, sort, deduplicate, and extract specific columns from CSV files directly in your browser. Fast private CSV explorer with instant export.",
+      
+      "Open, search, sort, extract columns, and remove duplicate rows from CSV files online for free. Runs 100% locally in your browser with export.",
     introduction:
       "Quickly inspect exported logs, customer lists, or analytics CSVs without waiting for heavy spreadsheet apps or accidentally corrupting date/ID formats. Filter rows, pick only the columns you need, deduplicate entries, and export a fresh CSV.",
     howToUse: [
@@ -1530,9 +1559,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     relatedTools: ["json-to-typescript", "json-formatter", "yaml-to-json", "mongodb-query-builder"],
     published: true,
     processingMode: "browser",
-    seoTitle: "JSON Schema Generator & Validator Online (Draft 2020-12)",
+    seoTitle: "JSON Schema Generator & Validator Online (2020-12)",
     seoDescription:
-      "Generate Draft 2020-12 JSON Schema from any JSON sample and validate JSON payloads against schema rules with exact path-level errors locally in your browser.",
+      
+      "Generate Draft 2020-12 JSON Schema from sample JSON and validate payloads online for free. Detect type and required-field mismatches locally.",
     introduction:
       "JSON Schema is the backbone of OpenAPI specifications, MongoDB `$jsonSchema` collection validation, and API contract testing. Generate a clean starting schema from real data or validate sample payloads against your rules instantaneously.",
     howToUse: [
@@ -1579,9 +1609,10 @@ export const DEVELOPER_AND_DATABASE_TOOLS: ToolDefinition[] = [
     popular: true,
     published: true,
     processingMode: "browser",
-    seoTitle: "Dummy JSON, CSV & SQL Mock Data Generator Online — Custom Fields",
+    seoTitle: "Fake JSON, CSV & SQL Mock Data Generator Online",
     seoDescription:
-      "Generate custom mock JSON, CSV, and SQL INSERT datasets with names, emails, UUIDs, dates, prices, and cities directly in your browser. Up to 200 rows instantly.",
+      
+      "Generate realistic dummy user and record datasets in JSON, CSV, or SQL INSERT format online for free. Define custom fields and export locally.",
     introduction:
       "Building tables, testing pagination, or prototyping dashboards requires realistic test fixtures fast. Pick or customize schema fields, choose row count (up to 200), and switch output formats between JSON, CSV, and SQL INSERT in one click.",
     howToUse: [

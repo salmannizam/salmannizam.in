@@ -106,8 +106,8 @@ function SaarthiiTopologyStage({ isDetailPage }: { isDetailPage: boolean }) {
     <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light select-none theme-shadow-lg">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full opacity-16 blur-3xl"
-        style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 70%)" }}
+        className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+        style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 70%)" }}
       />
 
       <div className="relative flex items-center justify-between gap-3 border-b border-border-dark pb-3.5">
@@ -235,8 +235,8 @@ function CoderLalaCrmPipelineStage({ isDetailPage }: { isDetailPage: boolean }) 
     <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 -left-16 w-72 h-72 rounded-full opacity-14 blur-3xl"
-        style={{ background: "radial-gradient(circle, #56B2B5 0%, transparent 70%)" }}
+        className="pointer-events-none absolute -bottom-24 -left-16 w-72 h-72 rounded-full opacity-[var(--theme-ambient-teal-opacity)] blur-3xl"
+        style={{ background: "radial-gradient(circle, var(--theme-teal) 0%, transparent 70%)" }}
       />
 
       <div className="relative flex items-center justify-between gap-3 border-b border-border-dark pb-3.5">
@@ -315,8 +315,8 @@ function GripflowInteractiveStage({ isDetailPage }: { isDetailPage: boolean }) {
     <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-20 left-1/3 w-72 h-72 rounded-full opacity-14 blur-3xl"
-        style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 70%)" }}
+        className="pointer-events-none absolute -top-20 left-1/3 w-72 h-72 rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+        style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 70%)" }}
       />
 
       <div className="relative flex items-center justify-between gap-3 border-b border-border-dark pb-3.5">

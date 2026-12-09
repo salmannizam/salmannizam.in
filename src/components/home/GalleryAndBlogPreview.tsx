@@ -12,12 +12,12 @@ export function GalleryPreviewSection({
   totalCount: number;
 }) {
   return (
-    <section className="bg-obsidian text-ink-light border-b border-border-dark surface-grain">
+    <section className="bg-charcoal text-ink-light border-b border-border-dark">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32 relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 mb-14 border-b border-border-dark">
           <div className="space-y-4">
             <div className="flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase text-copper">
-              <span>06</span>
+              <span>07</span>
               <span className="w-10 h-[1px] bg-copper/45" />
               <span>Personal Gallery</span>
             </div>
@@ -87,8 +87,8 @@ export function GalleryPreviewSection({
             >
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute -top-20 -right-20 w-64 h-64 rounded-full opacity-18 blur-3xl"
-                style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 70%)" }}
+                className="pointer-events-none absolute -top-20 -right-20 w-64 h-64 rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+                style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 70%)" }}
               />
               <div className="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.18em] text-copper">
                 <span>Visual Archive · 35MM</span>
@@ -160,12 +160,12 @@ export function GalleryPreviewSection({
 
 export function LatestArticlesSection({ posts }: { posts: BlogPostDTO[] }) {
   return (
-    <section className="bg-charcoal text-ink-light border-b border-border-dark">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32">
+    <section className="bg-obsidian text-ink-light border-b border-border-dark surface-grain">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32 relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 mb-12 border-b border-border-dark">
           <div className="space-y-4">
             <div className="flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase text-copper">
-              <span>07</span>
+              <span>08</span>
               <span className="w-10 h-[1px] bg-copper/50" />
               <span>Journal &amp; Dispatches</span>
             </div>

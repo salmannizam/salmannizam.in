@@ -39,11 +39,23 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return buildPageMetadata({
-    title: "Free Online Developer, Finance & SEO Tools | Salman Nizam",
+    title: "Free Online Developer, Finance & SEO Tools — 86 Utilities",
     description:
       "86 fast, browser-local online tools by Salman Nizam: JSON formatter, JWT decoder, MongoDB builder, EMI & GST calculators, image compressor, QR & SEO tools.",
     path: "/tools",
     settings,
+    exactTitle: true,
+    keywords: [
+      "free online developer tools",
+      "json formatter online",
+      "jwt decoder online",
+      "emi calculator india",
+      "gst calculator india",
+      "image compressor online free",
+      "qr code generator free",
+      "mongodb query builder",
+      "free seo tools online",
+    ],
   });
 }
 
@@ -87,17 +99,17 @@ export default async function ToolsHomePage() {
       <JsonLdScript data={breadcrumbSchema} />
       {faqSchema ? <JsonLdScript data={faqSchema} /> : null}
 
-      {/* 1. Architectural Hero + Natural-Language Search (#07080B Primary Obsidian) */}
+      {/* 1. Architectural Hero + Natural-Language Search */}
       <section className="relative bg-obsidian text-ink-light border-b border-border-dark bg-arch-grid-dark overflow-hidden">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-44 right-[-6%] w-[560px] h-[560px] rounded-full opacity-[0.11] blur-3xl"
-          style={{ background: "radial-gradient(circle, #D99B58 0%, transparent 66%)" }}
+          className="pointer-events-none absolute -top-44 right-[-6%] w-[560px] h-[560px] rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
+          style={{ background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 66%)" }}
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute bottom-[-160px] left-[-8%] w-[460px] h-[460px] rounded-full opacity-[0.08] blur-3xl"
-          style={{ background: "radial-gradient(circle, #56B2B5 0%, transparent 70%)" }}
+          className="pointer-events-none absolute bottom-[-160px] left-[-8%] w-[460px] h-[460px] rounded-full opacity-[var(--theme-ambient-teal-opacity)] blur-3xl"
+          style={{ background: "radial-gradient(circle, var(--theme-teal) 0%, transparent 70%)" }}
         />
 
         <div className="relative max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-16 sm:pt-14 sm:pb-20 space-y-8">
@@ -184,7 +196,7 @@ export default async function ToolsHomePage() {
               return (
                 <div
                   key={cat.slug}
-                  className="rounded-2xl border border-border-dark bg-surface p-6 flex flex-col justify-between gap-6 hover:border-copper/55 transition-colors"
+                  className="rounded-2xl border border-border-dark bg-surface p-6 flex flex-col justify-between gap-6 theme-shadow-sm hover:border-copper/55 hover:theme-shadow-lg transition-all duration-200"
                 >
                   <div className="space-y-4">
                     <div className="flex items-center justify-between gap-3">
@@ -342,7 +354,7 @@ export default async function ToolsHomePage() {
                 {
                   icon: Smartphone,
                   title: "Mobile & Keyboard Ready",
-                  desc: "Clean dark contrast, responsive touch targets, `Ctrl+K` quick search, and fast Core Web Vitals on every screen.",
+                  desc: "Crisp Light & Dark contrast, responsive touch targets, Ctrl+K quick search, and fast Core Web Vitals on every screen.",
                 },
               ].map((item) => {
                 const Icon = item.icon;
