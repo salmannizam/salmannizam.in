@@ -15,6 +15,7 @@ import {
   buildWebSiteSchema,
 } from "@/lib/seo";
 import { JsonLdScript, MotionProvider } from "@/components/motion/MotionPrimitives";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -45,7 +46,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#07080B",
+  themeColor: "#F8FAFC",
   width: "device-width",
   initialScale: 1,
 };
@@ -131,11 +132,18 @@ export default async function RootLayout({
     ],
   };
 
+  const themeInitScript = `(function(){try{var t=localStorage.getItem('sn-theme');if(t==='dark'){document.documentElement.dataset.theme='dark';document.documentElement.classList.add('dark');}else{document.documentElement.dataset.theme='light';document.documentElement.classList.remove('dark');}}catch(e){}})();`;
+
   return (
     <html
       lang="en"
+      data-theme="light"
+      suppressHydrationWarning
       className={`${inter.variable} ${bricolage.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className="min-h-screen antialiased">
         <JsonLdScript data={graphSchema} />
         {gaId && /^G-[A-Z0-9]+$/i.test(gaId) ? (
@@ -149,7 +157,9 @@ export default async function RootLayout({
             </Script>
           </>
         ) : null}
-        <MotionProvider>{children}</MotionProvider>
+        <ThemeProvider>
+          <MotionProvider>{children}</MotionProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

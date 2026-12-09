@@ -164,7 +164,7 @@ function HttpStatusMimeTool() {
                         : s.group === "3xx"
                           ? "bg-copper/15 text-copper-light"
                           : s.group === "4xx" || s.group === "5xx"
-                            ? "bg-red-500/15 text-red-300"
+                            ? "bg-[var(--theme-danger-bg)] text-[var(--theme-danger-text)]"
                             : "bg-surface text-ink-light"
                     }`}
                   >

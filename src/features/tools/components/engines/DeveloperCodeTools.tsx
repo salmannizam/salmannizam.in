@@ -866,9 +866,9 @@ function DiffCheckerTool() {
             key={idx}
             className={`grid grid-cols-[44px_44px_24px_1fr] px-3 py-1 border-b border-border-dark/40 last:border-b-0 ${
               line.type === "added"
-                ? "bg-emerald-500/12 text-emerald-200"
+                ? "bg-[var(--theme-success-bg)] text-[var(--theme-success-text)]"
                 : line.type === "removed"
-                  ? "bg-red-500/12 text-red-200"
+                  ? "bg-[var(--theme-danger-bg)] text-[var(--theme-danger-text)]"
                   : "text-ink-light-muted"
             }`}
           >

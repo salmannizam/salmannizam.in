@@ -1,27 +1,114 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ============================================================================
+   Dual-Theme Architectural Design Tokens
+   Default (:root) = Architectural Daylight Porcelain-Slate & Burnished Copper
+   Dark ([data-theme="dark"]) = Unified Layered Obsidian & Luminous Copper
+   ============================================================================ */
+:root {
+  color-scheme: light;
+
+  /* 3-Tier Light Architectural Surface Hierarchy (Crisp cool slate — zero yellow cast) */
+  --theme-bg-primary: #f8fafc;
+  --theme-bg-secondary: #eff3f8;
+  --theme-surface: #ffffff;
+  --theme-surface-elevated: #f1f5f9;
+  --theme-border: #dbe3ee;
+
+  /* High-Contrast Daylight Editorial Ink */
+  --theme-ink: #0b1120;
+  --theme-ink-muted: #475569;
+
+  /* Burnished Architectural Copper-Bronze & Deep Precision Teal (WCAG AA/AAA) */
+  --theme-copper: #a84b08;
+  --theme-copper-light: #8a3c06;
+  --theme-teal: #0f766e;
+
+  /* Editorial & Atmospheric Helpers */
+  --theme-prose-body: #334155;
+  --theme-grid-line: rgba(15, 23, 42, 0.045);
+  --theme-grain-opacity: 0.014;
+  --theme-shadow-sm: rgba(15, 23, 42, 0.06);
+  --theme-shadow-lg: rgba(15, 23, 42, 0.11);
+  --theme-watermark: rgba(11, 17, 32, 0.05);
+  --theme-selection-bg: rgba(168, 75, 8, 0.16);
+  --theme-selection-ink: #0b1120;
+  --theme-svg-muted: #cbd5e1;
+
+  /* Semantic Status Tokens (Light) */
+  --theme-danger-text: #b91c1c;
+  --theme-danger-bg: rgba(220, 38, 38, 0.08);
+  --theme-danger-border: rgba(220, 38, 38, 0.28);
+  --theme-success-text: #047857;
+  --theme-success-bg: rgba(5, 150, 105, 0.09);
+  --theme-ambient-copper-opacity: 0.09;
+  --theme-ambient-teal-opacity: 0.08;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Unified Layered Dark Architecture */
+  --theme-bg-primary: #07080b;
+  --theme-bg-secondary: #0e1117;
+  --theme-surface: #151a24;
+  --theme-surface-elevated: #1c2331;
+  --theme-border: #222938;
+
+  /* Luminous Dark Typography Contrast */
+  --theme-ink: #f4f5f7;
+  --theme-ink-muted: #9ca3af;
+
+  /* Restrained Luminous Copper & Teal Accents */
+  --theme-copper: #d99b58;
+  --theme-copper-light: #ebb77c;
+  --theme-teal: #56b2b5;
+
+  /* Editorial & Atmospheric Helpers */
+  --theme-prose-body: #d1d5db;
+  --theme-grid-line: rgba(244, 245, 247, 0.028);
+  --theme-grain-opacity: 0.025;
+  --theme-shadow-sm: rgba(0, 0, 0, 0.35);
+  --theme-shadow-lg: rgba(0, 0, 0, 0.55);
+  --theme-watermark: rgba(255, 255, 255, 0.045);
+  --theme-selection-bg: rgba(217, 155, 88, 0.28);
+  --theme-selection-ink: #f4f5f7;
+  --theme-svg-muted: #2d3648;
+
+  /* Semantic Status Tokens (Dark) */
+  --theme-danger-text: #fecaca;
+  --theme-danger-bg: rgba(239, 68, 68, 0.12);
+  --theme-danger-border: rgba(239, 68, 68, 0.4);
+  --theme-success-text: #a7f3d0;
+  --theme-success-bg: rgba(16, 185, 129, 0.14);
+  --theme-ambient-copper-opacity: 0.13;
+  --theme-ambient-teal-opacity: 0.09;
+}
+
 @theme inline {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: var(--font-bricolage), var(--font-inter), ui-sans-serif, sans-serif;
   --font-editorial: var(--font-instrument-serif), Georgia, serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 
-  /* Unified Layered Dark Architecture Tokens */
-  --color-obsidian: #07080b;
-  --color-charcoal: #0e1117;
-  --color-surface: #151a24;
-  --color-surface-elevated: #1c2331;
-  --color-border-dark: #222938;
+  /* Runtime Theme-Adaptive Design System Tokens */
+  --color-obsidian: var(--theme-bg-primary);
+  --color-charcoal: var(--theme-bg-secondary);
+  --color-surface: var(--theme-surface);
+  --color-surface-elevated: var(--theme-surface-elevated);
+  --color-border-dark: var(--theme-border);
 
   /* Typography Contrast Tokens */
-  --color-ink-light: #f4f5f7;
-  --color-ink-light-muted: #9ca3af;
+  --color-ink-light: var(--theme-ink);
+  --color-ink-light-muted: var(--theme-ink-muted);
 
-  /* Restrained Brand & Technical Accents */
-  --color-copper: #d99b58;
-  --color-copper-light: #ebb77c;
+  /* Brand & Technical Accents */
+  --color-copper: var(--theme-copper);
+  --color-copper-light: var(--theme-copper-light);
   --color-copper-dark: #94561b; /* Retained for Admin Studio light theme */
-  --color-teal-tech: #56b2b5;
+  --color-teal-tech: var(--theme-teal);
 }
 
 html {
@@ -41,15 +128,15 @@ html {
 }
 
 body {
-  background-color: var(--color-obsidian);
-  color: var(--color-ink-light);
+  background-color: var(--theme-bg-primary);
+  color: var(--theme-ink);
   font-family: var(--font-sans);
   overflow-x: clip;
 }
 
 ::selection {
-  background-color: rgba(217, 155, 88, 0.28);
-  color: #f4f5f7;
+  background-color: var(--theme-selection-bg);
+  color: var(--theme-selection-ink);
 }
 
 /* Tactile subtle architectural grain overlay (zero network cost) */
@@ -61,17 +148,28 @@ body {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.025;
+  opacity: var(--theme-grain-opacity);
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   mix-blend-mode: overlay;
 }
 
-/* Architectural hairline drafting grid (dark theme) */
+/* Architectural hairline drafting grid (adapts cleanly to Light & Dark) */
 .bg-arch-grid-dark {
   background-image:
-    linear-gradient(to right, rgba(244, 245, 247, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(244, 245, 247, 0.028) 1px, transparent 1px);
+    linear-gradient(to right, var(--theme-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--theme-grid-line) 1px, transparent 1px);
   background-size: 80px 80px;
+}
+
+/* Theme-aware soft architectural card & workspace shadows */
+.theme-shadow-sm {
+  box-shadow: 0 10px 30px -12px var(--theme-shadow-sm);
+}
+
+.theme-shadow-lg {
+  box-shadow:
+    0 20px 50px -18px var(--theme-shadow-lg),
+    0 4px 14px -6px var(--theme-shadow-sm);
 }
 
 /* Smooth GPU-composited infinite marquee tracks */
@@ -134,7 +232,7 @@ body {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 255, 255, 0.24),
+    rgba(255, 255, 255, 0.28),
     transparent
   );
   transform: translateX(-140%) skewX(-18deg);
@@ -163,10 +261,10 @@ body {
 }
 
 /* ============================================================================
-   Public Editorial Long-Form Blog Typography (Unified Layered Dark)
+   Public Editorial Long-Form Blog Typography (Adaptive Light & Dark)
    ============================================================================ */
 .article-prose {
-  color: #d1d5db;
+  color: var(--theme-prose-body);
   font-size: 1.075rem;
   line-height: 1.85;
 }
@@ -181,11 +279,11 @@ body {
   line-height: 1.22;
   letter-spacing: -0.025em;
   font-weight: 600;
-  color: var(--color-ink-light);
+  color: var(--theme-ink);
   margin-top: 3rem;
   margin-bottom: 1rem;
   padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--color-border-dark);
+  border-bottom: 1px solid var(--theme-border);
 }
 
 .article-prose h3 {
@@ -194,31 +292,31 @@ body {
   line-height: 1.32;
   letter-spacing: -0.015em;
   font-weight: 600;
-  color: var(--color-ink-light);
+  color: var(--theme-ink);
   margin-top: 2.2rem;
   margin-bottom: 0.65rem;
 }
 
 .article-prose p {
-  color: #d1d5db;
+  color: var(--theme-prose-body);
 }
 
 .article-prose strong {
-  color: var(--color-ink-light);
+  color: var(--theme-ink);
   font-weight: 600;
 }
 
 .article-prose a {
-  color: var(--color-copper-light);
+  color: var(--theme-copper-light);
   text-decoration: underline;
   text-underline-offset: 4px;
-  text-decoration-color: rgba(235, 183, 124, 0.42);
+  text-decoration-color: color-mix(in oklab, var(--theme-copper) 45%, transparent);
   transition: color 180ms ease, text-decoration-color 180ms ease;
 }
 
 .article-prose a:hover {
-  color: var(--color-ink-light);
-  text-decoration-color: var(--color-copper);
+  color: var(--theme-ink);
+  text-decoration-color: var(--theme-copper);
 }
 
 .article-prose ul,
@@ -236,41 +334,41 @@ body {
 
 .article-prose li {
   margin-top: 0.5rem;
-  color: #d1d5db;
+  color: var(--theme-prose-body);
 }
 
 .article-prose li::marker {
-  color: var(--color-copper);
+  color: var(--theme-copper);
 }
 
 .article-prose blockquote {
-  border-left: 3px solid var(--color-copper);
-  background-color: var(--color-surface);
+  border-left: 3px solid var(--theme-copper);
+  background-color: var(--theme-surface);
   padding: 1.15rem 1.4rem;
   font-family: var(--font-editorial);
   font-size: 1.35rem;
   line-height: 1.45;
   font-style: italic;
-  color: var(--color-ink-light);
+  color: var(--theme-ink);
   border-radius: 0 10px 10px 0;
 }
 
 .article-prose pre {
-  background-color: var(--color-obsidian);
-  color: var(--color-ink-light);
+  background-color: var(--theme-bg-primary);
+  color: var(--theme-ink);
   padding: 1.35rem 1.6rem;
   border-radius: 10px;
   overflow-x: auto;
-  border: 1px solid var(--color-border-dark);
+  border: 1px solid var(--theme-border);
   font-family: var(--font-mono);
   font-size: 0.875rem;
   line-height: 1.68;
 }
 
 .article-prose :not(pre) > code {
-  background-color: var(--color-surface);
-  color: var(--color-copper-light);
-  border: 1px solid var(--color-border-dark);
+  background-color: var(--theme-surface);
+  color: var(--theme-copper-light);
+  border: 1px solid var(--theme-border);
   padding: 0.16rem 0.45rem;
   border-radius: 5px;
   font-family: var(--font-mono);
@@ -279,7 +377,7 @@ body {
 
 .article-prose img {
   border-radius: 10px;
-  border: 1px solid var(--color-border-dark);
+  border: 1px solid var(--theme-border);
   margin-top: 2rem;
   margin-bottom: 2rem;
   max-width: 100%;
@@ -288,7 +386,7 @@ body {
 
 .article-prose hr {
   border: 0;
-  border-top: 1px solid var(--color-border-dark);
+  border-top: 1px solid var(--theme-border);
   margin: 2.75rem 0;
 }
 
@@ -300,15 +398,15 @@ body {
 
 .article-prose th,
 .article-prose td {
-  border: 1px solid var(--color-border-dark);
+  border: 1px solid var(--theme-border);
   padding: 0.7rem 1rem;
   text-align: left;
 }
 
 .article-prose th {
-  background-color: var(--color-surface);
+  background-color: var(--theme-surface);
   font-weight: 600;
-  color: var(--color-ink-light);
+  color: var(--theme-ink);
 }
 
 /* ============================================================================

@@ -162,7 +162,7 @@ export default async function BlogDetailPage({
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-16 md:py-24">
           {post.coverImage ? (
             <ImageCurtainReveal immediate className="max-w-5xl mx-auto mb-14">
-              <div className="relative aspect-[16/8.5] rounded-2xl overflow-hidden border border-border-dark bg-obsidian shadow-xl shadow-black/35">
+              <div className="relative aspect-[16/8.5] rounded-2xl overflow-hidden border border-border-dark bg-obsidian theme-shadow-lg">
                 <Image
                   src={post.coverImage}
                   alt={post.coverAlt || post.title}

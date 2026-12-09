@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, CheckCircle2, Globe, Plus, Trash2 } from "lucide-react";
 import {
   CopyButton,
@@ -45,8 +45,16 @@ function SerpMetaPreviewTool() {
   const [device, setDevice] = useState<"desktop" | "mobile">("desktop");
   const [showDate, setShowDate] = useState(false);
 
-  const titlePx = useMemo(() => measureCanvasTextPx(title, "20px Arial, sans-serif"), [title]);
-  const descPx = useMemo(() => measureCanvasTextPx(desc, "14px Arial, sans-serif"), [desc]);
+  const [titlePx, setTitlePx] = useState(() => title.length * 9);
+  const [descPx, setDescPx] = useState(() => desc.length * 6);
+
+  useEffect(() => {
+    setTitlePx(measureCanvasTextPx(title, "20px Arial, sans-serif"));
+  }, [title]);
+
+  useEffect(() => {
+    setDescPx(measureCanvasTextPx(desc, "14px Arial, sans-serif"));
+  }, [desc]);
 
   const titleLimitPx = device === "desktop" ? 580 : 620;
   const descLimitPx = device === "desktop" ? 920 : 680;
@@ -87,7 +95,7 @@ function SerpMetaPreviewTool() {
           <div>
             <div className="flex justify-between text-xs font-mono mb-1">
               <label htmlFor="serp-t" className="text-ink-light-muted uppercase tracking-wider">Page Title</label>
-              <span className={titlePx > titleLimitPx ? "text-red-400" : "text-teal-tech"}>
+              <span className={titlePx > titleLimitPx ? "text-[var(--theme-danger-text)]" : "text-teal-tech"}>
                 {title.length} chars · ~{titlePx}/{titleLimitPx}px
               </span>
             </div>
@@ -108,7 +116,7 @@ function SerpMetaPreviewTool() {
           <div>
             <div className="flex justify-between text-xs font-mono mb-1">
               <label htmlFor="serp-d" className="text-ink-light-muted uppercase tracking-wider">Meta Description</label>
-              <span className={descPx > descLimitPx ? "text-red-400" : "text-teal-tech"}>
+              <span className={descPx > descLimitPx ? "text-[var(--theme-danger-text)]" : "text-teal-tech"}>
                 {desc.length} chars · ~{descPx}/{descLimitPx}px
               </span>
             </div>
@@ -123,22 +131,22 @@ function SerpMetaPreviewTool() {
         </div>
 
         <div className="lg:col-span-6 space-y-3">
-          <p className={LABEL_CLASS}>Simulated Google Dark-Mode Result ({device})</p>
-          <div className={`rounded-2xl border border-border-dark bg-[#1f1f1f] p-5 space-y-1.5 ${device === "mobile" ? "max-w-[380px]" : ""}`}>
+          <p className={LABEL_CLASS}>Simulated Google Search Result ({device})</p>
+          <div className={`rounded-2xl border border-border-dark bg-white dark:bg-[#1f1f1f] p-5 space-y-1.5 theme-shadow-sm ${device === "mobile" ? "max-w-[380px]" : ""}`}>
             <div className="flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-full bg-charcoal border border-border-dark flex items-center justify-center text-copper text-xs font-mono">
+              <span className="w-7 h-7 rounded-full bg-slate-100 dark:bg-charcoal border border-slate-200 dark:border-border-dark flex items-center justify-center text-copper text-xs font-mono">
                 <Globe className="w-3.5 h-3.5" />
               </span>
               <div className="min-w-0">
-                <p className="text-xs text-[#dadce0] truncate">{breadcrumbs.split(" › ")[0]}</p>
-                <p className="text-[11px] text-[#bdc1c6] truncate">{breadcrumbs}</p>
+                <p className="text-xs text-[#202124] dark:text-[#dadce0] truncate">{breadcrumbs.split(" › ")[0]}</p>
+                <p className="text-[11px] text-[#4d5156] dark:text-[#bdc1c6] truncate">{breadcrumbs}</p>
               </div>
             </div>
-            <p className="text-[#8ab4f8] text-lg sm:text-[20px] leading-snug font-normal hover:underline cursor-pointer line-clamp-2 pt-0.5">
+            <p className="text-[#1a0dab] dark:text-[#8ab4f8] text-lg sm:text-[20px] leading-snug font-normal hover:underline cursor-pointer line-clamp-2 pt-0.5">
               {title || "Untitled Page"}
             </p>
-            <p className="text-[13px] text-[#bdc1c6] leading-relaxed line-clamp-3">
-              {showDate ? <span className="text-[#9aa0a6]">Dec 9, 2026 — </span> : null}
+            <p className="text-[13px] text-[#4d5156] dark:text-[#bdc1c6] leading-relaxed line-clamp-3">
+              {showDate ? <span className="text-[#70757a] dark:text-[#9aa0a6]">Dec 9, 2026 — </span> : null}
               {desc || "Add a clear meta description summarizing the page value."}
             </p>
           </div>
@@ -1262,7 +1270,7 @@ function HttpHeaderStatusCheckerTool() {
                           ? "bg-teal-tech/15 text-teal-tech border border-teal-tech/40"
                           : hop.status >= 300 && hop.status < 400
                             ? "bg-copper/15 text-copper-light border border-copper/40"
-                            : "bg-red-500/15 text-red-300 border border-red-500/40"
+                            : "bg-[var(--theme-danger-bg)] text-[var(--theme-danger-text)] border border-[var(--theme-danger-border)]"
                       }`}
                     >
                       {hop.status}

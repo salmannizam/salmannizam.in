@@ -138,7 +138,7 @@ export function ToolSearch({
           onFocus={() => setOpen(true)}
           onKeyDown={handleKeyDown}
           placeholder={placeholder}
-          className="w-full pl-12 pr-24 py-4 rounded-2xl border border-border-dark bg-surface text-sm sm:text-base text-ink-light placeholder:text-ink-light-muted/65 focus:outline-none focus:border-copper focus:ring-2 focus:ring-copper/20 transition-all shadow-xl shadow-black/25"
+          className="w-full pl-12 pr-24 py-4 rounded-2xl border border-border-dark bg-surface text-sm sm:text-base text-ink-light placeholder:text-ink-light-muted/65 focus:outline-none focus:border-copper focus:ring-2 focus:ring-copper/20 transition-all theme-shadow-sm"
         />
         <div className="absolute right-3.5 top-1/2 -translate-y-1/2 flex items-center gap-2">
           {query ? (
@@ -163,7 +163,7 @@ export function ToolSearch({
         <div
           id="tools-search-results"
           role="listbox"
-          className="absolute left-0 right-0 mt-2.5 z-40 rounded-2xl border border-border-dark bg-surface shadow-2xl shadow-black/60 overflow-hidden"
+          className="absolute left-0 right-0 mt-2.5 z-40 rounded-2xl border border-border-dark bg-surface theme-shadow-lg overflow-hidden"
         >
           {results.length > 0 ? (
             <ul className="divide-y divide-border-dark/70 max-h-[420px] overflow-y-auto">

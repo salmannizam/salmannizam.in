@@ -10,6 +10,7 @@ import {
   Magnetic,
   ScrollProgressRail,
 } from "@/components/motion/MotionPrimitives";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -69,10 +70,10 @@ export function PublicNavbar({
 
       <header
         className={cn(
-          "fixed top-0 inset-x-0 z-50 transition-all duration-500",
+          "fixed top-0 inset-x-0 z-50 transition-[padding,box-shadow,border-color] duration-300",
           scrolled
-            ? "bg-obsidian/92 backdrop-blur-xl border-b border-border-dark py-3 shadow-lg shadow-black/35"
-            : "bg-obsidian/70 backdrop-blur-md border-b border-border-dark/60 py-4"
+            ? "bg-obsidian/92 backdrop-blur-xl border-b border-border-dark py-3 theme-shadow-sm"
+            : "bg-obsidian/78 backdrop-blur-md border-b border-border-dark/70 py-4"
         )}
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-6">
@@ -97,7 +98,7 @@ export function PublicNavbar({
           {/* Center Pill Navigation */}
           <nav
             aria-label="Primary navigation"
-            className="hidden lg:flex items-center gap-0.5 px-2 py-1.5 rounded-full border border-border-dark bg-surface/85 backdrop-blur-md"
+            className="hidden lg:flex items-center gap-0.5 px-2 py-1.5 rounded-full border border-border-dark bg-surface/90 backdrop-blur-md theme-shadow-sm"
           >
             {NAV_LINKS.map((item) => {
               const active =
@@ -125,11 +126,13 @@ export function PublicNavbar({
             })}
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5 sm:gap-3">
+            <ThemeToggle />
+
             <Magnetic strength={0.2} className="hidden sm:inline-block">
               <Link
                 href="/contact"
-                className="cta-sheen inline-flex items-center gap-2 px-4 py-2 rounded-full border border-copper/55 bg-copper/12 text-copper-light text-xs font-mono tracking-[0.14em] uppercase hover:bg-copper hover:text-obsidian hover:border-copper transition-all duration-300"
+                className="cta-sheen inline-flex items-center gap-2 px-4 py-2 rounded-full border border-copper/55 bg-copper/10 text-copper-light text-xs font-mono tracking-[0.14em] uppercase hover:bg-copper hover:text-obsidian hover:border-copper transition-all duration-300"
               >
                 <span>Let&apos;s Talk</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />

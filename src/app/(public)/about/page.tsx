@@ -111,7 +111,7 @@ export default async function AboutPage() {
                     className="hidden sm:block absolute -bottom-3.5 -left-3.5 w-full h-full rounded-[22px] border border-copper/30 pointer-events-none"
                   />
                   <ImageCurtainReveal immediate delay={0.12}>
-                    <div className="relative aspect-[4/4.7] rounded-[20px] overflow-hidden border border-border-dark bg-surface shadow-2xl shadow-black/50">
+                    <div className="relative aspect-[4/4.7] rounded-[20px] overflow-hidden border border-border-dark bg-surface theme-shadow-lg">
                       <ParallaxFrame offset={16} className="w-full h-full">
                         <Image
                           src={profile.portraitUrl || "/images/salman-nizam-portrait.webp"}
@@ -122,7 +122,7 @@ export default async function AboutPage() {
                           className="object-cover object-top scale-[1.04]"
                         />
                       </ParallaxFrame>
-                      <div className="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent" />
                     </div>
                   </ImageCurtainReveal>
                 </div>

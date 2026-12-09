@@ -36,7 +36,7 @@ export function InteractiveProjectStage({
 }) {
   if (project.coverImage) {
     return (
-      <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface group/img shadow-2xl shadow-black/35">
+      <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface group/img theme-shadow-lg">
         <Image
           src={project.coverImage}
           alt={project.title}
@@ -44,8 +44,8 @@ export function InteractiveProjectStage({
           sizes="(max-width: 1024px) 100vw, 640px"
           className="object-cover transition-transform duration-700 ease-out group-hover/img:scale-[1.05]"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-obsidian/70 via-transparent to-obsidian/15 pointer-events-none" />
-        <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/85 backdrop-blur-md border border-border-dark font-mono text-[10px] uppercase tracking-[0.18em] text-copper">
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-slate-950/15 pointer-events-none" />
+        <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-surface/92 backdrop-blur-md border border-border-dark font-mono text-[10px] uppercase tracking-[0.18em] text-copper">
           0{index + 1} · {project.category}
         </div>
       </div>
@@ -105,7 +105,7 @@ function SaarthiiTopologyStage({ isDetailPage }: { isDetailPage: boolean }) {
   const active = nodes.find((n) => n.id === activeNode) || nodes[0];
 
   return (
-    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light select-none shadow-2xl shadow-black/35">
+    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light select-none theme-shadow-lg">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full opacity-16 blur-3xl"
@@ -127,7 +127,7 @@ function SaarthiiTopologyStage({ isDetailPage }: { isDetailPage: boolean }) {
       {/* Central Hub + Interactive Verticals */}
       <div className="relative my-auto py-3 grid grid-cols-12 gap-3 sm:gap-4 items-center">
         {/* Core Ledger Node */}
-        <div className="col-span-5 rounded-lg border border-copper/45 bg-charcoal p-3.5 sm:p-4 space-y-2 shadow-lg shadow-black/30">
+        <div className="col-span-5 rounded-lg border border-copper/45 bg-charcoal p-3.5 sm:p-4 space-y-2 theme-shadow-sm">
           <div className="flex items-center justify-between">
             <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-copper">
               Core Hub
@@ -151,28 +151,28 @@ function SaarthiiTopologyStage({ isDetailPage }: { isDetailPage: boolean }) {
             <path
               d="M0 60 C 30 60, 40 16, 80 16"
               fill="none"
-              stroke={activeNode === "air" ? "#D99B58" : "#2D3648"}
+              stroke={activeNode === "air" ? "var(--theme-copper)" : "var(--theme-svg-muted)"}
               strokeWidth={activeNode === "air" ? 2 : 1.2}
               className={activeNode === "air" ? "svg-flow-line" : ""}
             />
             <path
               d="M0 60 C 30 60, 40 46, 80 46"
               fill="none"
-              stroke={activeNode === "bus" ? "#D99B58" : "#2D3648"}
+              stroke={activeNode === "bus" ? "var(--theme-copper)" : "var(--theme-svg-muted)"}
               strokeWidth={activeNode === "bus" ? 2 : 1.2}
               className={activeNode === "bus" ? "svg-flow-line" : ""}
             />
             <path
               d="M0 60 C 30 60, 40 76, 80 76"
               fill="none"
-              stroke={activeNode === "rail" ? "#D99B58" : "#2D3648"}
+              stroke={activeNode === "rail" ? "var(--theme-copper)" : "var(--theme-svg-muted)"}
               strokeWidth={activeNode === "rail" ? 2 : 1.2}
               className={activeNode === "rail" ? "svg-flow-line" : ""}
             />
             <path
               d="M0 60 C 30 60, 40 106, 80 106"
               fill="none"
-              stroke={activeNode === "pay" ? "#D99B58" : "#2D3648"}
+              stroke={activeNode === "pay" ? "var(--theme-copper)" : "var(--theme-svg-muted)"}
               strokeWidth={activeNode === "pay" ? 2 : 1.2}
               className={activeNode === "pay" ? "svg-flow-line" : ""}
             />
@@ -234,7 +234,7 @@ function CoderLalaCrmPipelineStage({ isDetailPage }: { isDetailPage: boolean }) 
   ];
 
   return (
-    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light shadow-2xl shadow-black/35">
+    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-24 -left-16 w-72 h-72 rounded-full opacity-14 blur-3xl"
@@ -318,7 +318,7 @@ function GripflowInteractiveStage({ isDetailPage }: { isDetailPage: boolean }) {
   };
 
   return (
-    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light shadow-2xl shadow-black/35">
+    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-20 left-1/3 w-72 h-72 rounded-full opacity-14 blur-3xl"
@@ -405,7 +405,7 @@ function TravelIqAggregatorStage({ isDetailPage }: { isDetailPage: boolean }) {
   ];
 
   return (
-    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light shadow-2xl shadow-black/35">
+    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-5 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div className="relative flex items-center justify-between gap-3 border-b border-border-dark pb-3.5">
         <div className="flex items-center gap-2">
           <Webhook className="w-3.5 h-3.5 text-copper" />
@@ -458,7 +458,7 @@ function GenericArchitectureStage({
   isDetailPage: boolean;
 }) {
   return (
-    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-6 sm:p-7 flex flex-col justify-between text-ink-light shadow-2xl shadow-black/35">
+    <div className="relative aspect-[16/10] w-full rounded-xl overflow-hidden border border-border-dark bg-surface bg-arch-grid-dark p-6 sm:p-7 flex flex-col justify-between text-ink-light theme-shadow-lg">
       <div className="flex items-center justify-between gap-4 border-b border-border-dark pb-3.5">
         <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-copper">
           SYS-0{index + 1} · {project.category}

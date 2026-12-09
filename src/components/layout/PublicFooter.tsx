@@ -185,7 +185,7 @@ export function PublicFooter({
           aria-hidden="true"
           className="pt-10 pb-6 select-none overflow-hidden"
         >
-          <p className="font-display font-semibold tracking-[-0.05em] leading-[0.86] text-[clamp(2.8rem,10.5vw,9.5rem)] text-white/[0.045] text-center whitespace-nowrap">
+          <p className="font-display font-semibold tracking-[-0.05em] leading-[0.86] text-[clamp(2.8rem,10.5vw,9.5rem)] text-[var(--theme-watermark)] text-center whitespace-nowrap">
             SALMAN NIZAM
           </p>
         </div>

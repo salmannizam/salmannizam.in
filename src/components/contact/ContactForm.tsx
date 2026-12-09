@@ -107,7 +107,7 @@ export function ContactForm() {
     <form
       onSubmit={(e) => void handleSubmit(e)}
       noValidate
-      className="rounded-2xl border border-border-dark bg-surface p-7 sm:p-10 space-y-6 shadow-2xl shadow-black/25"
+      className="rounded-2xl border border-border-dark bg-surface p-7 sm:p-10 space-y-6 theme-shadow-lg"
     >
       <div className="space-y-1.5 pb-5 border-b border-border-dark">
         <p className="font-mono text-xs uppercase tracking-[0.18em] text-copper">
@@ -134,9 +134,9 @@ export function ContactForm() {
       {errorMessage ? (
         <div
           role="alert"
-          className="p-4 rounded-xl border border-red-500/40 bg-red-500/10 text-red-200 flex items-start gap-3 text-sm"
+          className="p-4 rounded-xl border border-[var(--theme-danger-border)] bg-[var(--theme-danger-bg)] text-[var(--theme-danger-text)] flex items-start gap-3 text-sm"
         >
-          <AlertCircle className="w-5 h-5 text-red-400 shrink-0 mt-0.5" />
+          <AlertCircle className="w-5 h-5 text-[var(--theme-danger-text)] shrink-0 mt-0.5" />
           <span>{errorMessage}</span>
         </div>
       ) : null}
@@ -174,7 +174,7 @@ export function ContactForm() {
             className={inputClass}
           />
           {fieldErrors.fullName ? (
-            <p className="text-xs text-red-400">{fieldErrors.fullName}</p>
+            <p className="text-xs text-[var(--theme-danger-text)]">{fieldErrors.fullName}</p>
           ) : null}
         </div>
 
@@ -197,7 +197,7 @@ export function ContactForm() {
             className={inputClass}
           />
           {fieldErrors.email ? (
-            <p className="text-xs text-red-400">{fieldErrors.email}</p>
+            <p className="text-xs text-[var(--theme-danger-text)]">{fieldErrors.email}</p>
           ) : null}
         </div>
       </div>
@@ -260,7 +260,7 @@ export function ContactForm() {
           className={inputClass}
         />
         {fieldErrors.subject ? (
-          <p className="text-xs text-red-400">{fieldErrors.subject}</p>
+          <p className="text-xs text-[var(--theme-danger-text)]">{fieldErrors.subject}</p>
         ) : null}
       </div>
 
@@ -282,7 +282,7 @@ export function ContactForm() {
           className={`${inputClass} resize-y`}
         />
         {fieldErrors.message ? (
-          <p className="text-xs text-red-400">{fieldErrors.message}</p>
+          <p className="text-xs text-[var(--theme-danger-text)]">{fieldErrors.message}</p>
         ) : null}
       </div>
 

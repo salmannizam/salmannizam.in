@@ -85,7 +85,7 @@ export function ToolShell({
           </div>
 
           {/* Primary Interactive Tool Container (#151A24 Elevated Surface) */}
-          <div className="rounded-2xl border border-border-dark bg-surface p-5 sm:p-7 shadow-2xl shadow-black/40">
+          <div className="rounded-2xl border border-border-dark bg-surface p-5 sm:p-7 theme-shadow-lg">
             <ToolRenderer
               slug={tool.slug}
               category={tool.category}

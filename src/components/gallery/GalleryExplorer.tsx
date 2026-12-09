@@ -286,13 +286,13 @@ export function GalleryExplorer({
             exit={{ opacity: 0 }}
             transition={{ duration: 0.24 }}
             onClick={() => setLightboxIdx(null)}
-            className="fixed inset-0 z-50 bg-obsidian/96 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-8"
+            className="fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-8"
           >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="flex items-center justify-between text-ink-light"
+              className="flex items-center justify-between text-slate-100"
             >
-              <span className="font-mono text-xs tracking-wider text-ink-light-muted">
+              <span className="font-mono text-xs tracking-wider text-slate-400">
                 {String(lightboxIdx + 1).padStart(2, "0")} /{" "}
                 {String(images.length).padStart(2, "0")} · {activeImage.albumName}
               </span>
@@ -300,7 +300,7 @@ export function GalleryExplorer({
                 type="button"
                 onClick={() => setLightboxIdx(null)}
                 aria-label="Close lightbox"
-                className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-border-dark bg-surface text-ink-light hover:border-copper transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-slate-900 text-slate-100 hover:border-copper transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -315,7 +315,7 @@ export function GalleryExplorer({
                   type="button"
                   onClick={handlePrev}
                   aria-label="Previous image"
-                  className="absolute left-0 sm:left-2 z-10 inline-flex items-center justify-center w-12 h-12 rounded-full border border-border-dark bg-surface/90 text-ink-light hover:border-copper hover:bg-copper hover:text-obsidian transition-all cursor-pointer"
+                  className="absolute left-0 sm:left-2 z-10 inline-flex items-center justify-center w-12 h-12 rounded-full border border-slate-700 bg-slate-900/90 text-slate-100 hover:border-copper hover:bg-copper hover:text-white transition-all cursor-pointer"
                 >
                   <ChevronLeft className="w-5 h-5" />
                 </button>
@@ -346,7 +346,7 @@ export function GalleryExplorer({
                   type="button"
                   onClick={handleNext}
                   aria-label="Next image"
-                  className="absolute right-0 sm:right-2 z-10 inline-flex items-center justify-center w-12 h-12 rounded-full border border-border-dark bg-surface/90 text-ink-light hover:border-copper hover:bg-copper hover:text-obsidian transition-all cursor-pointer"
+                  className="absolute right-0 sm:right-2 z-10 inline-flex items-center justify-center w-12 h-12 rounded-full border border-slate-700 bg-slate-900/90 text-slate-100 hover:border-copper hover:bg-copper hover:text-white transition-all cursor-pointer"
                 >
                   <ChevronRight className="w-5 h-5" />
                 </button>
@@ -355,13 +355,13 @@ export function GalleryExplorer({
 
             <div
               onClick={(e) => e.stopPropagation()}
-              className="max-w-3xl mx-auto w-full text-center space-y-1.5 text-ink-light"
+              className="max-w-3xl mx-auto w-full text-center space-y-1.5 text-slate-100"
             >
               <h3 className="font-display text-lg font-medium">{activeImage.title}</h3>
               {activeImage.caption ? (
-                <p className="text-sm text-ink-light-muted">{activeImage.caption}</p>
+                <p className="text-sm text-slate-300">{activeImage.caption}</p>
               ) : null}
-              <div className="flex flex-wrap justify-center gap-4 text-xs font-mono text-ink-light-muted pt-1">
+              <div className="flex flex-wrap justify-center gap-4 text-xs font-mono text-slate-400 pt-1">
                 {activeImage.takenDate ? (
                   <span className="inline-flex items-center gap-1">
                     <Calendar className="w-3.5 h-3.5 text-copper" />

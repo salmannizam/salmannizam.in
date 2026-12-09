@@ -53,16 +53,16 @@ export function HeroSection({ profile }: { profile: ProfileDTO }) {
         {/* Ambient architectural top-right & bottom-left subtle atmosphere */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -top-48 right-[-8%] w-[680px] h-[680px] rounded-full opacity-[0.13] blur-3xl"
+          className="pointer-events-none absolute -top-48 right-[-8%] w-[680px] h-[680px] rounded-full opacity-[var(--theme-ambient-copper-opacity)] blur-3xl"
           style={{
-            background: "radial-gradient(circle, #D99B58 0%, transparent 66%)",
+            background: "radial-gradient(circle, var(--theme-copper) 0%, transparent 66%)",
           }}
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute bottom-[-160px] left-[-10%] w-[520px] h-[520px] rounded-full opacity-[0.09] blur-3xl"
+          className="pointer-events-none absolute bottom-[-160px] left-[-10%] w-[520px] h-[520px] rounded-full opacity-[var(--theme-ambient-teal-opacity)] blur-3xl"
           style={{
-            background: "radial-gradient(circle, #56B2B5 0%, transparent 70%)",
+            background: "radial-gradient(circle, var(--theme-teal) 0%, transparent 70%)",
           }}
         />
 
@@ -248,7 +248,7 @@ export function HeroSection({ profile }: { profile: ProfileDTO }) {
                 />
 
                 <ImageCurtainReveal immediate delay={0.14}>
-                  <div className="group relative rounded-[20px] overflow-hidden border border-border-dark bg-surface shadow-2xl shadow-black/60">
+                  <div className="group relative rounded-[20px] overflow-hidden border border-border-dark bg-surface theme-shadow-lg">
                     <ParallaxFrame offset={18} className="relative aspect-[4/4.85] w-full overflow-hidden">
                       <Image
                         src={profile.portraitUrl || "/images/salman-nizam-portrait.webp"}
@@ -258,12 +258,12 @@ export function HeroSection({ profile }: { profile: ProfileDTO }) {
                         sizes="(max-width: 1024px) 90vw, 400px"
                         className="object-cover object-top scale-[1.04] transition-transform duration-700 ease-out group-hover:scale-[1.08]"
                       />
-                      {/* Cinematic bottom editorial vignette */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/15 to-transparent" />
+                      {/* Cinematic bottom editorial vignette (stays subtle dark scrim over photo) */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-slate-950/10 to-transparent" />
                     </ParallaxFrame>
 
                     {/* Floating Minimal Frosted Identity Dock Inside Portrait */}
-                    <div className="absolute bottom-3.5 inset-x-3.5 rounded-xl border border-border-dark bg-obsidian/80 backdrop-blur-xl px-4 py-3 flex items-center justify-between gap-3">
+                    <div className="absolute bottom-3.5 inset-x-3.5 rounded-xl border border-border-dark/90 bg-surface/92 dark:bg-obsidian/82 backdrop-blur-xl px-4 py-3 flex items-center justify-between gap-3 theme-shadow-sm">
                       <div className="min-w-0">
                         <p className="font-display font-semibold text-sm text-ink-light truncate">
                           {profile.fullName}

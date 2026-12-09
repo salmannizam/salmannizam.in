@@ -78,7 +78,7 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
                       </span>
                       <span
                         aria-hidden="true"
-                        className="font-editorial italic text-5xl text-white/[0.08] leading-none select-none"
+                        className="font-editorial italic text-5xl text-ink-light/[0.08] leading-none select-none"
                       >
                         0{idx + 1}
                       </span>

@@ -74,9 +74,9 @@ export function GalleryPreviewSection({
                       }
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-obsidian/88 via-transparent to-transparent opacity-75 group-hover:opacity-95 transition-opacity" />
-                    <div className="absolute bottom-0 inset-x-0 p-5 text-ink-light translate-y-1 group-hover:translate-y-0 transition-transform duration-300">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-copper-light">
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
+                    <div className="absolute bottom-0 inset-x-0 p-5 text-white translate-y-1 group-hover:translate-y-0 transition-transform duration-300">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-amber-300">
                         {img.albumName}
                       </p>
                       <p className="font-display text-base font-medium mt-0.5 line-clamp-1">

@@ -4,7 +4,7 @@ import { ArrowLeft, Compass } from "lucide-react";
 export default function NotFound() {
   return (
     <main className="min-h-screen bg-obsidian text-ink-light bg-arch-grid-dark flex items-center justify-center px-6 py-24">
-      <div className="max-w-xl w-full border border-border-dark bg-surface rounded-2xl p-10 md:p-14 shadow-2xl shadow-black/40">
+      <div className="max-w-xl w-full border border-border-dark bg-surface rounded-2xl p-10 md:p-14 theme-shadow-lg">
         <div className="flex items-center gap-3 font-mono text-xs tracking-[0.2em] uppercase text-copper mb-6">
           <Compass className="w-4 h-4" />
           <span>Error 404 · Route Not Found</span>

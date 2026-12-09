@@ -183,13 +183,13 @@ export function ToolAlert({
       role={type === "error" ? "alert" : "status"}
       className={cn(
         "p-3.5 rounded-xl border text-xs sm:text-sm flex items-start gap-2.5 leading-relaxed",
-        type === "error" && "border-red-500/40 bg-red-500/10 text-red-200",
+        type === "error" && "border-[var(--theme-danger-border)] bg-[var(--theme-danger-bg)] text-[var(--theme-danger-text)]",
         type === "success" && "border-teal-tech/35 bg-teal-tech/10 text-ink-light",
         type === "info" && "border-copper/35 bg-copper/10 text-ink-light"
       )}
     >
       {type === "error" ? (
-        <AlertCircle className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+        <AlertCircle className="w-4 h-4 text-[var(--theme-danger-text)] shrink-0 mt-0.5" />
       ) : (
         <CheckCircle2
           className={cn(
