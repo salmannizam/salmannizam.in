@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin } from "lucide-react";
 import type { ProfileDTO, SettingsDTO } from "@/lib/defaults";
-import { LiveIstClock } from "@/components/motion/MotionPrimitives";
+import { LiveIstClock } from "@/components/layout/LightweightUi";
 
 export function PublicFooter({
   profile,
@@ -62,7 +62,7 @@ export function PublicFooter({
                 <MapPin className="w-3.5 h-3.5 text-copper" />
                 {profile.location}
               </span>
-              <span className="text-border-dark">·</span>
+              <span aria-hidden="true" className="text-ink-light-muted/50">·</span>
               <LiveIstClock className="text-teal-tech" />
             </div>
           </div>

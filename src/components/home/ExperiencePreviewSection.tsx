@@ -1,25 +1,13 @@
-"use client";
-
 import Link from "next/link";
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import type { ExperienceDTO } from "@/lib/defaults";
 import { formatExperienceDuration } from "@/lib/utils";
-import { ARCH_EASE, Magnetic, MaskedLine } from "@/components/motion/MotionPrimitives";
 
 export function ExperiencePreviewSection({
   experiences,
 }: {
   experiences: ExperienceDTO[];
 }) {
-  const timelineRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: timelineRef,
-    offset: ["start 80%", "end 80%"],
-  });
-  const spineScale = useTransform(scrollYProgress, [0, 1], [0, 1]);
-
   return (
     <section className="bg-obsidian text-ink-light border-b border-border-dark surface-grain">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 md:py-32 relative z-10">
@@ -32,14 +20,12 @@ export function ExperiencePreviewSection({
               <span>Career Journey</span>
             </div>
 
-            <MaskedLine>
-              <h2 className="font-display text-3xl sm:text-4xl xl:text-[2.75rem] font-semibold tracking-[-0.035em] leading-[1.08] text-ink-light">
-                From core R&amp;D to{" "}
-                <span className="font-editorial italic font-normal text-copper-light">
-                  Co-Founder.
-                </span>
-              </h2>
-            </MaskedLine>
+            <h2 className="font-display text-3xl sm:text-4xl xl:text-[2.75rem] font-semibold tracking-[-0.035em] leading-[1.08] text-ink-light">
+              From core R&amp;D to{" "}
+              <span className="font-editorial italic font-normal text-copper-light">
+                Co-Founder.
+              </span>
+            </h2>
 
             <p className="text-sm sm:text-base text-ink-light-muted leading-relaxed">
               A progression across telecom data systems, high-traffic insurance &amp; market
@@ -48,40 +34,29 @@ export function ExperiencePreviewSection({
             </p>
 
             <div className="pt-2">
-              <Magnetic strength={0.18}>
-                <Link
-                  href="/experience"
-                  className="group inline-flex items-center gap-2.5 px-5 py-3 rounded-full border border-border-dark bg-surface text-xs font-mono uppercase tracking-[0.14em] text-copper-light hover:border-copper hover:bg-copper hover:text-obsidian transition-all duration-300"
-                >
-                  <span>Full Career Timeline</span>
-                  <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-                </Link>
-              </Magnetic>
+              <Link
+                href="/experience"
+                className="group inline-flex items-center gap-2.5 px-5 py-3 rounded-full border border-border-dark bg-surface text-xs font-mono uppercase tracking-[0.14em] text-copper-light hover:border-copper hover:bg-copper hover:text-obsidian transition-colors duration-200"
+              >
+                <span>Full Career Timeline</span>
+                <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </Link>
             </div>
           </div>
 
-          {/* Right Continuous Scroll-Driven Open Timeline (No Heavy Stacked Boxes) */}
-          <div ref={timelineRef} className="lg:col-span-8 relative pl-7 sm:pl-12 space-y-2">
+          {/* Right Continuous Open Timeline */}
+          <div className="lg:col-span-8 relative pl-7 sm:pl-12 space-y-2">
             <div
               aria-hidden="true"
-              className="absolute left-[7px] sm:left-[11px] top-3 bottom-3 w-[1.5px] bg-border-dark"
-            />
-            <motion.div
-              aria-hidden="true"
-              style={{ scaleY: spineScale, transformOrigin: "top" }}
-              className="absolute left-[7px] sm:left-[11px] top-3 bottom-3 w-[1.5px] bg-gradient-to-b from-copper via-copper-light to-teal-tech"
+              className="absolute left-[7px] sm:left-[11px] top-3 bottom-3 w-[1.5px] bg-gradient-to-b from-copper via-copper-light/70 to-teal-tech/70"
             />
 
             <div className="divide-y divide-border-dark">
-              {experiences.map((exp, idx) => {
+              {experiences.map((exp) => {
                 const duration = formatExperienceDuration(exp);
                 return (
-                  <motion.article
+                  <article
                     key={exp.id}
-                    initial={{ y: 20 }}
-                    whileInView={{ y: 0 }}
-                    viewport={{ once: true, amount: "some" }}
-                    transition={{ duration: 0.55, delay: idx * 0.05, ease: ARCH_EASE }}
                     className="group relative py-8 first:pt-0 last:pb-0"
                   >
                     <span
@@ -105,10 +80,10 @@ export function ExperiencePreviewSection({
                                 href={exp.companyWebsite}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label={`Visit ${exp.company}`}
+                                aria-label={`Visit ${exp.company} website`}
                                 className="text-ink-light-muted hover:text-copper transition-colors"
                               >
-                                <ArrowUpRight className="w-4 h-4" />
+                                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                               </a>
                             ) : null}
                           </div>
@@ -121,7 +96,7 @@ export function ExperiencePreviewSection({
                           {duration ? <span className="text-ink-light">{duration}</span> : null}
                           {exp.location ? (
                             <span className="inline-flex items-center gap-1">
-                              <MapPin className="w-3 h-3 text-teal-tech" />
+                              <MapPin className="w-3 h-3 text-teal-tech" aria-hidden="true" />
                               {exp.location}
                             </span>
                           ) : null}
@@ -138,7 +113,7 @@ export function ExperiencePreviewSection({
                         <ul className="space-y-1.5 text-sm text-ink-light/85">
                           {exp.achievements.slice(0, 2).map((ach) => (
                             <li key={ach} className="flex items-start gap-2.5">
-                              <span className="text-copper mt-1 text-[10px]">◆</span>
+                              <span aria-hidden="true" className="text-copper mt-1 text-[10px]">◆</span>
                               <span>{ach}</span>
                             </li>
                           ))}
@@ -158,7 +133,7 @@ export function ExperiencePreviewSection({
                         </div>
                       ) : null}
                     </div>
-                  </motion.article>
+                  </article>
                 );
               })}
             </div>

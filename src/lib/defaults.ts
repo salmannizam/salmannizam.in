@@ -567,10 +567,9 @@ export const DEFAULT_PROJECTS: ProjectDTO[] = [
 export const DEFAULT_SETTINGS: SettingsDTO = {
   siteName: "Salman Nizam",
   canonicalUrl: "https://salmannizam.in",
-  defaultSeoTitle:
-    "Salman Nizam — Co-Founder & Director at CoderLala Technologies | Full-Stack Developer & Software Architect",
+  defaultSeoTitle: "Salman Nizam — Software Architect & Co-Founder, CoderLala",
   defaultSeoDescription:
-    "Official personal brand website of Salman Nizam — Co-Founder & Director at CoderLala Technologies, Full-Stack Developer, Software Architect, and Cloud & DevOps Engineer based in Gurugram, India.",
+    "Official website of Salman Nizam — Full-Stack Developer, Software Architect & Co-Founder of CoderLala Technologies in Gurugram. Projects, blog & 86 tools.",
   defaultOgImage: "/opengraph-image",
   twitterHandle: "",
   googleSiteVerification: "",

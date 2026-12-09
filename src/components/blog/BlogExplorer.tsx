@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { motion } from "motion/react";
 import { ArrowRight, ArrowUpRight, BookOpen, Clock, Search, Star, X } from "lucide-react";
 import type { BlogPostDTO } from "@/lib/defaults";
 import { cn, formatDate } from "@/lib/utils";
@@ -94,20 +93,13 @@ export function BlogExplorer({ posts }: { posts: BlogPostDTO[] }) {
                 aria-selected={active}
                 onClick={() => setSelectedCategory(cat)}
                 className={cn(
-                  "relative px-4 py-2 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
+                  "px-4 py-2 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
                   active
-                    ? "text-obsidian font-semibold"
+                    ? "bg-copper text-obsidian font-semibold"
                     : "border border-border-dark bg-surface text-ink-light-muted hover:border-copper/60 hover:text-ink-light"
                 )}
               >
-                {active ? (
-                  <motion.span
-                    layoutId="blog-cat-pill"
-                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-copper"
-                  />
-                ) : null}
-                <span className="relative z-10">{cat}</span>
+                {cat}
               </button>
             );
           })}
@@ -169,7 +161,7 @@ export function BlogExplorer({ posts }: { posts: BlogPostDTO[] }) {
                   </span>
                 ) : null}
                 <span className="text-copper">{featured.category}</span>
-                <span className="text-border-dark">·</span>
+                <span aria-hidden="true" className="text-ink-light-muted/50">·</span>
                 <span className="text-ink-light-muted">
                   {formatDate(featured.publishedAt || featured.createdAt)}
                 </span>

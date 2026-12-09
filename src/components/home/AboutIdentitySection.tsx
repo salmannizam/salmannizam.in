@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { ProfileDTO } from "@/lib/defaults";
-import { Magnetic, MaskedLine, Reveal } from "@/components/motion/MotionPrimitives";
 
 export function AboutIdentitySection({ profile }: { profile: ProfileDTO }) {
   const editorialPillars = [
@@ -43,22 +42,19 @@ export function AboutIdentitySection({ profile }: { profile: ProfileDTO }) {
           </span>
         </div>
 
-        {/* Monumental Editorial Statement */}
         <div className="max-w-5xl">
-          <MaskedLine>
-            <h2 className="font-display text-3xl sm:text-5xl lg:text-[3.6rem] font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
-              Software engineering anchored in{" "}
-              <span className="font-editorial italic font-normal text-copper-light">
-                architectural clarity
-              </span>{" "}
-              and founder accountability.
-            </h2>
-          </MaskedLine>
+          <h2 className="font-display text-3xl sm:text-5xl lg:text-[3.6rem] font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
+            Software engineering anchored in{" "}
+            <span className="font-editorial italic font-normal text-copper-light">
+              architectural clarity
+            </span>{" "}
+            and founder accountability.
+          </h2>
         </div>
 
         {/* Asymmetric Editorial Spread */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-          <Reveal className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 space-y-6">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-copper leading-relaxed">
               {profile.professionalTitle}
             </p>
@@ -70,15 +66,13 @@ export function AboutIdentitySection({ profile }: { profile: ProfileDTO }) {
               ))}
             </div>
             <div className="pt-3 flex flex-wrap items-center gap-5">
-              <Magnetic strength={0.18}>
-                <Link
-                  href="/about"
-                  className="cta-sheen group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full border border-copper/50 bg-surface text-ink-light text-sm font-medium hover:bg-copper hover:text-obsidian hover:border-copper transition-all duration-300"
-                >
-                  <span>Read Full Biography</span>
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </Link>
-              </Magnetic>
+              <Link
+                href="/about"
+                className="cta-sheen group inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full border border-copper/50 bg-surface text-ink-light text-sm font-medium hover:bg-copper hover:text-obsidian hover:border-copper transition-colors duration-200"
+              >
+                <span>Read Full Biography</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </Link>
               {profile.socialLinks.coderlala ? (
                 <a
                   href={profile.socialLinks.coderlala}
@@ -87,19 +81,18 @@ export function AboutIdentitySection({ profile }: { profile: ProfileDTO }) {
                   className="inline-flex items-center gap-1.5 text-sm font-medium text-ink-light-muted hover:text-copper-light transition-colors"
                 >
                   <span>CoderLala Technologies</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </a>
               ) : null}
             </div>
-          </Reveal>
+          </div>
 
           {/* Editorial Numbered Hairline Ledger */}
           <div className="lg:col-span-7 divide-y divide-border-dark border-y border-border-dark">
-            {editorialPillars.map((pillar, idx) => (
-              <Reveal
+            {editorialPillars.map((pillar) => (
+              <div
                 key={pillar.num}
-                delay={idx * 0.06}
-                className="group py-7 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-4 items-baseline hover:pl-2 transition-all duration-300"
+                className="group py-7 sm:py-8 grid grid-cols-1 sm:grid-cols-12 gap-4 items-baseline hover:pl-2 transition-all duration-200"
               >
                 <span className="sm:col-span-2 font-editorial italic text-3xl sm:text-4xl text-copper/80 group-hover:text-copper-light transition-colors">
                   {pillar.num}
@@ -112,7 +105,7 @@ export function AboutIdentitySection({ profile }: { profile: ProfileDTO }) {
                     {pillar.detail}
                   </p>
                 </div>
-              </Reveal>
+              </div>
             ))}
           </div>
         </div>

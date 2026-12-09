@@ -242,22 +242,9 @@ body {
   animation: sheen-sweep 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Animated architectural signal pulse along SVG edges */
-@keyframes dash-flow {
-  to {
-    stroke-dashoffset: -24;
-  }
-}
-
+/* Crisp architectural dashed signal connector (static for 0 non-composited animations) */
 .svg-flow-line {
   stroke-dasharray: 4 4;
-  animation: dash-flow 1.4s linear infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .svg-flow-line {
-    animation: none;
-  }
 }
 
 /* ============================================================================

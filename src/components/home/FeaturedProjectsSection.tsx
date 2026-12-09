@@ -1,11 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Github, Globe } from "lucide-react";
 import type { ProjectDTO } from "@/lib/defaults";
-import {
-  Magnetic,
-  MaskedLine,
-  Reveal,
-} from "@/components/motion/MotionPrimitives";
 import { InteractiveProjectStage } from "@/components/projects/InteractiveProjectStage";
 
 // Re-export visual panel for compatibility with other pages
@@ -26,25 +21,21 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
               <span className="w-10 h-[1px] bg-copper/50" />
               <span>Selected Engineering Work</span>
             </div>
-            <MaskedLine>
-              <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
-                Systems built for{" "}
-                <span className="font-editorial italic font-normal text-copper-light">
-                  real-world scale.
-                </span>
-              </h2>
-            </MaskedLine>
+            <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
+              Systems built for{" "}
+              <span className="font-editorial italic font-normal text-copper-light">
+                real-world scale.
+              </span>
+            </h2>
           </div>
 
-          <Magnetic strength={0.18}>
-            <Link
-              href="/projects"
-              className="group inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-border-dark bg-surface text-xs font-mono uppercase tracking-[0.14em] text-ink-light hover:border-copper hover:text-copper-light transition-colors"
-            >
-              <span>All Projects ({projects.length})</span>
-              <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
-            </Link>
-          </Magnetic>
+          <Link
+            href="/projects"
+            className="group inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full border border-border-dark bg-surface text-xs font-mono uppercase tracking-[0.14em] text-ink-light hover:border-copper hover:text-copper-light transition-colors"
+          >
+            <span>All Projects ({projects.length})</span>
+            <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+          </Link>
         </div>
 
         {/* Alternating Cinematic Editorial Showcases */}
@@ -52,8 +43,7 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
           {displayed.map((project, idx) => {
             const isEven = idx % 2 === 1;
             return (
-              <Reveal key={project.id} delay={0.04}>
-                <article className="group grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-20 md:pb-24 border-b border-border-dark/80 last:border-b-0 last:pb-0">
+              <article key={project.id} className="group grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center pb-20 md:pb-24 border-b border-border-dark/80 last:border-b-0 last:pb-0">
                   {/* Interactive Stage Column */}
                   <div className={isEven ? "lg:col-span-7 lg:order-2" : "lg:col-span-7"}>
                     <Link
@@ -106,10 +96,11 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
                     <div className="flex flex-wrap items-center gap-5 pt-4 border-t border-border-dark/80">
                       <Link
                         href={`/projects/${project.slug}`}
+                        aria-label={`Inspect ${project.title} architecture`}
                         className="group/btn inline-flex items-center gap-2 text-sm font-semibold text-copper-light hover:text-ink-light transition-colors"
                       >
                         <span>Inspect Architecture</span>
-                        <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
+                        <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" aria-hidden="true" />
                       </Link>
 
                       {project.liveUrl ? (
@@ -117,11 +108,12 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`Open ${project.title} live website`}
                           className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-ink-light-muted hover:text-copper-light transition-colors"
                         >
-                          <Globe className="w-3.5 h-3.5" />
+                          <Globe className="w-3.5 h-3.5" aria-hidden="true" />
                           <span>Live</span>
-                          <ArrowUpRight className="w-3.5 h-3.5" />
+                          <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                         </a>
                       ) : null}
 
@@ -130,17 +122,17 @@ export function FeaturedProjectsSection({ projects }: { projects: ProjectDTO[] }
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={`View ${project.title} source code on GitHub`}
                           className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-wider text-ink-light-muted hover:text-copper-light transition-colors"
                         >
-                          <Github className="w-3.5 h-3.5" />
+                          <Github className="w-3.5 h-3.5" aria-hidden="true" />
                           <span>GitHub</span>
-                          <ArrowUpRight className="w-3.5 h-3.5" />
+                          <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                         </a>
                       ) : null}
                     </div>
                   </div>
                 </article>
-              </Reveal>
             );
           })}
         </div>

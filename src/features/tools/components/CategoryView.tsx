@@ -80,9 +80,10 @@ export function CategoryView({
         </div>
       </section>
 
-      {/* Filterable Tools Directory (#0E1117 Secondary Charcoal) */}
+      {/* Filterable Tools Directory */}
       <section className="bg-charcoal text-ink-light border-b border-border-dark">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-20 space-y-10">
+          <h2 className="sr-only">All {category.name}</h2>
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-border-dark">
             <div className="relative w-full sm:max-w-md">
               <Search className="w-4 h-4 text-copper absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { getPublishedBlogPosts, getSiteSettings } from "@/lib/data";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import {
   CursorGlowContainer,
-  JsonLdScript,
   MaskedLine,
 } from "@/components/motion/MotionPrimitives";
 import { BlogExplorer } from "@/components/blog/BlogExplorer";
@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return buildPageMetadata({
     title: "Blog — Engineering Articles & Founder Insights",
     description:
-      "Technical essays, tutorials, and architectural notes by Salman Nizam covering full-stack development, NestJS, Next.js, MongoDB, Cloud & DevOps, and technology entrepreneurship.",
+      "Technical essays, tutorials, and architecture notes by Salman Nizam on Next.js, NestJS, MongoDB, Cloud & DevOps, and technology entrepreneurship.",
     path: "/blog",
     settings,
   });

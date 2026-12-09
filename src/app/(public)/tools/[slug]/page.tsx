@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getSiteProfile, getSiteSettings } from "@/lib/data";
 import { absoluteUrl, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
-import { JsonLdScript } from "@/components/motion/MotionPrimitives";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import {
   PUBLISHED_TOOLS,
   TOOL_CATEGORIES,

@@ -11,9 +11,9 @@ import {
   buildPageMetadata,
 } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import {
   CursorGlowContainer,
-  JsonLdScript,
   MaskedLine,
 } from "@/components/motion/MotionPrimitives";
 import { GalleryExplorer } from "@/components/gallery/GalleryExplorer";
@@ -23,9 +23,9 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return buildPageMetadata({
-    title: "Personal Gallery",
+    title: "Personal Gallery — Salman Nizam | Work, Events & Travel",
     description:
-      "Curated personal photography archive of Salman Nizam — moments from building CoderLala Technologies, community events, and travels.",
+      "Curated personal photography archive of Salman Nizam — moments from building CoderLala Technologies, tech meetups, speaking events, and travels.",
     path: "/gallery",
     settings,
   });

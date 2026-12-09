@@ -113,20 +113,13 @@ export function GalleryExplorer({
                 aria-selected={active}
                 onClick={() => handleAlbumChange(album.slug)}
                 className={cn(
-                  "relative px-4 py-2 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
+                  "px-4 py-2 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
                   active
-                    ? "text-obsidian font-semibold"
+                    ? "bg-copper text-obsidian font-semibold"
                     : "border border-border-dark bg-surface text-ink-light-muted hover:border-copper/60 hover:text-ink-light"
                 )}
               >
-                {active ? (
-                  <motion.span
-                    layoutId="gallery-album-pill"
-                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-copper"
-                  />
-                ) : null}
-                <span className="relative z-10">{album.name}</span>
+                {album.name}
               </button>
             );
           })}

@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { motion } from "motion/react";
 import {
   ArrowDown,
   ArrowUp,
@@ -18,7 +17,6 @@ import {
   Activity,
 } from "lucide-react";
 import type { ProjectDTO } from "@/lib/defaults";
-import { ARCH_EASE } from "@/components/motion/MotionPrimitives";
 
 /**
  * Interactive bespoke visual showcase stage for every project.
@@ -256,12 +254,8 @@ function CoderLalaCrmPipelineStage({ isDetailPage }: { isDetailPage: boolean }) 
       <div className="relative my-auto py-4 space-y-4">
         <div className="relative grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           {stages.map((st, idx) => (
-            <motion.div
+            <div
               key={st.label}
-              initial={{ y: 8 }}
-              whileInView={{ y: 0 }}
-              viewport={{ once: true, amount: "some" }}
-              transition={{ delay: idx * 0.08, duration: 0.45, ease: ARCH_EASE }}
               className="rounded-lg border border-border-dark bg-charcoal p-3 flex flex-col justify-between gap-2 hover:border-copper/60 transition-colors"
             >
               <div className="flex items-center justify-between">
@@ -276,7 +270,7 @@ function CoderLalaCrmPipelineStage({ isDetailPage }: { isDetailPage: boolean }) 
                 </p>
                 <p className="font-mono text-[10px] text-ink-light-muted mt-0.5">{st.sub}</p>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
@@ -339,10 +333,8 @@ function GripflowInteractiveStage({ isDetailPage }: { isDetailPage: boolean }) {
 
       <div className="relative my-auto py-2 space-y-2">
         {tasks.map((item, idx) => (
-          <motion.div
+          <div
             key={item.id}
-            layout
-            transition={{ type: "spring", stiffness: 420, damping: 32 }}
             className="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-lg border border-border-dark bg-charcoal hover:border-copper/60 transition-colors"
           >
             <div className="flex items-center gap-2.5 min-w-0">
@@ -383,7 +375,7 @@ function GripflowInteractiveStage({ isDetailPage }: { isDetailPage: boolean }) {
                 <ArrowDown className="w-3 h-3" />
               </button>
             </div>
-          </motion.div>
+          </div>
         ))}
       </div>
 

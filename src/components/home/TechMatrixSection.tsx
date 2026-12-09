@@ -1,13 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import type { ProfileDTO } from "@/lib/defaults";
-import {
-  ARCH_EASE,
-  MaskedLine,
-  VelocityMarquee,
-} from "@/components/motion/MotionPrimitives";
+import { VelocityMarquee } from "@/components/layout/LightweightUi";
 import { cn } from "@/lib/utils";
 
 /**
@@ -48,14 +43,12 @@ export function TechMatrixSection({ skills }: { skills: ProfileDTO["skills"] }) 
               <span className="w-10 h-[1px] bg-copper/50" />
               <span>Technical Architecture &amp; Stack</span>
             </div>
-            <MaskedLine>
-              <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
-                Production stack built for{" "}
-                <span className="font-editorial italic font-normal text-copper-light">
-                  speed &amp; longevity.
-                </span>
-              </h2>
-            </MaskedLine>
+            <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light">
+              Production stack built for{" "}
+              <span className="font-editorial italic font-normal text-copper-light">
+                speed &amp; longevity.
+              </span>
+            </h2>
           </div>
 
           <p className="text-sm text-ink-light-muted max-w-md leading-relaxed">
@@ -88,56 +81,43 @@ export function TechMatrixSection({ skills }: { skills: ProfileDTO["skills"] }) 
                 aria-selected={active}
                 onClick={() => setSelected(cat)}
                 className={cn(
-                  "relative px-4 py-2.5 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
+                  "px-4 py-2.5 rounded-full text-xs font-mono tracking-wide transition-colors cursor-pointer",
                   active
-                    ? "text-obsidian font-semibold"
+                    ? "bg-copper text-obsidian font-semibold"
                     : "text-ink-light-muted border border-border-dark bg-surface hover:text-ink-light hover:border-copper/50"
                 )}
               >
-                {active ? (
-                  <motion.span
-                    layoutId="stack-discipline-pill"
-                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-copper"
-                  />
-                ) : null}
-                <span className="relative z-10">{cat}</span>
+                {cat}
               </button>
             );
           })}
         </div>
 
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={selected}
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.3, ease: ARCH_EASE }}
-            className="grid grid-cols-1 md:grid-cols-2 gap-x-12 divide-y divide-border-dark/80 border-b border-border-dark/80"
-          >
-            {activeSkills.map((skill, idx) => (
-              <div
-                key={`${skill.category}-${skill.name}`}
-                className="group py-5 flex items-baseline justify-between gap-6 border-t border-border-dark/80 first:border-t-0 md:[&:nth-child(2)]:border-t-0"
-              >
-                <div className="flex items-baseline gap-3.5 min-w-0">
-                  <span className="font-mono text-[11px] text-copper/80">
-                    {String(idx + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className="font-display text-lg sm:text-xl font-medium text-ink-light group-hover:text-copper-light transition-colors truncate">
-                    {skill.name}
-                  </h3>
-                </div>
-                {skill.summary ? (
-                  <p className="text-xs sm:text-sm text-ink-light-muted text-right leading-snug max-w-[260px]">
-                    {skill.summary}
-                  </p>
-                ) : null}
+        <div
+          key={selected}
+          className="grid grid-cols-1 md:grid-cols-2 gap-x-12 divide-y divide-border-dark/80 border-b border-border-dark/80"
+        >
+          {activeSkills.map((skill, idx) => (
+            <div
+              key={`${skill.category}-${skill.name}`}
+              className="group py-5 flex items-baseline justify-between gap-6 border-t border-border-dark/80 first:border-t-0 md:[&:nth-child(2)]:border-t-0"
+            >
+              <div className="flex items-baseline gap-3.5 min-w-0">
+                <span className="font-mono text-[11px] text-copper/80">
+                  {String(idx + 1).padStart(2, "0")}
+                </span>
+                <h3 className="font-display text-lg sm:text-xl font-medium text-ink-light group-hover:text-copper-light transition-colors truncate">
+                  {skill.name}
+                </h3>
               </div>
-            ))}
-          </motion.div>
-        </AnimatePresence>
+              {skill.summary ? (
+                <p className="text-xs sm:text-sm text-ink-light-muted text-right leading-snug max-w-[260px]">
+                  {skill.summary}
+                </p>
+              ) : null}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

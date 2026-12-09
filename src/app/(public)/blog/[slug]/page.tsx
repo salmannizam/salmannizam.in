@@ -119,7 +119,7 @@ export default async function BlogDetailPage({
 
             <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-copper">
               <span>{post.category}</span>
-              <span className="text-border-dark">·</span>
+              <span aria-hidden="true" className="text-ink-light-muted/50">·</span>
               <span className="inline-flex items-center gap-1.5 text-ink-light-muted">
                 <Clock className="w-3.5 h-3.5 text-teal-tech" />
                 {post.readingTimeMinutes} min read

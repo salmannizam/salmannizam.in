@@ -12,7 +12,7 @@ import {
 import { getSiteProfile, getSiteSettings } from "@/lib/data";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
-import { JsonLdScript } from "@/components/motion/MotionPrimitives";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import {
   CATEGORY_MAP,
   PUBLISHED_TOOLS,
@@ -39,9 +39,9 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return buildPageMetadata({
-    title: "Free Online Tools for Developers, Creators & Everyday Productivity",
+    title: "Free Online Developer, Finance & SEO Tools | Salman Nizam",
     description:
-      "86 fast, privacy-first online tools built by Salman Nizam: JSON formatter, JWT decoder, Regex tester, MongoDB query builder, EMI & GST calculators, browser image compressor, QR generator, and SEO tools.",
+      "86 fast, browser-local online tools by Salman Nizam: JSON formatter, JWT decoder, MongoDB builder, EMI & GST calculators, image compressor, QR & SEO tools.",
     path: "/tools",
     settings,
   });
@@ -106,7 +106,7 @@ export default async function ToolsHomePage() {
           <div className="max-w-4xl space-y-5">
             <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.18em]">
               <span className="text-copper">Salman Nizam · Engineering Utilities</span>
-              <span className="text-border-dark">/</span>
+              <span aria-hidden="true" className="text-ink-light-muted/50">/</span>
               <span className="text-teal-tech">
                 {PUBLISHED_TOOLS.length} Free Tools · {TOOL_CATEGORIES.length} Categories
               </span>
@@ -231,10 +231,11 @@ export default async function ToolsHomePage() {
 
                   <Link
                     href={`/tools/${cat.slug}`}
+                    aria-label={`Explore all ${catTools.length} ${cat.name}`}
                     className="inline-flex items-center justify-between pt-3 border-t border-border-dark font-mono text-xs uppercase tracking-wider text-copper-light hover:text-ink-light transition-colors"
                   >
-                    <span>Explore all {catTools.length}</span>
-                    <ArrowRight className="w-4 h-4" />
+                    <span>Explore all {catTools.length} {cat.shortName}</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </Link>
                 </div>
               );

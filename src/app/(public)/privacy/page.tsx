@@ -4,7 +4,7 @@ import { ArrowRight, Lock, Server, ShieldCheck } from "lucide-react";
 import { getSiteProfile, getSiteSettings } from "@/lib/data";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
-import { JsonLdScript } from "@/components/motion/MotionPrimitives";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 
 export const dynamic = "force-dynamic";
 

@@ -17,10 +17,10 @@ import {
   buildProfilePageSchema,
 } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
 import {
   CursorGlowContainer,
   ImageCurtainReveal,
-  JsonLdScript,
   Magnetic,
   MaskedLine,
   ParallaxFrame,
@@ -33,8 +33,8 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const [profile, settings] = await Promise.all([getSiteProfile(), getSiteSettings()]);
   return buildPageMetadata({
-    title: `About ${profile.fullName}`,
-    description: `Biography, career journey, engineering philosophy, and entrepreneurial story of ${profile.fullName} — ${profile.professionalTitle} based in ${profile.locationShort}.`,
+    title: `About ${profile.fullName} — Software Architect & Co-Founder`,
+    description: `Biography, career journey, and engineering philosophy of ${profile.fullName} — Co-Founder & Director at CoderLala Technologies in ${profile.locationShort}.`,
     path: "/about",
     settings,
     type: "profile",

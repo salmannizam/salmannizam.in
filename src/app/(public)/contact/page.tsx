@@ -11,11 +11,11 @@ import {
 import { getSiteProfile, getSiteSettings } from "@/lib/data";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
+import { JsonLdScript } from "@/components/seo/JsonLdScript";
+import { LiveIstClock } from "@/components/layout/LightweightUi";
 import {
   CopyEmailButton,
   CursorGlowContainer,
-  JsonLdScript,
-  LiveIstClock,
   MaskedLine,
 } from "@/components/motion/MotionPrimitives";
 import { ContactForm } from "@/components/contact/ContactForm";
@@ -25,9 +25,9 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata(): Promise<Metadata> {
   const settings = await getSiteSettings();
   return buildPageMetadata({
-    title: "Contact Salman Nizam",
+    title: "Contact Salman Nizam — Architecture & Product Inquiries",
     description:
-      "Connect with Salman Nizam in Gurugram, India for software architecture, full-stack product engineering, SaaS development, and business opportunities via CoderLala Technologies.",
+      "Connect with Salman Nizam in Gurugram, India for software architecture, full-stack SaaS product builds, and partnerships via CoderLala Technologies.",
     path: "/contact",
     settings,
   });

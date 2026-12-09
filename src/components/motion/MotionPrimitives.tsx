@@ -1,9 +1,11 @@
 "use client";
 
 import type { MouseEvent, ReactNode } from "react";
-import { useEffect, useRef, useState } from "react";
+import { useRef } from "react";
 import {
-  motion,
+  domAnimation,
+  LazyMotion,
+  m,
   MotionConfig,
   useMotionValue,
   useReducedMotion,
@@ -11,30 +13,22 @@ import {
   useSpring,
   useTransform,
 } from "motion/react";
-import { Check, Copy } from "lucide-react";
 import { cn } from "@/lib/utils";
+export {
+  ScrollProgressRail,
+  LiveIstClock,
+  VelocityMarquee,
+  CopyEmailButton,
+} from "@/components/layout/LightweightUi";
+export { JsonLdScript } from "@/components/seo/JsonLdScript";
 
 export const ARCH_EASE = [0.16, 1, 0.3, 1] as const;
 
 export function MotionProvider({ children }: { children: ReactNode }) {
-  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
-}
-
-/** Smooth thin copper scroll progress indicator fixed at top of viewport */
-export function ScrollProgressRail() {
-  const { scrollYProgress } = useScroll();
-  const scaleX = useSpring(scrollYProgress, {
-    stiffness: 180,
-    damping: 28,
-    restDelta: 0.001,
-  });
-
   return (
-    <motion.div
-      aria-hidden="true"
-      style={{ scaleX, transformOrigin: "0%" }}
-      className="fixed top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-copper via-copper-light to-teal-tech z-[60] pointer-events-none"
-    />
+    <LazyMotion features={domAnimation}>
+      <MotionConfig reducedMotion="user">{children}</MotionConfig>
+    </LazyMotion>
   );
 }
 
@@ -42,7 +36,7 @@ export function ScrollProgressRail() {
 export function Reveal({
   children,
   delay = 0,
-  y = 26,
+  y = 20,
   className = "",
 }: {
   children: ReactNode;
@@ -51,19 +45,21 @@ export function Reveal({
   className?: string;
 }) {
   return (
-    <motion.div
-      initial={{ opacity: 1, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: "some" }}
-      transition={{ duration: 0.7, delay, ease: ARCH_EASE }}
-      className={className}
-    >
-      {children}
-    </motion.div>
+    <LazyMotion features={domAnimation}>
+      <m.div
+        initial={{ opacity: 1, y }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: "some" }}
+        transition={{ duration: 0.65, delay, ease: ARCH_EASE }}
+        className={className}
+      >
+        {children}
+      </m.div>
+    </LazyMotion>
   );
 }
 
-/** True Awwwards editorial masked-line text reveal for Hero/headers + clip-safe scroll rise for multi-line section headings */
+/** LCP-safe heading wrapper: immediate hero headings paint at 0ms without JS gating */
 export function MaskedLine({
   children,
   delay = 0,
@@ -76,38 +72,26 @@ export function MaskedLine({
   className?: string;
 }) {
   const reduced = useReducedMotion();
-  if (reduced) {
+  if (reduced || immediate) {
     return <div className={className}>{children}</div>;
   }
 
-  if (immediate) {
-    return (
-      <div className={cn("overflow-hidden pb-2 -mb-2", className)}>
-        <motion.div
-          initial={{ y: "100%" }}
-          animate={{ y: "0%" }}
-          transition={{ duration: 0.78, delay, ease: ARCH_EASE }}
-        >
-          {children}
-        </motion.div>
-      </div>
-    );
-  }
-
   return (
-    <motion.div
-      initial={{ y: 22 }}
-      whileInView={{ y: 0 }}
-      viewport={{ once: true, amount: "some" }}
-      transition={{ duration: 0.68, delay, ease: ARCH_EASE }}
-      className={className}
-    >
-      {children}
-    </motion.div>
+    <LazyMotion features={domAnimation}>
+      <m.div
+        initial={{ y: 18 }}
+        whileInView={{ y: 0 }}
+        viewport={{ once: true, amount: "some" }}
+        transition={{ duration: 0.6, delay, ease: ARCH_EASE }}
+        className={className}
+      >
+        {children}
+      </m.div>
+    </LazyMotion>
   );
 }
 
-/** Editorial image curtain unmasking + gentle scale settle */
+/** GPU-composited image reveal (zero non-composited clip-path, zero LCP delay on immediate hero media) */
 export function ImageCurtainReveal({
   children,
   delay = 0,
@@ -120,24 +104,22 @@ export function ImageCurtainReveal({
   className?: string;
 }) {
   const reduced = useReducedMotion();
-  if (reduced) {
+  if (reduced || immediate) {
     return <div className={className}>{children}</div>;
   }
 
   return (
-    <motion.div
-      initial={{ clipPath: "inset(0% 0% 10% 0% round 8px)", scale: 1.05 }}
-      {...(immediate
-        ? { animate: { clipPath: "inset(0% 0% 0% 0% round 8px)", scale: 1 } }
-        : {
-            whileInView: { clipPath: "inset(0% 0% 0% 0% round 8px)", scale: 1 },
-            viewport: { once: true, amount: "some" },
-          })}
-      transition={{ duration: 0.9, delay, ease: ARCH_EASE }}
-      className={className}
-    >
-      {children}
-    </motion.div>
+    <LazyMotion features={domAnimation}>
+      <m.div
+        initial={{ scale: 1.03 }}
+        whileInView={{ scale: 1 }}
+        viewport={{ once: true, amount: "some" }}
+        transition={{ duration: 0.75, delay, ease: ARCH_EASE }}
+        className={className}
+      >
+        {children}
+      </m.div>
+    </LazyMotion>
   );
 }
 
@@ -173,15 +155,17 @@ export function Magnetic({
   };
 
   return (
-    <motion.div
-      ref={ref}
-      onMouseMove={handleMove}
-      onMouseLeave={handleLeave}
-      style={reduced ? undefined : { x: springX, y: springY }}
-      className={cn("inline-block", className)}
-    >
-      {children}
-    </motion.div>
+    <LazyMotion features={domAnimation}>
+      <m.div
+        ref={ref}
+        onMouseMove={handleMove}
+        onMouseLeave={handleLeave}
+        style={reduced ? undefined : { x: springX, y: springY }}
+        className={cn("inline-block", className)}
+      >
+        {children}
+      </m.div>
+    </LazyMotion>
   );
 }
 
@@ -203,11 +187,13 @@ export function ParallaxFrame({
   const y = useTransform(scrollYProgress, [0, 1], [-offset, offset]);
 
   return (
-    <div ref={ref} className={className}>
-      <motion.div style={reduced ? undefined : { y }} className="w-full h-full">
-        {children}
-      </motion.div>
-    </div>
+    <LazyMotion features={domAnimation}>
+      <div ref={ref} className={className}>
+        <m.div style={reduced ? undefined : { y }} className="w-full h-full">
+          {children}
+        </m.div>
+      </div>
+    </LazyMotion>
   );
 }
 
@@ -241,134 +227,27 @@ export function CursorGlowContainer({
   };
 
   return (
-    <div
-      ref={ref}
-      onMouseMove={handleMouseMove}
-      onMouseLeave={handleMouseLeave}
-      className={`relative overflow-hidden ${className}`}
-    >
-      {!reduced ? (
-        <motion.div
-          aria-hidden="true"
-          style={{
-            x: smoothX,
-            y: smoothY,
-            background: `radial-gradient(460px circle, ${glowColor} 0%, transparent 70%)`,
-          }}
-          className="pointer-events-none absolute -top-[230px] -left-[230px] w-[460px] h-[460px] rounded-full z-0"
-        />
-      ) : null}
-      <div className="relative z-10">{children}</div>
-    </div>
-  );
-}
-
-/** Smooth continuous editorial marquee ribbon */
-export function VelocityMarquee({
-  items,
-  reverse = false,
-  className = "",
-}: {
-  items: string[];
-  reverse?: boolean;
-  dark?: boolean;
-  className?: string;
-}) {
-  const repeated = [...items, ...items, ...items, ...items];
-  return (
-    <div
-      className={`marquee-container overflow-hidden select-none ${className}`}
-      aria-hidden="true"
-    >
-      <div className={reverse ? "marquee-track-reverse" : "marquee-track"}>
-        {repeated.map((label, idx) => (
-          <span
-            key={`${label}-${idx}`}
-            className="inline-flex items-center gap-6 pr-6 whitespace-nowrap text-ink-light/85"
-          >
-            <span className="font-display text-sm sm:text-base tracking-[-0.01em] font-medium">
-              {label}
-            </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-copper/80 shrink-0" />
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-/** Live Gurugram India Standard Time indicator */
-export function LiveIstClock({ className = "" }: { className?: string }) {
-  const [timeStr, setTimeStr] = useState("");
-
-  useEffect(() => {
-    const update = () => {
-      try {
-        const formatted = new Intl.DateTimeFormat("en-IN", {
-          timeZone: "Asia/Kolkata",
-          hour: "2-digit",
-          minute: "2-digit",
-          hour12: true,
-        }).format(new Date());
-        setTimeStr(`${formatted.toUpperCase()} IST`);
-      } catch {
-        setTimeStr("IST · UTC+5:30");
-      }
-    };
-    update();
-    const timer = setInterval(update, 30000);
-    return () => clearInterval(timer);
-  }, []);
-
-  return <span className={className}>{timeStr || "IST · UTC+5:30"}</span>;
-}
-
-/** Click-to-copy email interactive pill with crisp feedback */
-export function CopyEmailButton({
-  email,
-}: {
-  email: string;
-  theme?: "light" | "dark";
-}) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(email);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2200);
-    } catch {
-      window.location.href = `mailto:${email}`;
-    }
-  };
-
-  return (
-    <button
-      type="button"
-      onClick={() => void handleCopy()}
-      className="group inline-flex items-center gap-2.5 px-5 py-3.5 rounded-full border border-border-dark bg-surface text-ink-light text-sm font-medium hover:border-copper/75 hover:bg-surface-elevated transition-all duration-200 cursor-pointer"
-    >
-      <span className="font-mono text-xs sm:text-sm">{email}</span>
-      <span
-        className={`inline-flex items-center gap-1 text-[11px] font-mono uppercase tracking-wider px-2.5 py-0.5 rounded-full transition-colors ${
-          copied
-            ? "bg-teal-tech/20 text-teal-tech"
-            : "bg-charcoal text-copper-light group-hover:bg-copper group-hover:text-obsidian"
-        }`}
+    <LazyMotion features={domAnimation}>
+      <div
+        ref={ref}
+        onMouseMove={handleMouseMove}
+        onMouseLeave={handleMouseLeave}
+        className={`relative overflow-hidden ${className}`}
       >
-        {copied ? (
-          <>
-            <Check className="w-3 h-3" />
-            Copied
-          </>
-        ) : (
-          <>
-            <Copy className="w-3 h-3" />
-            Copy
-          </>
-        )}
-      </span>
-    </button>
+        {!reduced ? (
+          <m.div
+            aria-hidden="true"
+            style={{
+              x: smoothX,
+              y: smoothY,
+              background: `radial-gradient(460px circle, ${glowColor} 0%, transparent 70%)`,
+            }}
+            className="pointer-events-none absolute -top-[230px] -left-[230px] w-[460px] h-[460px] rounded-full z-0"
+          />
+        ) : null}
+        <div className="relative z-10">{children}</div>
+      </div>
+    </LazyMotion>
   );
 }
 
@@ -382,20 +261,22 @@ export function StaggerContainer({
   stagger?: number;
 }) {
   return (
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, amount: "some" }}
-      variants={{
-        hidden: {},
-        visible: {
-          transition: { staggerChildren: stagger },
-        },
-      }}
-      className={className}
-    >
-      {children}
-    </motion.div>
+    <LazyMotion features={domAnimation}>
+      <m.div
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: "some" }}
+        variants={{
+          hidden: {},
+          visible: {
+            transition: { staggerChildren: stagger },
+          },
+        }}
+        className={className}
+      >
+        {children}
+      </m.div>
+    </LazyMotion>
   );
 }
 
@@ -407,7 +288,7 @@ export function StaggerItem({
   className?: string;
 }) {
   return (
-    <motion.div
+    <m.div
       variants={{
         hidden: { opacity: 1, y: 18 },
         visible: {
@@ -419,17 +300,6 @@ export function StaggerItem({
       className={className}
     >
       {children}
-    </motion.div>
-  );
-}
-
-export function JsonLdScript({ data }: { data: Record<string, unknown> }) {
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify(data).replace(/</g, "\\u003c"),
-      }}
-    />
+    </m.div>
   );
 }

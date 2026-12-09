@@ -1,10 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
 import { CheckCircle2, Plus } from "lucide-react";
 import { CAPABILITY_PILLARS } from "@/lib/defaults";
-import { ARCH_EASE, MaskedLine } from "@/components/motion/MotionPrimitives";
 import { cn } from "@/lib/utils";
 
 /** Full-width interactive editorial accordion — Unified Layered Dark */
@@ -21,14 +19,12 @@ export function CapabilitiesSection() {
               <span className="w-10 h-[1px] bg-copper/45" />
               <span>What I Build</span>
             </div>
-            <MaskedLine>
-              <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light max-w-3xl">
-                Engineering across{" "}
-                <span className="font-editorial italic font-normal text-copper-light">
-                  four architectural disciplines.
-                </span>
-              </h2>
-            </MaskedLine>
+            <h2 className="font-display text-3xl sm:text-5xl font-semibold tracking-[-0.035em] leading-[1.06] text-ink-light max-w-3xl">
+              Engineering across{" "}
+              <span className="font-editorial italic font-normal text-copper-light">
+                four architectural disciplines.
+              </span>
+            </h2>
           </div>
 
           <p className="text-sm text-ink-light-muted max-w-sm leading-relaxed">
@@ -87,53 +83,42 @@ export function CapabilitiesSection() {
                   </div>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen ? (
-                    <motion.div
-                      key="content"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.42, ease: ARCH_EASE }}
-                      className="overflow-hidden"
-                    >
-                      <div className="pb-10 pt-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
-                        <div className="lg:col-span-5 lg:col-start-2 space-y-5">
-                          <p className="text-base sm:text-lg text-ink-light-muted leading-relaxed">
-                            {pillar.summary}
-                          </p>
-                          <div className="flex flex-wrap gap-2">
-                            {pillar.stack.map((tech) => (
-                              <span
-                                key={tech}
-                                className="px-3 py-1 rounded-full border border-border-dark bg-surface font-mono text-[11px] text-ink-light/90"
-                              >
-                                {tech}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-
-                        <div className="lg:col-span-6 space-y-3">
-                          <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-copper">
-                            Core Engineering Scope
-                          </p>
-                          <ul className="space-y-2.5">
-                            {pillar.deliverables.map((item) => (
-                              <li
-                                key={item}
-                                className="flex items-start gap-3 text-sm sm:text-base text-ink-light/90 leading-relaxed"
-                              >
-                                <CheckCircle2 className="w-4 h-4 text-copper shrink-0 mt-1" />
-                                <span>{item}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
+                {isOpen ? (
+                  <div className="pb-10 pt-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+                    <div className="lg:col-span-5 lg:col-start-2 space-y-5">
+                      <p className="text-base sm:text-lg text-ink-light-muted leading-relaxed">
+                        {pillar.summary}
+                      </p>
+                      <div className="flex flex-wrap gap-2">
+                        {pillar.stack.map((tech) => (
+                          <span
+                            key={tech}
+                            className="px-3 py-1 rounded-full border border-border-dark bg-surface font-mono text-[11px] text-ink-light/90"
+                          >
+                            {tech}
+                          </span>
+                        ))}
                       </div>
-                    </motion.div>
-                  ) : null}
-                </AnimatePresence>
+                    </div>
+
+                    <div className="lg:col-span-6 space-y-3">
+                      <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-copper">
+                        Core Engineering Scope
+                      </p>
+                      <ul className="space-y-2.5">
+                        {pillar.deliverables.map((item) => (
+                          <li
+                            key={item}
+                            className="flex items-start gap-3 text-sm sm:text-base text-ink-light/90 leading-relaxed"
+                          >
+                            <CheckCircle2 className="w-4 h-4 text-copper shrink-0 mt-1" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                ) : null}
               </div>
             );
           })}
